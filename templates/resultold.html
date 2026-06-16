@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APM-aware FOCED Result</title>
+  <style>
+    :root{
+      --bg:#f6f5f1;--surface:#fff;--ink:#1d201c;--muted:#687065;
+      --line:#d7ddd6;--accent:#0d6b6f;--radius:16px;
+      --shadow:0 12px 30px rgba(0,0,0,.06)
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    .wrap{max-width:1240px;margin:0 auto;padding:28px 20px 50px}
+    .card{
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:22px;
+      margin-bottom:20px;
+    }
+    h1,h2,h3{margin:0 0 12px}
+    h1{font-size:32px}
+    h2{font-size:22px}
+    p{margin:0 0 12px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .stat{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fafbf9}
+    pre{
+      white-space:pre-wrap;
+      word-break:break-word;
+      overflow:auto;
+      max-height:420px;
+      padding:14px;
+      border:1px solid var(--line);
+      border-radius:12px;
+      background:#fbfbfa;
+      font-size:13px;
+    }
+    a.button{
+      display:inline-block;
+      text-decoration:none;
+      background:var(--accent);
+      color:#fff;
+      padding:10px 14px;
+      border-radius:10px;
+      margin-right:10px;
+      font-weight:700;
+    }
+    ul{margin:8px 0 0 18px;color:var(--muted)}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="card">
+    <h1>Pipeline result</h1>
+    <p>The uploaded file was processed successfully.</p>
+    <a class="button" href="{{ url_for('index') }}">Back to upload</a>
+
+    {% if upload_name %}
+      <a class="button" href="{{ url_for('download_upload', filename=upload_name) }}">Download uploaded file</a>
+    {% endif %}
+
+    {% if backup_filename %}
+      <a class="button" href="{{ url_for('download_backup', filename=backup_filename) }}">Download backup JSON</a>
+    {% endif %}
+
+    {% if ttl_filename %}
+      <a class="button" href="{{ url_for('download_ttl', filename=ttl_filename) }}">Download Turtle</a>
+    {% endif %}
+  </section>
+
+  <section class="card">
+    <h2>Run summary</h2>
+    <div class="grid">
+      <div class="stat"><b>Run ID:</b><br>{{ run_id }}</div>
+      <div class="stat"><b>Original filename:</b><br>{{ filename }}</div>
+      <div class="stat"><b>Events:</b><br>{{ stats.events }}</div>
+      <div class="stat"><b>Objects:</b><br>{{ stats.objects }}</div>
+      <div class="stat"><b>Links:</b><br>{{ stats.links }}</div>
+      <div class="stat"><b>Max observes:</b><br>{{ stats.max_obs }}</div>
+      <div class="stat"><b>Agent:</b><br>{{ stats.apm_agent }}</div>
+      <div class="stat"><b>Role:</b><br>{{ stats.apm_role }}</div>
+      <div class="stat"><b>Goal:</b><br>{{ stats.apm_goal }}</div>
+      <div class="stat"><b>Frame:</b><br>{{ stats.apm_frame }}</div>
+      <div class="stat"><b>Tool:</b><br>{{ stats.apm_tool }}</div>
+      <div class="stat"><b>Neo4j status:</b><br>{{ stats.neo4j_status }}</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Input preview</h2>
+    <pre>{{ input_preview }}</pre>
+  </section>
+
+  <section class="card">
+    <h2>Normalized FOCED JSON</h2>
+    <pre>{{ normalized_json }}</pre>
+  </section>
+
+  <section class="card">
+    <h2>Repaired FOCED JSON</h2>
+    <pre>{{ repaired_foced_json }}</pre>
+  </section>
+
+  <section class="card">
+    <h2>APM-enriched JSON</h2>
+    <pre>{{ apm_json }}</pre>
+  </section>
+
+  {% if ttl_preview %}
+  <section class="card">
+    <h2>Turtle preview</h2>
+    <pre>{{ ttl_preview }}</pre>
+  </section>
+  {% endif %}
+
+  {% if query_results %}
+  <section class="card">
+    <h2>Neo4j query results</h2>
+    {% for q in query_results %}
+      <div style="margin-bottom:18px;">
+        <h3>{{ q.title }}</h3>
+        <pre>{{ q.query }}</pre>
+        <pre>{{ q.rows | tojson(indent=2) }}</pre>
+      </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+</div>
+</body>
+</html>

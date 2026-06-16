@@ -1,0 +1,645 @@
+2026-05-22 23:03:57,727 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-22 23:03:57,727 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-22 23:03:57,731 [INFO]  * Restarting with stat
+2026-05-22 23:03:59,635 [WARNING]  * Debugger is active!
+2026-05-22 23:03:59,647 [INFO]  * Debugger PIN: 155-907-068
+2026-05-22 23:04:41,480 [INFO] 127.0.0.1 - - [22/May/2026 23:04:41] "GET / HTTP/1.1" 200 -
+2026-05-22 23:04:41,575 [INFO] 127.0.0.1 - - [22/May/2026 23:04:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-22 23:04:55,139 [INFO] 127.0.0.1 - - [22/May/2026 23:04:55] "GET / HTTP/1.1" 200 -
+2026-05-22 23:05:01,721 [INFO] 127.0.0.1 - - [22/May/2026 23:05:01] "GET / HTTP/1.1" 200 -
+2026-05-22 23:12:21,257 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-22 23:12:21,257 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-22 23:12:21,260 [INFO]  * Restarting with stat
+2026-05-22 23:12:23,195 [WARNING]  * Debugger is active!
+2026-05-22 23:12:23,197 [INFO]  * Debugger PIN: 155-907-068
+2026-05-22 23:12:26,411 [INFO] 127.0.0.1 - - [22/May/2026 23:12:26] "GET / HTTP/1.1" 200 -
+2026-05-22 23:12:27,728 [INFO] 127.0.0.1 - - [22/May/2026 23:12:27] "GET / HTTP/1.1" 200 -
+2026-05-23 00:00:54,361 [INFO] 127.0.0.1 - - [23/May/2026 00:00:54] "GET / HTTP/1.1" 200 -
+2026-05-23 00:02:13,242 [INFO] 127.0.0.1 - - [23/May/2026 00:02:13] "GET / HTTP/1.1" 200 -
+2026-05-23 00:08:22,308 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_dfe2c92a84ec4334a68d17fdc13f0d1a.xes
+2026-05-23 00:08:22,346 [INFO] Event 6d22f7cf-21d0-4878-916b-84ce95a05371 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 5682da7a-ddd9-4c42-87d8-12ea7b5d3291 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event d8eb568c-9ebd-4e9e-83fb-b122a10450dd had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 3f24b2e6-a9b1-491b-a700-4aaeb6b407f1 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 4d21b666-20f3-48d8-be39-241f276c2afe had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 817124c3-364c-4e1f-adf8-454beb4b65e3 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event cf12c46a-7c27-44f7-ac1f-9564239538b9 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 910fe376-88ed-45a7-bfcf-23bb6f064c2e had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event a280b6d1-a048-4603-a59c-41b1b2b24da6 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event f2307258-7f8b-4943-8250-4a0bc87b8f9f had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 74484f37-cc4a-49f7-86f6-1a21c9bbf9f4 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event d6075ee3-88d2-4670-b29e-06da372c713b had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event caee035f-db1c-4312-b400-0eb3009445d2 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event c58e5ad8-ca41-4164-ae9b-d18e2261064e had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event b10cf624-786c-4cae-97a9-a478859140ec had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 30974b2a-43cd-41a0-be9f-ca262883b416 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event bd13f0fb-89a1-4aa7-8bb1-97c5b593f95d had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event cbdd64ab-97b1-4470-94cb-1f8fb05bbeac had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 96643ed1-5d18-413a-8064-d81976107e9d had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event a3e02b31-1190-455e-8041-d000a1440d40 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event c6c0b98c-38b0-49be-a180-3463d6a51250 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 0481d505-7e5a-4f76-89d6-73d069caa4d7 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 0523edd0-424f-493d-8d2c-9d371dc77a52 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event b5f43620-b972-4e83-a968-8a9aa3ef3d96 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 1629e717-0eb6-4ae8-8816-e7288250f92f had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 847ee585-24bb-4414-b08f-a70a88c63330 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event cfecef74-78ab-4785-8c28-f626bb1ac3c7 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 84727e31-a338-4c04-921a-ee3376187f76 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 80298b23-6fd9-4dbe-b421-30d5bd4baf16 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event cf4f4acd-6cdf-43c4-87da-a5d879606912 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 02a5fd4e-b014-460a-b263-ccbd2f91c70a had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event c21ee511-8dcb-465d-89c8-a15cc12fd4b1 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 28f33f33-c12b-43a2-a083-886a61cb6e1e had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event aa00887c-f69d-4769-9b44-ece25282a162 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event b5064070-2827-4cbc-9b95-8d49b3f6a4a8 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event bf5002ef-a97a-4eaa-8f7d-41d32c3f48b4 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event 191cbb07-b0c3-460b-a363-4f23731c5689 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event aff0ec11-b6cc-43da-99ed-65e65defc56d had 4 objects; trimmed to 3
+2026-05-23 00:08:22,346 [INFO] Event a2e3ed8c-1ff1-47a2-b7a8-2283a66b7d83 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 56f15e34-e53f-452d-b44b-6e0ca47c7e4c had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 0483af71-ebcc-4048-9763-0dcbdf60c57f had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 39f4d48f-2e75-419a-aaf6-243a1851911c had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 4b8424d0-7d9f-425b-8242-393291b25fc9 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 1154269d-3a0c-42c0-8a8f-a06c40beb1d6 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 3f8c797d-d2f0-4880-b395-8d3fa6dd0fd5 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event dab477dc-2447-4ddd-bbe4-bdd2519d0d4b had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event accebc16-6521-4de0-910f-36a5097abf0c had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event fd534c48-c748-423f-9953-e6ac30f651b2 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event cfef0174-61b3-4d88-9714-0e62b208ffe1 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 28be83e5-8d75-4934-a3b6-1c406ccee2ab had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 9a2401fc-b0e2-4374-aebc-4158f3a6dc86 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event aec935c2-db26-4956-bfea-c9fed7681d9e had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 0ceb81e9-6d17-4b8d-8f7c-821e18e2e81f had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 4fa7ecf0-3601-4730-a5ee-13e29ca074ec had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 9e37ac4a-54fa-4b2a-986e-f002598daa29 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event 8be15d68-fda0-4fc5-b78b-854d3db0c115 had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Event d1218a55-5e92-4b81-9c67-0e56bd46a7be had 4 objects; trimmed to 3
+2026-05-23 00:08:22,347 [INFO] Total trimmed Observe links: 57
+2026-05-23 00:08:22,350 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260522T220822Z.json
+2026-05-23 00:08:22,450 [INFO] 127.0.0.1 - - [23/May/2026 00:08:22] "POST / HTTP/1.1" 200 -
+2026-05-23 00:09:13,613 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_9e5934ce3863458c857637bcba108545.xes
+2026-05-23 00:09:13,631 [INFO] Event 4d70f72e-5eba-48d8-b553-6ea865adce88 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 9ffdd82a-fb01-4b98-b9db-50e408160726 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 97478598-9716-4372-9613-349b0f1d3e08 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 60c43307-f18e-4d35-b461-0ce887dc259a had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event b2faaa9e-4726-468d-954f-8228fe87f000 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event bb86f7f0-a863-4567-9158-c10af0751d1f had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 65ac4354-5cc7-432f-9cd0-30b51b040494 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 30bd4167-1c0b-40fc-8335-236da19b3021 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 7e9f9dda-b6d9-4124-93d5-8812362bf38a had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event db31e88c-d2fd-4ba7-8548-8380ceccbe12 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 0d96f5c7-092f-4fa7-9d26-2872ede023fb had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 27e1475e-3d9e-4a56-875e-9da03aa3d506 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 13eea34f-cd08-44b5-8f5d-0e7d038609f7 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 071a065c-0e01-4cac-8e46-d35f26f588c1 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 5c24e156-7704-447b-8d6b-0d98a20d1506 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event dbb19a1b-e972-4b32-a9cc-408f620762bf had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 512657ed-ace7-43b7-9334-1beffa6b1c2d had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 02b44f83-0d11-4bea-a5d9-31a89cb87a4d had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 22500216-dca3-4739-8c79-f903ee24ac0c had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 7d090a51-9515-43ae-833b-ffcd3e6a6be2 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 10ba9752-e6c0-402b-8d5e-7bdaca08fd95 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 7d1e5010-7d53-4ebe-9cbd-2a1c4f6b6783 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event b0f7a033-cc57-4fd3-85a9-a8f3b8cd23a1 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 88d8f1c4-f063-4d7f-b641-1c3e41b02db5 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event a4883ff1-2b16-48f9-b478-d06facf2bdf7 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event b411b898-19d7-4dfd-acfd-ea3a7f074cc1 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event b0dc76c4-2770-401f-9d73-1a94c3731685 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event bb748e2a-e8d7-4455-b1e2-5301c754e882 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 1285af41-2458-46fb-9369-322ab9fd138d had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event bb7f3cb7-0240-462a-942f-5d11f0df59d1 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 9a29cd9c-476d-48c4-b669-050f330e46ed had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 21c13ffe-d0d6-4868-b004-4c6ce4a10834 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 604006c8-74bf-48b0-ae3b-e8240772feae had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 938c1c42-e846-4be6-889d-e48439a908c3 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 3ad0ef97-f9a7-476a-8257-a5c2aba4bc72 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 4dbc7a14-7757-4d7d-9d8b-92555a210437 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event df866bcf-1c14-40a5-8de3-5475f3441db1 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event a256cb93-1000-407a-a92c-dd607bd21a9c had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event e2748439-015e-470f-93ac-0446137bfdfa had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 36b05a7b-fe34-4095-874e-8995615e43e6 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 962fb2bf-7116-4967-93ba-9ffc18b3ce7d had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event fec404f5-5143-4c4e-a8e8-5907bb97d5b0 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event 07d94528-2d16-43ed-ad07-1ecc4ab4e31e had 4 objects; trimmed to 3
+2026-05-23 00:09:13,631 [INFO] Event a4cd0c41-99fc-40c4-a7f9-c48fd54eb9cd had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 21b4a906-d82b-4dd2-a806-c7eab4d5a745 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event d6cf3363-5df8-488a-8506-aca55039fddf had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event cd0e69f6-f177-41e7-9921-75fafdd350f5 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 260231aa-ccdc-4248-9fc1-5f3aaf2e9cc1 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event d96fbdf9-3c3a-4844-a912-fbc182efb908 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event b7dadf90-07ad-403e-b3f2-dbc856930210 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 2cc1a0d4-c5dd-4d47-9348-9a43b793cc30 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event e44ccb90-4ed8-44c3-b1dc-e5d0c0e7616e had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 23d33653-24f8-47c4-8479-d0e7a4bfb1ae had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 2a455f8e-c27a-49b0-98ed-0a57e7e16532 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 990a3823-60cf-4906-ac02-cfd8e1002e57 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 0e6a61be-ec0a-46ba-8eda-bd00fe744f55 had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Event 15cca7d3-a3cc-4146-b272-bc2215960d9a had 4 objects; trimmed to 3
+2026-05-23 00:09:13,632 [INFO] Total trimmed Observe links: 57
+2026-05-23 00:09:13,634 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260522T220913Z.json
+2026-05-23 00:09:13,735 [INFO] 127.0.0.1 - - [23/May/2026 00:09:13] "POST / HTTP/1.1" 200 -
+2026-05-23 00:09:47,716 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_50ced76952b8461fb9d0639823b25d85.xes
+2026-05-23 00:09:47,736 [INFO] Event 4db28181-e7e0-4371-ace4-6818656a701c had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 5763f3e1-0189-4531-98ff-bf27f00ad221 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 649bb2d8-61ef-4ec1-9ca8-da281528b9d7 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 21ac198e-5d09-483c-8362-f686486fd0c6 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event bb0666c4-a7a9-41ea-ab55-39885ea2d907 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event c74f07f0-e3f0-47da-a2ab-720f286bb71a had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 14d23dfd-3a31-4073-8141-a1f337a304b2 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 99d963c4-0d8d-4505-8426-b282d436e5c6 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 08005500-05ef-4169-b986-bd70d04164d3 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 617ebf0c-9aaf-4e5d-a1a3-7543464498c2 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 95394012-39dd-448c-afd8-3a870ee15f3c had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event 0a86202d-ebd2-4ee2-a093-31ce71fdec8c had 4 objects; trimmed to 3
+2026-05-23 00:09:47,736 [INFO] Event b5bd9485-6383-47e5-8537-a57980cf7546 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event c51739cc-2ab3-43f2-846f-330aba28a0ac had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 79a1a894-ccd5-4927-b268-17acc56f0b91 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event cb1a85e3-fb4f-4b53-b7e3-8971f9766d32 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 1472adb1-cc53-426c-a915-1da7f27bfa5f had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 6a389f77-cad8-471d-bc05-d184b09be82e had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event d49f0776-5926-45e2-a9c3-6909e24eb15b had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event a43d1550-94e0-4cb4-b38a-e18811e7ff9c had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event aeffca9b-2be2-4606-a5ba-eec6fac75d57 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event d8befa1b-e8ea-4b21-8b99-cc23c64a13da had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 72cd89bc-aec5-4a8d-9257-1248ba1ef4a1 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 5bde2e45-646b-4ba9-8a30-1a9c87df7963 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 4e71668e-e202-437d-8873-1346fde2106f had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event e9d76bf7-0e5b-48fc-9f34-79699fc5363b had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 725eb09f-4aba-426e-a40d-bf02c8536a47 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 697b32a0-4982-47ae-aea4-84bf7c86879d had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event bc3efa62-2c5a-4301-9292-fe85ac8090a9 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 0dd78113-2b3c-48c2-9f29-4364a92f3efa had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event e832ae0d-1424-40a3-b364-f5c93a5f831e had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 1e4d3520-24d1-49a2-8724-49076ed97a13 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 1975eee3-2aa2-40ab-9756-c55cdeb2aeec had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 3f9edddc-cf4b-4733-8a06-b4f3f7bb3413 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 8ff63e5b-d9be-4979-99f6-0361ce2ccc5f had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 95be3f1a-13ae-403a-b555-73cd694ae685 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event c1415184-639e-41a7-9229-8d09e54357a1 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 9c2c32df-e9a3-4996-8eef-128a82e5f243 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 887c4d33-1eed-4615-ba27-8ac32ca59380 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event f8816eba-dfc7-4a0b-b71b-30ba5292c3e1 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 367a8a38-9018-4981-beb3-2712ecaf324c had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 50a75ce5-7633-4446-87e0-6a953453ef98 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event b5babcda-5acf-4b9b-b979-491eac725064 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event bb774296-b2f6-47c7-b9ec-af4d303055ce had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 17aa4817-61ce-40ac-ae23-d5d802b09ae7 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 1c9b37a9-2929-4371-aee6-4eceec71c354 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 570fc07e-66b0-4544-856a-a8b792838d24 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 54f8e950-65d0-4bb4-963a-842817e45de1 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event f73646cf-960d-4260-9afd-1ff615f42b14 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 922d2703-9dce-46c1-b894-0dca2f76b46c had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 44dd92fc-20aa-46fd-bede-059527fa8109 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 380d0076-4f0f-47a5-86bf-f91670257d0a had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event ac60886f-0629-4f80-8d32-1e62bea3f93f had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event c6a9fb72-dccc-46c7-8699-9f801d101f49 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 83da02ce-2a27-4184-99c9-21bb9181940d had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event 6de0e3d3-24e4-4d74-817a-641e9b29c36f had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Event a5380aab-c8d5-43ba-a938-7528bbb09524 had 4 objects; trimmed to 3
+2026-05-23 00:09:47,737 [INFO] Total trimmed Observe links: 57
+2026-05-23 00:09:47,741 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260522T220947Z.json
+2026-05-23 00:09:47,816 [INFO] 127.0.0.1 - - [23/May/2026 00:09:47] "POST / HTTP/1.1" 200 -
+2026-05-23 00:09:49,405 [INFO] 127.0.0.1 - - [23/May/2026 00:09:49] "GET / HTTP/1.1" 200 -
+2026-05-23 00:13:24,555 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_8024b3f2276e42768e47cda06cb3f02a.xes
+2026-05-23 00:13:24,573 [INFO] Event fe38790b-ce66-4970-9750-f6ba2082f49c had 4 objects; trimmed to 3
+2026-05-23 00:13:24,573 [INFO] Event c82a358c-bd9c-412b-9f5c-113302155d46 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,573 [INFO] Event 33e13669-e53a-4d39-98a9-028da69eb35a had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event ba401f7b-9bb6-40d4-883f-1a27bf1ce09d had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event a8f2ddd1-07f3-4868-b6fe-102c04d6ade5 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event c2af2df5-e9fb-46be-ae8a-94ded840b1db had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 675d7551-936b-401d-a247-762ce55fd203 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 13b18cd3-ffde-4d2c-a7af-327ed5d1d0c0 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 7ba16c3f-d865-4538-86f7-06e8c25b76aa had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 650fb041-dd7e-4e66-9978-0a1dcb8fb56e had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event c659dc3c-f32e-4cc6-8d49-17ea2dfc821a had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 25284bf3-990a-4ea6-bb6c-e60d57cd16de had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 35d807b5-42b2-43be-a682-70b6c4948aa2 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 75b29fcb-7cf0-42d0-b450-3827e1496b67 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event ef9d1c71-809e-48fd-95c2-7ab6a89db121 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event c02afe8e-785c-422a-88e0-544853a42faf had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 252b33a1-8e1f-4275-a0be-c33209e84c2c had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 68721b77-78e6-46fe-b6be-3ea4f3058fd5 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 406772bd-0533-47c5-9dde-bef953b2bb1c had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event eb5c2123-9e0d-4843-8be1-77948a41962b had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event ac76fb45-43c6-4eec-ac89-416f5664d13a had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 4bea9797-acbe-4099-9cee-7be68da636e1 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 3332cc14-9378-4c81-b77a-b4163fcf58d1 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 29c9c7b9-3e69-4ac9-b079-5d388ec3a132 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 7e200204-48ee-4d52-8c89-251abbb7be47 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 8dedbb82-d971-4a95-91fb-f30180d86df5 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 9a79e8eb-a9b5-4d39-9afc-bbff8b933a75 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 4cd3a5a1-bd85-448d-8c21-b6fae47d0aac had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event b081680c-3096-47f3-8dfd-95e9a5522dc7 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 508e0f40-432a-4289-82ad-6ff88408900e had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 84fc3d33-220d-4c5f-9efe-fd27f233d96c had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 69f4d40d-db66-403c-819c-bb5c882156bd had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 6a481bef-feb5-4287-af9e-376954d1d5e1 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 30eb6cd3-b7db-480e-80fc-4081c4c16f90 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 2d2734c2-6702-4b33-a83c-e4cab1c227ab had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 7aea0d5e-842a-42fb-bf0f-ee6c65963936 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 6c20c583-62c7-4496-9a11-4461625ec6e0 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 30312444-24ca-448c-a45b-0990d897350a had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event f5a9525f-7487-4187-9069-e8e1ffd60cf1 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 1151d59d-0133-49e5-9d93-084b68e49774 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 8dcd611d-f891-41f7-9f72-a5aa76f4c399 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event f0d96f0c-69ae-4e19-8152-33102292d50e had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 35210940-39ef-4725-8a50-7debd3aa9c57 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event a5ec9dc4-1e62-4a54-a55b-c61390d3d448 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 3ab9ca12-14bc-4ecf-b0f1-8537a4293846 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event f03e071e-0895-4596-8fab-355d2eb8b824 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event b8a5de7e-d3fb-4a37-a98d-b4adf15c54e9 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 1325b90b-3659-4bd8-a42a-de287675bb5d had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 86586f3a-8c4b-44c4-b5bb-7d1d1712c6e7 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 15612f2c-fd06-4a3a-b265-c853b254f7d1 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event e05122ca-822f-421a-b55f-a745fe7450dc had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event ecf396dc-7462-4432-8daa-36454247157d had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 1337f4ad-2b0a-48c6-b6de-e78534a373a9 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event b91ee2b1-6a09-4213-bff2-3cf98a248fdc had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 4f15e43c-883e-42a4-9fe8-0c568d507391 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 69dd6860-a816-4f15-89f7-b4f5ec89ba15 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Event 9c44c54f-5b8d-470f-9873-ecbded5f1432 had 4 objects; trimmed to 3
+2026-05-23 00:13:24,574 [INFO] Total trimmed Observe links: 57
+2026-05-23 00:13:24,578 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260522T221324Z.json
+2026-05-23 00:13:26,778 [INFO] 127.0.0.1 - - [23/May/2026 00:13:26] "POST / HTTP/1.1" 200 -
+2026-05-23 00:13:42,360 [INFO] 127.0.0.1 - - [23/May/2026 00:13:42] "GET / HTTP/1.1" 200 -
+2026-05-23 00:18:18,567 [INFO]  * Detected change in 'C:\\Users\\sabaG_bkyr37m\\OneDrive\\Desktop\\apm_foced_flask\\app.py', reloading
+2026-05-23 00:18:18,823 [INFO]  * Restarting with stat
+2026-05-23 00:18:20,800 [WARNING]  * Debugger is active!
+2026-05-23 00:18:20,803 [INFO]  * Debugger PIN: 155-907-068
+2026-05-23 00:18:36,146 [INFO] 127.0.0.1 - - [23/May/2026 00:18:36] "GET / HTTP/1.1" 200 -
+2026-05-23 00:18:40,792 [INFO] 127.0.0.1 - - [23/May/2026 00:18:40] "GET / HTTP/1.1" 200 -
+2026-05-23 00:20:03,446 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_19bde171030049689be9a9dc292a73bf.xes
+2026-05-23 00:20:03,477 [INFO] Event 42bababf-53dc-4a2c-ba17-df420a176385 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event be3f3775-5b6b-4281-a8d4-469b5c9cad13 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 8709642f-5267-4d7d-8280-209f2a9b38fd had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event c2ecd48c-fe38-4e7d-8120-062c7cb8d3ec had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event f8f15a03-9c15-4b88-b845-3928229d59f3 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event bb9bfe96-2c89-4340-926c-906009807c33 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 8ce64112-8fc0-4acf-962d-3af8d0131396 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 8f4bcbd8-6544-4c81-9112-41cbe5c7dbf3 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 104846f5-88b0-4489-9d25-b6008d312921 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 44a4f1f9-66e3-4f09-9d83-823374fc056c had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 549670c3-a9ba-4524-a867-46036a11a77f had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event ee824456-5b9a-4359-90d3-7426d8ea3bc8 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 9c4ee492-9ba9-4995-a1e0-622cbed0bb59 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 7c482c0d-2760-46fa-b1dc-e5a59d2b7113 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 35d646aa-d24a-45fc-b867-a6907d53bae3 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 9ce18a48-c76b-44e2-b93b-6f6725e7f657 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 2befbb0c-46a6-434a-81b5-0fbaafcebed0 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 29b89573-c273-4431-8bbf-57f7375ffef6 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event e10d76e6-f402-41a9-ba03-c01e784cbcc3 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 3d050f3b-0cb5-4825-9e08-6f77a75ce029 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event cd8d4639-362b-4c08-82d7-cb482638722f had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 34478166-8603-420f-84c9-6ddf4a0ba460 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event dd2f11c2-b144-477f-94c5-7dae208a28b9 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event bae838b7-5e18-4533-8ed3-96d8c5b34b13 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 91c290c9-c432-4c77-89fd-c22441395c45 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event b2abe634-b26b-496f-97b9-dd0965dadafd had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event e26e3521-aad7-4b15-b74a-df73cddb123f had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 3ed7db1d-e958-4784-9830-d2edd3c4b797 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 17fca679-ce12-4690-a412-97aa6aa1bdec had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 91bc7b6a-1fdf-4efa-ad60-4e2eeb29d1e2 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 4cb9a381-409d-4104-99fc-f8ca4b8d162e had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 4d416cdf-c62c-4460-a343-d5c6f84201c9 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event cd145fe6-a63f-46a7-bf0d-bb9aad013734 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event bd9fea81-571c-4b69-8818-d2398b315fe7 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 2290f362-28eb-4fe5-9fab-5ede48e10d97 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 4984e6e1-7cac-4c35-bbc9-a02be9c197df had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 48d0f168-5246-4628-b4f8-f1f2fa8f867b had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event cfdd7751-8efd-4caf-b403-c113c4b89632 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event c6b1417b-ad1c-4ead-ab64-a6395ce2734c had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 51238092-1c9f-4036-8d18-cf7607019cac had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 313c6d99-db57-46d0-b227-b2958bb6dceb had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 5601fcc5-1d9a-48cd-9bdc-eb57650a5ed5 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event e2069324-b76b-4fb1-bfba-ffb0ece941fe had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 47162651-29d7-4261-9cc8-23695e48f7a0 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 479c3ec5-42aa-437f-a01e-a53c1fcc15f1 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event ae4f21d5-2fb9-48e2-bf2f-f3fd60c9e726 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 34b478e6-177a-4668-b3c8-e8987383669a had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event d6f4c510-31da-462b-9c0b-925b2f069f9c had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 2fbc37c0-d4a0-48c8-b196-76bca4014e5d had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 3e3ec9f1-c72e-488f-8d10-6ee595c255b2 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 2c83c982-ac34-4d4f-a9c0-b3cdfa0e2122 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event 977656dc-a9e5-4f09-8c0c-e76192ac88d9 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,477 [INFO] Event c34d358a-f43d-4fe9-a49f-eb7a0d74c834 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,478 [INFO] Event 6354de6f-514a-46bf-a9c1-30196122c68a had 4 objects; trimmed to 3
+2026-05-23 00:20:03,478 [INFO] Event 5c524dde-f2b1-48bd-bab5-b2fc34e709ed had 4 objects; trimmed to 3
+2026-05-23 00:20:03,478 [INFO] Event abedf2ed-1028-494d-8612-92adec3ff4a1 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,478 [INFO] Event dec22d37-2d0c-4cc1-b305-478039b187a2 had 4 objects; trimmed to 3
+2026-05-23 00:20:03,478 [INFO] Total trimmed Observe links: 57
+2026-05-23 00:20:03,481 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260522T222003Z.json
+2026-05-23 00:20:05,645 [INFO] 127.0.0.1 - - [23/May/2026 00:20:05] "POST / HTTP/1.1" 200 -
+2026-05-23 00:27:26,802 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-05-23 00:27:26,802 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-23 00:27:26,803 [INFO]  * Restarting with stat
+2026-05-23 00:27:28,321 [WARNING]  * Debugger is active!
+2026-05-23 00:27:28,323 [INFO]  * Debugger PIN: 155-907-068
+2026-05-23 00:27:48,488 [INFO] 127.0.0.1 - - [23/May/2026 00:27:48] "GET / HTTP/1.1" 200 -
+2026-05-23 00:27:49,833 [INFO] 127.0.0.1 - - [23/May/2026 00:27:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-23 00:28:38,106 [INFO] 127.0.0.1 - - [23/May/2026 00:28:38] "GET / HTTP/1.1" 200 -
+2026-05-23 00:28:38,189 [INFO] 127.0.0.1 - - [23/May/2026 00:28:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-23 00:29:40,866 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_299beae87d7f432f81863057f296051e.xes
+2026-05-23 00:29:40,905 [INFO] Event 78fde407-87e4-4237-9275-d03f57e25e5c had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event f25edc87-7a92-4c0b-af91-651ed3e958f4 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event b4eda7bf-3323-4e7c-84c1-f7f2c48cd751 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 1b0e2a0d-d505-46bb-a597-93f4326d5874 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 4188689e-3706-4b00-9942-350ed9355052 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event cb8f065b-f6db-49ff-b650-789dc9eba3bf had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 9dca4fba-99ee-4fb4-8746-aff1c0061d92 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event c7ec74a3-128a-4688-9ec7-2dbc180ad5f1 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event a1b43690-4fdd-4151-b82f-4a8e910802ce had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 2e8cd45d-29ba-476b-903c-cb6fc88c7238 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 33001ed8-9e74-4734-9da1-56a48698a0d0 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 1c53b941-9c34-407f-8d6e-9c5cf761d464 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 99f51fd7-4cbb-4bab-9698-a51e0c0e7696 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event cc9f51c3-d846-455d-a222-39ae0045ffcd had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event a8c09390-1c51-4da3-a461-ae85fe10e852 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 3a252213-06a1-424b-9daa-4b952f0c880c had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 39b65938-9871-40fd-83f5-ac25858ddc06 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 6f17508e-2400-4f8a-98c7-f00728fe0a19 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 31d17034-e1e8-4578-a365-8daccc31d19f had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 897b7dee-65e5-415c-a3b5-62a20095806b had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 4b79f9e5-8dfc-4195-ba04-df040a609b13 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 4cd555c9-df7f-4afc-9a14-8d88e821e3f4 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event a3ad91cf-f088-4b7e-b810-e376de488f7a had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event a3e5e897-7b96-4cc3-b7c5-c6289c6072cd had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 1eb3566a-82e9-4200-b5b7-4338e184f256 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event e8ffb665-9079-458c-8a20-133c507c1423 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 739fe0e9-7b9f-434b-8ee1-81d5005142cc had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 806e0e35-ae9b-4841-85cd-60227e79c5f7 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 60d29842-5f52-4f9b-b513-4026ca1ce169 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event 2b32061e-2806-4f7c-85b2-9a9c64fd0c4b had 4 objects; trimmed to 3
+2026-05-23 00:29:40,905 [INFO] Event ef7d3ddd-fa6a-4bd4-9d61-c2334f464e55 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event c0f820ba-ac2f-4eb7-a83d-06311df57d64 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 52593cc3-5539-442c-af53-cd0aba6d95d0 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event e9c945f0-30f4-4257-911b-a48aba726597 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 45f18dfc-50ff-474a-8de4-607664b5a8ec had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 7b1bb170-b003-43ce-b85d-faa7217dac06 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 4e580a78-5342-48f9-aa1d-4a42f1162afb had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event d53aa93c-aa04-4d6f-af91-f8bf55bd17c9 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 4eff11ef-be2c-4583-8c7a-4915d8634210 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 27d6f352-f95b-4283-9f47-871da1b41acf had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 275b3f22-7840-4f3c-a31a-3fb50f11a903 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 526ce29b-beb0-4ec7-9184-82a6464a4a31 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event a197531f-a8b6-4702-b5be-671d16a53130 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 344e8963-1c38-4d27-8d74-2fce16f9bfb5 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 6515a1a1-193a-4715-8f69-5647bd7b6d39 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 59c62d85-ea5a-4890-91f1-a76c77722ea3 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 25702861-01bf-499f-9721-a7144b68267f had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 65392c88-4bc0-4950-8ab8-9dde0f1e5d15 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event a4da2253-2077-495e-b91d-741958e6aff4 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 1bd0df74-7cb9-404f-a638-e6bfeddd2c03 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 96579db2-724a-4740-90a5-0bb9782ae300 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 72062093-c553-4fa6-bf24-73cd08782bf4 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 27274c67-c241-4ced-8e1d-72e6479bf609 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 1b1140a0-37f8-4a53-baef-5486e1dd5087 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event bff840d9-5662-4e95-ab5b-d45213a682e4 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 20cd1530-2bde-484f-9552-ff709964a4c9 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Event 7dc82e8f-cce3-44a4-b06d-e90a29c7e151 had 4 objects; trimmed to 3
+2026-05-23 00:29:40,906 [INFO] Total trimmed Observe links: 57
+2026-05-23 00:29:40,910 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260522T222940Z.json
+2026-05-23 00:29:41,011 [INFO] 127.0.0.1 - - [23/May/2026 00:29:41] "POST / HTTP/1.1" 200 -
+2026-05-23 00:30:54,598 [INFO] 127.0.0.1 - - [23/May/2026 00:30:54] "GET /download/ttl/apm_foced_299beae87d7f432f81863057f296051e.ttl HTTP/1.1" 200 -
+2026-05-24 23:49:19,323 [INFO]  * Detected change in 'C:\\Users\\sabaG_bkyr37m\\OneDrive\\Desktop\\apm_foced_flask\\FOCED.py', reloading
+2026-05-24 23:49:19,789 [INFO]  * Restarting with stat
+2026-05-24 23:49:27,287 [WARNING]  * Debugger is active!
+2026-05-24 23:49:27,290 [INFO]  * Debugger PIN: 155-907-068
+2026-05-24 23:49:38,351 [INFO] 127.0.0.1 - - [24/May/2026 23:49:38] "GET / HTTP/1.1" 200 -
+2026-05-24 23:49:49,678 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_f1b6a963e38a40e2b194c3f94856475f.xes
+2026-05-24 23:49:49,755 [INFO] Event 0adecde6-3b64-450c-9031-76b3a7bdfdce had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 73671aec-e019-4c35-ab22-ee2f4164e600 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 7564ba87-678d-4196-bccf-3f52b68615f9 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 1c3cbf55-7d1f-4067-bcdf-c31c7cd38f4e had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 5f326fe2-7666-4470-9bf8-9dc404b4ede4 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 3ea3c757-a5a7-4566-88aa-b49f972d5e09 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 717a778a-214e-42aa-ab9b-755a46cfe639 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 10fc49a4-4853-44c1-8841-2a7c51046f25 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 0fe45b1d-88de-4ec2-b95e-ccce5f715203 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 912ce924-4251-4f44-8cd8-01b528a8c034 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 42545d0c-55ea-43cf-af7a-0ae5929458fe had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event e47cfffb-a500-4c36-bf5a-f197172fc4b5 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 6dcb27d4-679c-4f39-8ed6-58e46f43811d had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event fed5efb0-f8fa-48dd-ab49-6922bef99693 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 50bdfc82-c2c2-4fb1-a1a5-bf1db4c914f9 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 8d0c9099-4b62-4648-94bb-c6b8e3f7dd9a had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event e0a00aed-fe80-42ec-beac-b98cfac1821f had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 2113b4dc-172b-4555-aa4e-5a3c2f58ee61 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 906c66ce-9f86-441a-95a5-61327db87680 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event a0674f2c-4485-4540-9b71-f8ad52e4c54a had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event 93a50033-972c-43d2-b899-0571886bd4a1 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,756 [INFO] Event c2549825-35ec-46ff-8f23-de70a2408da5 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 68107394-f195-455d-bc67-a4de3957010c had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 1ba2aaaf-9c2c-489e-9392-9fc5a7acf283 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 23a11cc1-304e-46d7-912d-89282c19b270 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 8117e17e-711e-447f-85ad-64e7b2ffeccf had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event c7b91625-8795-4134-ac4c-bc128fc718f6 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event fb8760e9-4087-4c41-9fe6-9d5f5915fe57 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event be63016f-8883-449a-bfc1-9c2900cc1148 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event a5cb0c84-91bb-4d80-81cf-13026c2bbe7b had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event f5a81c6e-6ae9-444e-a773-511dbac8b390 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event a6b73e97-5168-42b3-a571-07e2a7b41244 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 17921e45-da3b-4e0f-ab5e-4da5dd87bcaf had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 9fd8fa77-8e46-4828-a8e1-0ff6b100a7a9 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event f02b7f76-6f20-4849-9214-fa745a1844c6 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 6c5d1534-5e43-4138-a959-f2b3c1818f96 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event bdf4afc7-1616-4e1b-96cb-9239f1c11ccd had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 01379630-2c00-4106-8166-16f53b19c5a6 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event b790b450-8e8c-43a6-a6b4-d52a8e840657 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event f361fdc8-08a7-40e5-9409-bc3f27e18f08 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 7e305a53-d070-41cd-b94c-810e02485cb8 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 714acbf0-1b07-4043-b3cc-7719873a4e1d had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 74c1e70e-b9d3-4503-8acc-314f88cab202 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 4a8fa3c7-6fef-4f68-a0e1-76dc51ab0611 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event a4d8c6c0-1eb6-495d-83c9-7665fb96d609 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 703c94b4-29cf-4e1d-ba17-03a51116ec8d had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 6341c2c1-3f6f-4dee-97d4-dc429835af0e had 4 objects; trimmed to 3
+2026-05-24 23:49:49,757 [INFO] Event 3ce1a867-5d31-4ecd-a367-86ea1933c8ea had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event bc4fd5d7-9024-40b0-ae56-38bce8946f52 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event d4810adc-ece1-46b2-8c60-2b10092cb1b5 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event f0d580e0-00b5-48a7-9386-e81e1be3d7e5 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event b78e5498-f291-489c-b3a0-3f560d306bde had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event beb7acf6-bf62-4e88-92d0-346751d9bc33 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event ef49df01-5510-4d02-b377-802392715b13 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event 5c8d7e72-73ac-47a3-94f7-3e491b9f738e had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event 5e290fa0-5e17-4f3c-a1cf-bc519b7dca76 had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Event db650b69-722e-4357-aaab-faa3802c0f0f had 4 objects; trimmed to 3
+2026-05-24 23:49:49,758 [INFO] Total trimmed Observe links: 57
+2026-05-24 23:49:49,767 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260524T214949Z.json
+2026-05-24 23:49:50,035 [INFO] 127.0.0.1 - - [24/May/2026 23:49:50] "POST / HTTP/1.1" 200 -
+2026-05-24 23:49:52,367 [INFO] 127.0.0.1 - - [24/May/2026 23:49:52] "GET / HTTP/1.1" 200 -
+2026-05-24 23:49:53,985 [INFO] 127.0.0.1 - - [24/May/2026 23:49:53] "GET / HTTP/1.1" 200 -
+2026-05-24 23:50:02,321 [INFO] Parsing XES via pm4py: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_29504c5c7dd649f98b60fb5f445a955a.xes
+2026-05-24 23:50:02,348 [INFO] Event 92188adb-8431-458a-aecb-f0f43ce09250 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event f7b38076-fded-4d3a-812d-649e6cf05d7a had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 4f383b4b-9a60-42aa-9111-2d7c69a77a2e had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event a38e49c8-cc51-4ce1-a31d-4effb0b7a2aa had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 610c43b8-bada-4b94-8b36-e108790760c2 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 9ca2d448-4ca5-4f7e-8039-fabaca621688 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 7433e35b-c7b2-437d-95c1-2ea5e076e7d1 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event f42d105d-b2a0-44e1-87a6-e072de7a3e4e had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event e39f99e5-7951-4098-9481-a0f313f6e3ab had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event f5eada30-1b44-4d43-b48e-8784c36700a8 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event d99a2859-100d-4f1b-ae0e-bbc63cafd5f4 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 2d9b6356-2fa2-4d82-abdf-aa139508a9dd had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event d406cd46-9a90-4a70-9ebb-4437dd8a5d78 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event f4c773cc-93a7-45fd-b820-81f407e2cdbc had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event cdc172de-ec8a-45c4-84ae-1332d8fd0d2c had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 6aa620e8-9191-4db9-b828-1e6f1ae6d6e7 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 2a175f9b-c53f-4ce9-b052-a49fea403e96 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event cd4dd940-06be-4c7a-9c20-33255fe0a7e8 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event a1b3e2a6-bcf4-45e1-b5ef-3f68b018aa6d had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event cb750187-d762-4380-8f07-3111bb65ec73 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 5a6a95b3-8565-40a5-88c6-54365e3f3fca had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 95c015b5-38bf-4b63-bf5c-d10d448ceb72 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 8cfa54c5-2773-4386-b167-ac3d6f654d6c had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 4cb82dcc-9228-424e-8613-1bebb3b64c53 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,348 [INFO] Event 8db02e6b-d36b-486b-b9e6-ff7f541e2c44 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 7eb0aa93-b83c-47cb-8652-d35be5479f09 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 04f4c284-6bde-4e6c-b94a-771803861677 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 84798f0c-4574-45e5-b1a1-0d547dbc0a66 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 1197180c-4c31-46e6-97c2-ecc397374777 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 5792d9cd-d762-461e-afe0-2d1d3d4843e4 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event dc93fb10-ae28-483d-a429-7777dbb7d2d3 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event aa062451-f5be-4228-aed7-7fd786cd10e1 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event e4f663fb-6df3-405f-a71f-eeef357fc86e had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 3596b7d5-cc29-43da-8387-614c999c5946 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 85e8ef16-a33b-4172-9a21-18cd2c9f589a had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event d0dad5ad-849e-4a2e-bd98-988ccc37f8ff had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 105395d3-b383-48d9-aa2b-c6a01d14d074 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 5e80c5ad-4f22-48e9-8be6-3d157793a1cb had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 3f776da9-1532-4a78-8deb-14b15b980cdf had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event fda21f03-dd49-4f88-a870-7784ba8ed4bc had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event f83450dc-f987-4c74-ac32-452726db40bc had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 95c4d91a-bdfa-4620-971d-208c9a036479 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 52ab1fa8-ab01-4aab-9755-b211434fbf0a had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 10d25627-44f8-4c79-a623-3d2be0e188a7 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 486d8a61-bd7a-4cd4-ba2d-af844312e71b had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 7b5ee4fb-c480-4dd1-ace6-07bc5a54672d had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event b42e50b3-0a57-4642-b163-ff22d33de083 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 47ff3f5a-2ef1-42d7-aa28-4d958daa0772 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 6545b5d2-4561-4008-a597-38064b9fbd7b had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 5b41c415-57a9-4b1f-bfe9-5d398956abcf had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 0379c1fd-ae08-41f9-9a68-7b15247ab5c8 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 66a4e4db-613f-44a1-8f03-a3fe6b9600b6 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event cd99cf09-bd02-4fb1-8ba7-18d71e1bd8f4 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event aa8f09e8-2b49-4c7d-b219-db86863f7b14 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 7a99f052-cdf8-4326-90ee-4984c483d3e3 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event aec7cee5-b2dd-4d6e-9b1e-6e937fd84a9f had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Event 9d029a17-3b54-45ca-93ae-2b62487db0e1 had 4 objects; trimmed to 3
+2026-05-24 23:50:02,349 [INFO] Total trimmed Observe links: 57
+2026-05-24 23:50:02,355 [INFO] Backup written: C:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260524T215002Z.json
+2026-05-24 23:50:02,569 [INFO] 127.0.0.1 - - [24/May/2026 23:50:02] "POST / HTTP/1.1" 200 -
+2026-05-29 13:16:05,628 [INFO] 127.0.0.1 - - [29/May/2026 13:16:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-31 19:28:20,499 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-05-31 19:28:20,499 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-31 19:28:20,501 [INFO]  * Restarting with stat
+2026-05-31 19:28:24,690 [WARNING]  * Debugger is active!
+2026-05-31 19:28:24,693 [INFO]  * Debugger PIN: 183-733-861
+2026-05-31 19:28:58,763 [INFO] Parsing XES via pm4py: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_13f35073d158499dac417d463941fec6.xes
+2026-05-31 19:28:59,089 [INFO] Event 10bcd165-be1b-410d-88a8-b3618f44ccc5 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,090 [INFO] Event 39c50bd8-211f-44b8-8fac-3776d6cee87a had 4 objects; trimmed to 3
+2026-05-31 19:28:59,091 [INFO] Event 0501a2b1-a3e7-4100-876f-e111c66bd24b had 4 objects; trimmed to 3
+2026-05-31 19:28:59,091 [INFO] Event 363e93ca-7ea0-4ee3-967e-e2dc40decf41 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,092 [INFO] Event 38384f1f-b32a-4fb5-8380-ba1762c4d3a4 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,093 [INFO] Event 912aea6c-1f79-4125-a738-81879a0d092c had 4 objects; trimmed to 3
+2026-05-31 19:28:59,093 [INFO] Event fe300e11-4b2f-4f43-86ba-3d6a03a88a07 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,094 [INFO] Event e2207eca-533b-49f4-a7ac-e5cf802d3167 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,095 [INFO] Event e4686491-7486-49a0-86fa-dc9f144bde6f had 4 objects; trimmed to 3
+2026-05-31 19:28:59,095 [INFO] Event 9ad16684-9035-4d10-9a44-c8bd45d6f813 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,096 [INFO] Event 4798c2c7-a8e0-442b-af30-f90b36ee7f77 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,096 [INFO] Event 6d8239c4-ea3e-4bfc-87cb-7e99c19165aa had 4 objects; trimmed to 3
+2026-05-31 19:28:59,097 [INFO] Event 0b841c19-ee10-4fbc-a6bd-0cf32d699693 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,097 [INFO] Event 9e3ab00e-74d0-43d0-8c4b-b2f466e9133a had 4 objects; trimmed to 3
+2026-05-31 19:28:59,098 [INFO] Event a4c7525c-5342-45ae-a266-9a645ffea2ca had 4 objects; trimmed to 3
+2026-05-31 19:28:59,098 [INFO] Event 05856802-675c-468b-ab04-1c17bf744640 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,098 [INFO] Event 0f9a1096-59ea-492b-a5bf-4a3ab1ae69b1 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,098 [INFO] Event 1264bed5-aa22-4975-ac9d-c1d5bef4fc68 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,098 [INFO] Event 170d5042-39e6-4bc2-86f3-a6bf690a9b15 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,099 [INFO] Event 4ce67525-afd2-4c5d-af64-c5c2baea5b15 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,099 [INFO] Event 38058386-e013-4661-a804-0856d0fe2b12 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,100 [INFO] Event 9f3607e3-e270-4fc0-8892-cc5f996f8215 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,100 [INFO] Event 7647f913-06dc-496a-b4e6-8ee4f4e6e2ea had 4 objects; trimmed to 3
+2026-05-31 19:28:59,100 [INFO] Event 8beb159a-442d-4bba-8d18-b130b79f7286 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,100 [INFO] Event dff0b296-2a66-4065-8c39-bca8f6808222 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,101 [INFO] Event bfbe2bf8-ac24-40ad-b9ab-ce463e0c6ebb had 4 objects; trimmed to 3
+2026-05-31 19:28:59,101 [INFO] Event 03ba38c6-1022-432c-b11d-3e86954f5aa6 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,101 [INFO] Event 09aac925-390f-4d93-8a97-08f754c0c566 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,101 [INFO] Event 9929cb28-c7bb-4b0a-94b2-228b53732b8f had 4 objects; trimmed to 3
+2026-05-31 19:28:59,101 [INFO] Event fba48e65-ec35-4715-a96c-fa293701e901 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,102 [INFO] Event 7f7a0b47-845b-414e-8e18-294587e6fe6a had 4 objects; trimmed to 3
+2026-05-31 19:28:59,102 [INFO] Event cd27a1d0-2955-4df3-ad8a-aa1162810b42 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,102 [INFO] Event b8aa4619-0d18-4652-afcc-356288363525 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,102 [INFO] Event c9286220-bc35-4e80-839a-75361bc601e1 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,103 [INFO] Event 65f42ab5-440b-428c-b323-15952f14528b had 4 objects; trimmed to 3
+2026-05-31 19:28:59,103 [INFO] Event 68746c82-a76d-4def-aa73-69d3f0fe1d55 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,103 [INFO] Event a97c6779-594c-463b-802f-cba16ddef766 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,103 [INFO] Event 5eb20dd9-a061-4211-903c-7cd25616d2a8 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,103 [INFO] Event f450a8ad-9331-4252-a399-b574a8304394 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,103 [INFO] Event d4dc3c1e-25a4-4da8-ada2-ca041d3d0a30 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,103 [INFO] Event f63a8a01-2a96-4383-aac9-44dcb852fb09 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,104 [INFO] Event 7a1b14d7-adca-4e09-898b-921b974dd58b had 4 objects; trimmed to 3
+2026-05-31 19:28:59,104 [INFO] Event 54b90501-2d2f-4964-bb6c-af696a38d005 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,104 [INFO] Event cd30a20c-a5a9-465c-838b-e4479ca0aa75 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,104 [INFO] Event eea47866-ce07-48ee-af8f-b8bd33207f23 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,104 [INFO] Event 0c19172b-70f6-41b5-8cb7-fed1f0a4d885 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,105 [INFO] Event 897aab24-f94e-4e60-b81f-54e67410a609 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,105 [INFO] Event aa84f418-12ca-40da-a72e-5e6fb1d11936 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,105 [INFO] Event 29a56210-50ea-4466-a52c-3e10695f71f8 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,105 [INFO] Event c66d5aa9-baf8-487c-838c-dd233802694b had 4 objects; trimmed to 3
+2026-05-31 19:28:59,105 [INFO] Event 3ca26188-7002-49f9-a14e-8b61dcc52500 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,106 [INFO] Event fc219579-d341-498f-b25d-c32fcb9398d1 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,106 [INFO] Event 351f40be-94de-4d8e-bab1-6d24b1b0dbe0 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,106 [INFO] Event 561578cf-8533-4993-8a22-55a1df4f616a had 4 objects; trimmed to 3
+2026-05-31 19:28:59,106 [INFO] Event 07147b49-8dad-4822-af4d-65b2ddd18fce had 4 objects; trimmed to 3
+2026-05-31 19:28:59,107 [INFO] Event 84af7698-e256-423c-9875-5191ef956808 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,108 [INFO] Event fdbf0dc6-5402-478e-b271-f1f53458ca26 had 4 objects; trimmed to 3
+2026-05-31 19:28:59,108 [INFO] Total trimmed Observe links: 57
+2026-05-31 19:28:59,178 [INFO] Backup written: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260531T172859Z.json
+2026-05-31 19:29:01,064 [INFO] 127.0.0.1 - - [31/May/2026 19:29:01] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-05-31 19:29:01,270 [INFO] 127.0.0.1 - - [31/May/2026 19:29:01] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-31 19:29:02,308 [INFO] 127.0.0.1 - - [31/May/2026 19:29:02] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-05-31 19:29:02,320 [INFO] 127.0.0.1 - - [31/May/2026 19:29:02] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-05-31 19:29:02,580 [INFO] 127.0.0.1 - - [31/May/2026 19:29:02] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=HTKcHePHXyjULnHBDLno HTTP/1.1" 200 -
+2026-05-31 19:29:02,896 [INFO] 127.0.0.1 - - [31/May/2026 19:29:02] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-05-31 19:42:53,353 [INFO]  * Detected change in 'c:\\Users\\sabaG_bkyr37m\\OneDrive\\Desktop\\apm_foced_flask\\app.py', reloading
+2026-05-31 19:42:55,819 [INFO]  * Restarting with stat
+2026-05-31 19:43:16,606 [WARNING]  * Debugger is active!
+2026-05-31 19:43:16,630 [INFO]  * Debugger PIN: 183-733-861
+2026-05-31 19:43:49,621 [INFO] 127.0.0.1 - - [31/May/2026 19:43:49] "GET / HTTP/1.1" 200 -
+2026-05-31 19:44:02,687 [INFO] 127.0.0.1 - - [31/May/2026 19:44:02] "GET / HTTP/1.1" 200 -
+2026-05-31 19:44:19,441 [INFO] Parsing OCEL via pm4py: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_d77c36aef7d54831b6d22d86d9827801.jsonocel
+2026-05-31 19:44:19,588 [INFO] 127.0.0.1 - - [31/May/2026 19:44:19] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-05-31 19:44:19,618 [INFO] 127.0.0.1 - - [31/May/2026 19:44:19] "GET / HTTP/1.1" 200 -
+2026-05-31 19:44:36,656 [INFO] Parsing XES via pm4py: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_d89b007e00014918a209ac4b053e01c5.xes
+2026-05-31 19:44:36,865 [INFO] Backup written: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260531T174436Z.json
+2026-05-31 19:44:38,519 [INFO] 127.0.0.1 - - [31/May/2026 19:44:38] "POST / HTTP/1.1" 200 -
+2026-05-31 19:50:02,839 [INFO] Parsing XES via pm4py: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_48e00877a1ad4a4fac15cc0d2c976656.xes
+2026-05-31 19:50:02,882 [INFO] Backup written: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260531T175002Z.json
+2026-05-31 19:50:03,433 [INFO] 127.0.0.1 - - [31/May/2026 19:50:03] "POST / HTTP/1.1" 200 -
+2026-05-31 19:50:06,843 [INFO] 127.0.0.1 - - [31/May/2026 19:50:06] "GET / HTTP/1.1" 200 -
+2026-05-31 19:50:24,254 [INFO] Parsing XES via pm4py: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_d5cdbe051eba405e848cee98fe9eeaf1.xes
+2026-05-31 19:50:24,296 [INFO] Backup written: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260531T175024Z.json
+2026-05-31 19:50:24,658 [INFO] 127.0.0.1 - - [31/May/2026 19:50:24] "POST / HTTP/1.1" 200 -
+2026-05-31 19:51:05,430 [INFO] Parsing XES via pm4py: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_63d6121ecfa8443688ad82fb0f299571.xes
+2026-05-31 19:51:05,476 [INFO] Backup written: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260531T175105Z.json
+2026-05-31 19:51:06,034 [INFO] 127.0.0.1 - - [31/May/2026 19:51:06] "POST / HTTP/1.1" 200 -
+2026-05-31 19:59:43,329 [INFO]  * Detected change in 'c:\\Users\\sabaG_bkyr37m\\OneDrive\\Desktop\\apm_foced_flask\\app.py', reloading
+2026-05-31 19:59:45,412 [INFO]  * Restarting with stat
+2026-05-31 20:00:05,995 [WARNING]  * Debugger is active!
+2026-05-31 20:00:06,020 [INFO]  * Debugger PIN: 183-733-861
+2026-05-31 20:05:07,467 [INFO] 127.0.0.1 - - [31/May/2026 20:05:07] "GET / HTTP/1.1" 200 -
+2026-05-31 20:05:25,686 [INFO] Parsing XES via pm4py: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\uploads\input_6437da3ad3994d9bbf95eb0de7038e93.xes
+2026-05-31 20:05:25,700 [INFO] Backup written: c:\Users\sabaG_bkyr37m\OneDrive\Desktop\apm_foced_flask\backups\foced_backup_20260531T180525Z.json
+2026-05-31 20:05:25,878 [INFO] 127.0.0.1 - - [31/May/2026 20:05:25] "POST / HTTP/1.1" 200 -
+2026-06-16 01:40:02,856 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+2026-06-16 01:40:02,856 [INFO] [33mPress CTRL+C to quit[0m
+2026-06-16 01:40:02,858 [INFO]  * Restarting with stat
+2026-06-16 01:40:04,952 [WARNING]  * Debugger is active!
+2026-06-16 01:40:04,955 [INFO]  * Debugger PIN: 183-733-861
+2026-06-16 01:40:16,365 [INFO] 127.0.0.1 - - [16/Jun/2026 01:40:16] "GET / HTTP/1.1" 200 -
+2026-06-16 01:40:17,650 [INFO] 127.0.0.1 - - [16/Jun/2026 01:40:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -

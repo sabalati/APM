@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPARQL Query</title>
+  <style>
+    :root { --bg:#0b1220; --card:#121a2b; --card2:#0f1726; --text:#e8eefc; --muted:#9db0d0; --line:#24314b; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:linear-gradient(180deg, #0b1220, #111a2d 40%, #0b1220); color:var(--text); }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 18px 56px; }
+    .panel { background:rgba(18,26,43,.94); border:1px solid var(--line); border-radius:16px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+    .hd { padding:18px 20px 0; }
+    .bd { padding:18px 20px 20px; }
+    h1, h2 { margin:0 0 12px; }
+    p { color:var(--muted); line-height:1.55; }
+    textarea { width:100%; min-height: 260px; box-sizing:border-box; background:var(--card2); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:12px; font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    button, .btn { background:linear-gradient(90deg, #2f7cf6, #6c5ce7); color:white; border:0; border-radius:12px; padding:12px 16px; font-weight:700; cursor:pointer; text-decoration:none; display:inline-block; }
+    .btn.secondary { background:#23304a; border:1px solid var(--line); }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:14px; }
+    .flash { margin: 0 0 14px; padding: 12px 14px; border-radius: 12px; }
+    .flash.error { background:#3c1b1b; color:#ffd3d3; border:1px solid #7b2d2d; }
+    pre { background:#08101d; color:#d7e7ff; padding:14px; border-radius:12px; overflow:auto; border:1px solid var(--line); white-space: pre-wrap; word-break: break-word; }
+    table { width:100%; border-collapse: collapse; margin-top: 18px; }
+    th, td { border-bottom:1px solid var(--line); padding:10px 8px; text-align:left; vertical-align:top; }
+    th { background:rgba(255,255,255,.03); }
+    .muted { color:var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="panel">
+    <div class="hd">
+      <h1>SPARQL query</h1>
+      <p>Run SPARQL over the sample RDF graph. For uploaded logs, use the main page first to generate RDF/Turtle, then parse that RDF into the query graph if desired.</p>
+    </div>
+    <div class="bd">
+      {% if error %}
+        <div class="flash error">{{ error }}</div>
+      {% endif %}
+
+      <form method="POST">
+        <label for="query"><strong>SPARQL</strong></label>
+        <textarea id="query" name="query">{{ query }}</textarea>
+        <div class="actions">
+          <button type="submit">Run query</button>
+          <a class="btn secondary" href="{{ url_for('index') }}">Back to upload</a>
+          <a class="btn secondary" href="{{ url_for('download_sample') }}">Download sample TTL</a>
+        </div>
+      </form>
+
+      {% if rows and rows|length > 0 %}
+        <h2>Results</h2>
+        <table>
+          <thead>
+            <tr>
+              {% for key in rows[0].keys() %}
+                <th>{{ key }}</th>
+              {% endfor %}
+            </tr>
+          </thead>
+          <tbody>
+            {% for row in rows %}
+              <tr>
+                {% for value in row.values() %}
+                  <td>{{ value }}</td>
+                {% endfor %}
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      {% elif request.method == 'POST' and not error %}
+        <p class="muted">No rows returned.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+</body>
+</html>

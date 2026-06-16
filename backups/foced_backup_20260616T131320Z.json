@@ -1,0 +1,1546 @@
+{
+  "events": [
+    {
+      "id": "2dd268fa-4571-4699-a49b-a8e50f508013",
+      "activity": "01_HOOFD_010",
+      "timestamp": "2014-04-10T00:00:00+02:00",
+      "attrs": {
+        "question": "EMPTY",
+        "dateFinished": "2014-04-11 00:00:00",
+        "dueDate": "2014-04-16 11:16:44+02:00",
+        "action_code": "01_HOOFD_010",
+        "activityNameEN": "register submission date request",
+        "planned": "2014-04-14 11:16:44+02:00",
+        "monitoringResource": "560872",
+        "org:resource": "560872",
+        "activityNameNL": "registratie datum binnenkomst aanvraag",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "8e37c3d2-c622-478a-a944-805e58b24cd0",
+      "activity": "01_HOOFD_011",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "OLO berichtenverkeer actief",
+        "question": "False",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_011",
+        "activityNameEN": "OLO messaging active",
+        "planned": "2014-04-14 11:29:20+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "f6c80ad2-2b3e-4292-aee6-8559b01935fd",
+      "activity": "01_HOOFD_020",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "versturen ontvangstbevestiging",
+        "question": "True",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_020",
+        "activityNameEN": "send confirmation receipt",
+        "planned": "2014-04-14 11:29:20+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "25ef58af-075b-46e3-907c-15a09f95be4b",
+      "activity": "02_DRZ_010",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "question": "False",
+        "dateFinished": "2014-04-11 00:00:00",
+        "dueDate": "2014-04-18 11:34:17+02:00",
+        "action_code": "02_DRZ_010",
+        "activityNameEN": "forward to the competent authority",
+        "planned": "2014-04-14 11:34:17+02:00",
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "doorsturen aan bevoegd gezag",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "6da852ea-0458-4b12-b98c-5a18ce513ca4",
+      "activity": "04_BPT_005",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "reguliere procedure zonder MER",
+        "question": "True",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "04_BPT_005",
+        "activityNameEN": "regular procedure without MER",
+        "planned": "2014-04-14 11:34:20+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "06632777-c147-49cb-a994-dc83a7a38ff6",
+      "activity": "01_HOOFD_065_0",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "procedurebevestiging aanmaken",
+        "question": "False",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_065_0",
+        "activityNameEN": "create procedure confirmation",
+        "planned": "2014-04-14 11:34:25+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "30cb2625-e198-4c06-bba7-856d0085651f",
+      "activity": "01_HOOFD_110_0",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "deelzaken volledigheid aanmaken",
+        "question": "False",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_110_0",
+        "activityNameEN": "create subcases completeness",
+        "planned": "2014-04-14 11:34:27+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "7ebcfca8-7760-4d49-9e33-7463ca356960",
+      "activity": "01_HOOFD_100_0",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "publicatie document aanmaken",
+        "question": "False",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_100_0",
+        "activityNameEN": "create publication document",
+        "planned": "2014-04-14 11:35:32+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "a0893703-7a2f-4fcc-9b85-025d9b6664f6",
+      "activity": "01_HOOFD_061",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "WABOprocedure instellen",
+        "question": "EMPTY",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_061",
+        "activityNameEN": "start WABOprocedure",
+        "planned": "2014-04-14 11:34:24+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "664488c6-d9dd-46da-8425-bf283875ebe7",
+      "activity": "01_HOOFD_030_1",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "versturen ontvangstbevestiging",
+        "question": "EMPTY",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_030_1",
+        "activityNameEN": "send confirmation receipt",
+        "planned": "2014-04-14 11:29:21+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "34507f3d-93e7-4071-984b-f15cd95f74a2",
+      "activity": "01_HOOFD_015",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "fase aanvraag ontvangen",
+        "question": "EMPTY",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_015",
+        "activityNameEN": "phase application received",
+        "planned": "2014-04-14 11:29:20+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "6152ca47-e670-4040-92c3-7cc6ce3ed973",
+      "activity": "01_HOOFD_101",
+      "timestamp": "2014-04-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "registratie datum publicatie",
+        "question": "EMPTY",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_101",
+        "activityNameEN": "registration date publication",
+        "planned": "2014-04-14 11:34:27+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "5529cfc1-6741-4189-aa46-f50d4f975917",
+      "activity": "01_HOOFD_030_2",
+      "timestamp": "2014-04-14T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560872",
+        "activityNameNL": "invoeren verzenddatum ontvangstbevestiging",
+        "question": "EMPTY",
+        "dateFinished": "2014-04-11 00:00:00",
+        "action_code": "01_HOOFD_030_2",
+        "activityNameEN": "enter senddate acknowledgement",
+        "planned": "2014-04-14 11:34:17+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "25c08b34-a6df-4f51-a26b-bd42bbf2dc96",
+      "activity": "08_AWB45_005",
+      "timestamp": "2014-05-22T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "aanvraag volledig",
+        "question": "False",
+        "dateFinished": "2014-05-22 00:00:00",
+        "action_code": "08_AWB45_005",
+        "activityNameEN": "request complete",
+        "planned": "2014-05-23 16:16:59+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "b19d257c-4632-4542-a9b3-5834877b44a1",
+      "activity": "08_AWB45_010",
+      "timestamp": "2014-05-22T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "termijn aanleveren ontbrekende gegevens",
+        "question": "42",
+        "dateFinished": "2014-05-22 00:00:00",
+        "action_code": "08_AWB45_010",
+        "activityNameEN": "term for supplying missing data",
+        "planned": "2014-05-23 16:17:01+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "c68b098c-6163-4e0f-8913-8d98a1a9b1ee",
+      "activity": "08_AWB45_020_0",
+      "timestamp": "2014-05-22T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "brief opvragen ontbrekende gegevens aanmaken",
+        "question": "True",
+        "dateFinished": "2014-05-22 00:00:00",
+        "action_code": "08_AWB45_020_0",
+        "activityNameEN": "create letter requesting missing data",
+        "planned": "2014-05-23 16:17:03+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "6ee428ca-6a15-4a3e-ade3-559e16fc6e1e",
+      "activity": "01_HOOFD_180",
+      "timestamp": "2014-05-22T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "procedure verandering",
+        "question": "False",
+        "dateFinished": "2014-05-22 00:00:00",
+        "action_code": "01_HOOFD_180",
+        "activityNameEN": "procedure change",
+        "planned": "2014-04-14 11:35:43+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "a78eb3b6-4e3f-4601-9aff-b85093371876",
+      "activity": "08_AWB45_025",
+      "timestamp": "2014-05-22T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "fase aanvullende gegevens gevraagd",
+        "question": "EMPTY",
+        "dateFinished": "2014-05-22 00:00:00",
+        "action_code": "08_AWB45_025",
+        "activityNameEN": "phase asked additional information",
+        "planned": "2014-05-23 16:24:25+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "5607180c-85c6-492d-b567-85659ea7ebc8",
+      "activity": "08_AWB45_020_1",
+      "timestamp": "2014-05-22T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "opvragen ontbrekende gegevens",
+        "question": "EMPTY",
+        "dateFinished": "2014-05-22 00:00:00",
+        "action_code": "08_AWB45_020_1",
+        "activityNameEN": "retrieve missing data",
+        "planned": "2014-05-23 16:17:17+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "cdc98fe8-a382-48a2-863d-d9a0a173fb5b",
+      "activity": "08_AWB45_020_2",
+      "timestamp": "2014-05-23T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "invoeren verzenddatum opvragen ontbrekende gegevens",
+        "question": "EMPTY",
+        "dateFinished": "2014-05-22 00:00:00",
+        "action_code": "08_AWB45_020_2",
+        "activityNameEN": "enter senddate retrieve missing data",
+        "planned": "2014-05-23 16:24:18+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "490b2ef1-7e1c-4a7b-94a3-c91b0ffbfebe",
+      "activity": "08_AWB45_040",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "registreren ontvangst aanvullende gegevens",
+        "question": "9-7-2014 0:00:00",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "08_AWB45_040",
+        "activityNameEN": "enter receipt of additional data",
+        "planned": "2014-07-10 12:07:58+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "fff7ea23-77dd-4113-8631-2236e7794dac",
+      "activity": "08_AWB45_051_0",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "bevestiging ontvangst aanvullende gegevens versturen",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "08_AWB45_051_0",
+        "activityNameEN": "send confirmation receipt additional data",
+        "planned": "2014-07-10 12:08:06+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "d36dd165-0b6d-4454-88b1-9a7ff943800d",
+      "activity": "01_HOOFD_193",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "MER aanwezig bij aanvulling",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_193",
+        "activityNameEN": "MER present in supplement",
+        "planned": "2014-07-10 15:32:27+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "92ef7105-f736-4fff-80dc-defdafc1af68",
+      "activity": "08_AWB45_005",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "aanvraag volledig",
+        "question": "True",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "08_AWB45_005",
+        "activityNameEN": "request complete",
+        "planned": "2014-07-10 15:32:28+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "494173ce-a3b1-4d12-bf1a-1486ee8a65c6",
+      "activity": "01_HOOFD_196",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "procedureverandering na volledigheid",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_196",
+        "activityNameEN": "procedure change after completeness",
+        "planned": "2014-07-10 15:32:31+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "d762b1e2-65fe-4a68-b6b6-73fa4da76e3b",
+      "activity": "01_HOOFD_200",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "brief in behandeling versturen",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_200",
+        "activityNameEN": "send letter in progress",
+        "planned": "2014-07-10 15:32:33+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "9a4a2c7b-e7d4-45f3-baf0-8682eff98ffc",
+      "activity": "01_HOOFD_330",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "procedure verandering",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_330",
+        "activityNameEN": "procedure change",
+        "planned": "2014-07-10 15:32:37+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "3a2509f4-32b9-40f4-9055-83412e09e6e1",
+      "activity": "09_AH_I_010",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "artikel 34 WABO van toepassing",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "09_AH_I_010",
+        "activityNameEN": "article 34  WABO applies",
+        "planned": "2014-07-10 15:32:43+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "aca03a95-e65a-4f7c-98a3-82886110cb54",
+      "activity": "01_HOOFD_380",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "weigeringsgrond",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_380",
+        "activityNameEN": "grounds for refusal",
+        "planned": "2014-07-10 15:32:45+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "6733ef77-bc83-4f85-be69-37e9af6da9f4",
+      "activity": "01_HOOFD_430",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "belanghebbenden zienswijzen vragen",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_430",
+        "activityNameEN": "ask stakeholders views",
+        "planned": "2014-07-10 15:32:47+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "0102e7d8-eec5-4071-a357-ada35785e2b4",
+      "activity": "11_AH_II_010",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "aanhoudingsgrond van toepassing",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "11_AH_II_010",
+        "activityNameEN": "suspension ground applicable",
+        "planned": "2014-07-10 15:32:48+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "4869fbf9-18b6-44f5-a04b-bf1ba645a4b9",
+      "activity": "13_CRD_010",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "coördinatie van toepassing",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "13_CRD_010",
+        "activityNameEN": "coordination of application",
+        "planned": "2014-07-10 15:32:50+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "6278cfb5-1d48-48b9-8faa-20675a6aa1ac",
+      "activity": "01_HOOFD_480",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "van rechtswege",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_480",
+        "activityNameEN": "by law",
+        "planned": "2014-07-10 15:32:53+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "d191c6cd-2488-434b-bf9a-5c2ecca84e6b",
+      "activity": "01_HOOFD_490_2",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "besluitdatum voorafgaand aan beschikking",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_490_2",
+        "activityNameEN": "decision date prior to decision",
+        "planned": "2014-07-10 15:32:59+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "2386a528-3c72-45a3-a36a-b7e3c8210338",
+      "activity": "01_HOOFD_491",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "beschikking voorleggen",
+        "question": "False",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_491",
+        "activityNameEN": "submit decision",
+        "planned": "2014-07-10 15:49:58+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "2ee13ad5-a538-4ed7-9909-b5425ac8c945",
+      "activity": "08_AWB45_030",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "aanvullende gegevens ontvangen",
+        "question": "True",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "08_AWB45_030",
+        "activityNameEN": "receive additional information",
+        "planned": "2014-05-23 16:24:26+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "30594b20-816d-4d85-aa1d-5bc300e3b163",
+      "activity": "01_HOOFD_195",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "fase aanvraag ontvankelijk",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_195",
+        "activityNameEN": "phase application receptive",
+        "planned": "2014-07-10 15:32:31+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "1437355c-8acd-4673-b616-a4a4fc0e7bb4",
+      "activity": "01_HOOFD_494a",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "fase beschikking gereed",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_494a",
+        "activityNameEN": "phase decision ready",
+        "planned": "2014-07-10 15:50:01+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "60667cd0-0f29-4b1f-a70e-9af61057668e",
+      "activity": "01_HOOFD_490_4",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "genereren beschikking omgevingsvergunning",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_490_4",
+        "activityNameEN": "generating decision environmental permit",
+        "planned": "2014-07-10 15:33:05+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "dd409ed5-1be8-4cef-9c5a-537fae1d83c3",
+      "activity": "01_HOOFD_250_1",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "behandelen deelzaken inhoudelijkheid",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_250_1",
+        "activityNameEN": "treat subcases content",
+        "planned": "2014-07-10 15:32:35+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "9fdb253e-3c1a-421a-80ce-1f962e359339",
+      "activity": "01_HOOFD_490_1a",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "instellen besluitstatus",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_490_1a",
+        "activityNameEN": "set decision status",
+        "planned": "2014-07-10 15:32:55+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "8b486c5b-5120-4943-ab33-d1ac0df5e447",
+      "activity": "01_HOOFD_490_1",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "aanmaken besluit omgevingsvergunning",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_490_1",
+        "activityNameEN": "creating environmental permit decision",
+        "planned": "2014-07-10 15:32:54+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "4a69f5f8-0225-4271-8305-69a852f3f073",
+      "activity": "01_HOOFD_370",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "inhoudelijke beoordeling afgerond",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_370",
+        "activityNameEN": "assessment of content completed",
+        "planned": "2014-07-10 15:32:44+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "d732c995-dba4-4227-9786-0c42a6bdef58",
+      "activity": "08_AWB45_045",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "fase aanvullende gegevens ontvangen",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "08_AWB45_045",
+        "activityNameEN": "phase additional information received",
+        "planned": "2014-07-10 12:08:05+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "457b0d25-eef7-4ea3-935a-8035d870bc31",
+      "activity": "01_HOOFD_375",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "fase advies bekend",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_375",
+        "activityNameEN": "phase advice known",
+        "planned": "2014-07-10 15:32:45+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "ce495522-33ff-43cd-a021-f663d0b89982",
+      "activity": "01_HOOFD_250_2",
+      "timestamp": "2014-07-09T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "2670601",
+        "activityNameNL": "deelzaken inhoudelijkheid afgerond",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-09 00:00:00",
+        "action_code": "01_HOOFD_250_2",
+        "activityNameEN": "completed subcases content",
+        "planned": "2014-07-10 15:32:36+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "5dca74a2-0ec3-4cc7-bd08-36bb6dda6869",
+      "activity": "01_HOOFD_500",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "registreren bezwaar beroepstermijn",
+        "question": "42",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_500",
+        "activityNameEN": "register objection and appeal periods",
+        "planned": "2014-07-14 10:14:15+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "cdf697bd-d712-4934-87b6-48aab08d397b",
+      "activity": "01_HOOFD_510_0",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "begeleidende brief beschikking aanmaken",
+        "question": "True",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_510_0",
+        "activityNameEN": "creating cover letter decision",
+        "planned": "2014-07-14 10:14:43+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "3bda99c5-72b5-4f7c-8cab-2d3ae71ddf3f",
+      "activity": "01_HOOFD_510_1",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "afschrift beschikking omgevingsvergunning aan belanghebbenden",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_510_1",
+        "activityNameEN": "transcript decision environmental permit to stakeholders",
+        "planned": "2014-07-14 10:14:49+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "dce14184-a879-491e-8bbc-0203b6953ad8",
+      "activity": "01_HOOFD_532",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "controlehoofdzaak aanmaken",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_532",
+        "activityNameEN": "create monitoring case",
+        "planned": "2014-07-14 10:14:15+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "d9b21b4c-b4fe-4b79-814d-0d7427c35663",
+      "activity": "01_HOOFD_510_3",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "invoeren verzenddatum beschikking omgevingsvergunning",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_510_3",
+        "activityNameEN": "enter senddate decision environmental permit",
+        "planned": "2014-07-14 10:17:57+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "c5958868-7174-41bb-9fdd-4220b17c4078",
+      "activity": "01_HOOFD_515",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "fase beschikking verzonden",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_515",
+        "activityNameEN": "phase decision sent",
+        "planned": "2014-07-14 10:17:58+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "dee064ef-1c76-4315-a4df-2e5538b0efda",
+      "activity": "01_HOOFD_510_4",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "invoeren verzenddatum beschikking",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_510_4",
+        "activityNameEN": "enter senddate decision",
+        "planned": "2014-07-14 10:17:57+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "fe67bd08-c15d-4061-82e0-f22a58f206d1",
+      "activity": "01_HOOFD_495",
+      "timestamp": "2014-07-11T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "fase besluit genomen",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_495",
+        "activityNameEN": "phase decision taken",
+        "planned": "2014-07-14 10:14:15+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "93398226-3bcf-4021-956e-78d9d7beed3e",
+      "activity": "01_HOOFD_490_5",
+      "timestamp": "2014-07-17T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "2670601",
+        "org:resource": "560890",
+        "activityNameNL": "registreren datum besluit omgevingsvergunning2",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_490_5",
+        "activityNameEN": "record date of decision environmental permit",
+        "planned": "2014-07-10 15:50:01+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "4088577e-6ba3-48fc-927f-3d07556efdd6",
+      "activity": "01_HOOFD_510_2a",
+      "timestamp": "2014-07-17T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "instellen besluitfase:besluit vergunnen verzonden",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_510_2a",
+        "activityNameEN": "start decision phase decision permitting sent",
+        "planned": "2014-07-14 10:17:55+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "3079f1a3-2cad-49ad-b817-e6ce77955c41",
+      "activity": "01_HOOFD_490_5a",
+      "timestamp": "2014-07-17T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "instellen besluitfase:besluit vergunnen besloten",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_490_5a",
+        "activityNameEN": "set decision phase decision permitting decided",
+        "planned": "2014-07-14 10:14:12+02:00",
+        "lifecycle:transition": "complete"
+      }
+    },
+    {
+      "id": "9a3533f1-2fe4-4049-a9d4-9748346f2c0b",
+      "activity": "01_HOOFD_510_2",
+      "timestamp": "2014-07-17T00:00:00+02:00",
+      "attrs": {
+        "monitoringResource": "560890",
+        "org:resource": "560890",
+        "activityNameNL": "invoeren verzenddatum beschikking omgevingsvergunning",
+        "question": "EMPTY",
+        "dateFinished": "2014-07-11 00:00:00",
+        "action_code": "01_HOOFD_510_2",
+        "activityNameEN": "enter senddate decision environmental permit",
+        "planned": "2014-07-14 10:17:51+02:00",
+        "lifecycle:transition": "complete"
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "9996445",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "9996445"
+      }
+    },
+    {
+      "id": "res:560872",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "560872"
+      }
+    },
+    {
+      "id": "res:2670601",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "2670601"
+      }
+    },
+    {
+      "id": "res:560890",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "560890"
+      }
+    }
+  ],
+  "event_object": [
+    {
+      "event_id": "2dd268fa-4571-4699-a49b-a8e50f508013",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "2dd268fa-4571-4699-a49b-a8e50f508013",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "8e37c3d2-c622-478a-a944-805e58b24cd0",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "8e37c3d2-c622-478a-a944-805e58b24cd0",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "f6c80ad2-2b3e-4292-aee6-8559b01935fd",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "f6c80ad2-2b3e-4292-aee6-8559b01935fd",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "25ef58af-075b-46e3-907c-15a09f95be4b",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "25ef58af-075b-46e3-907c-15a09f95be4b",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "6da852ea-0458-4b12-b98c-5a18ce513ca4",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "6da852ea-0458-4b12-b98c-5a18ce513ca4",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "06632777-c147-49cb-a994-dc83a7a38ff6",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "06632777-c147-49cb-a994-dc83a7a38ff6",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "30cb2625-e198-4c06-bba7-856d0085651f",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "30cb2625-e198-4c06-bba7-856d0085651f",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "7ebcfca8-7760-4d49-9e33-7463ca356960",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "7ebcfca8-7760-4d49-9e33-7463ca356960",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "a0893703-7a2f-4fcc-9b85-025d9b6664f6",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "a0893703-7a2f-4fcc-9b85-025d9b6664f6",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "664488c6-d9dd-46da-8425-bf283875ebe7",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "664488c6-d9dd-46da-8425-bf283875ebe7",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "34507f3d-93e7-4071-984b-f15cd95f74a2",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "34507f3d-93e7-4071-984b-f15cd95f74a2",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "6152ca47-e670-4040-92c3-7cc6ce3ed973",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "6152ca47-e670-4040-92c3-7cc6ce3ed973",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "5529cfc1-6741-4189-aa46-f50d4f975917",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "5529cfc1-6741-4189-aa46-f50d4f975917",
+      "object_id": "res:560872",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "25c08b34-a6df-4f51-a26b-bd42bbf2dc96",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "25c08b34-a6df-4f51-a26b-bd42bbf2dc96",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "b19d257c-4632-4542-a9b3-5834877b44a1",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "b19d257c-4632-4542-a9b3-5834877b44a1",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "c68b098c-6163-4e0f-8913-8d98a1a9b1ee",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "c68b098c-6163-4e0f-8913-8d98a1a9b1ee",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "6ee428ca-6a15-4a3e-ade3-559e16fc6e1e",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "6ee428ca-6a15-4a3e-ade3-559e16fc6e1e",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "a78eb3b6-4e3f-4601-9aff-b85093371876",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "a78eb3b6-4e3f-4601-9aff-b85093371876",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "5607180c-85c6-492d-b567-85659ea7ebc8",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "5607180c-85c6-492d-b567-85659ea7ebc8",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "cdc98fe8-a382-48a2-863d-d9a0a173fb5b",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "cdc98fe8-a382-48a2-863d-d9a0a173fb5b",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "490b2ef1-7e1c-4a7b-94a3-c91b0ffbfebe",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "490b2ef1-7e1c-4a7b-94a3-c91b0ffbfebe",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "fff7ea23-77dd-4113-8631-2236e7794dac",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "fff7ea23-77dd-4113-8631-2236e7794dac",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d36dd165-0b6d-4454-88b1-9a7ff943800d",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "d36dd165-0b6d-4454-88b1-9a7ff943800d",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "92ef7105-f736-4fff-80dc-defdafc1af68",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "92ef7105-f736-4fff-80dc-defdafc1af68",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "494173ce-a3b1-4d12-bf1a-1486ee8a65c6",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "494173ce-a3b1-4d12-bf1a-1486ee8a65c6",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d762b1e2-65fe-4a68-b6b6-73fa4da76e3b",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "d762b1e2-65fe-4a68-b6b6-73fa4da76e3b",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "9a4a2c7b-e7d4-45f3-baf0-8682eff98ffc",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "9a4a2c7b-e7d4-45f3-baf0-8682eff98ffc",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "3a2509f4-32b9-40f4-9055-83412e09e6e1",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "3a2509f4-32b9-40f4-9055-83412e09e6e1",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "aca03a95-e65a-4f7c-98a3-82886110cb54",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "aca03a95-e65a-4f7c-98a3-82886110cb54",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "6733ef77-bc83-4f85-be69-37e9af6da9f4",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "6733ef77-bc83-4f85-be69-37e9af6da9f4",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "0102e7d8-eec5-4071-a357-ada35785e2b4",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "0102e7d8-eec5-4071-a357-ada35785e2b4",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "4869fbf9-18b6-44f5-a04b-bf1ba645a4b9",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "4869fbf9-18b6-44f5-a04b-bf1ba645a4b9",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "6278cfb5-1d48-48b9-8faa-20675a6aa1ac",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "6278cfb5-1d48-48b9-8faa-20675a6aa1ac",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d191c6cd-2488-434b-bf9a-5c2ecca84e6b",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "d191c6cd-2488-434b-bf9a-5c2ecca84e6b",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "2386a528-3c72-45a3-a36a-b7e3c8210338",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "2386a528-3c72-45a3-a36a-b7e3c8210338",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "2ee13ad5-a538-4ed7-9909-b5425ac8c945",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "2ee13ad5-a538-4ed7-9909-b5425ac8c945",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "30594b20-816d-4d85-aa1d-5bc300e3b163",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "30594b20-816d-4d85-aa1d-5bc300e3b163",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "1437355c-8acd-4673-b616-a4a4fc0e7bb4",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "1437355c-8acd-4673-b616-a4a4fc0e7bb4",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "60667cd0-0f29-4b1f-a70e-9af61057668e",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "60667cd0-0f29-4b1f-a70e-9af61057668e",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "dd409ed5-1be8-4cef-9c5a-537fae1d83c3",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "dd409ed5-1be8-4cef-9c5a-537fae1d83c3",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "9fdb253e-3c1a-421a-80ce-1f962e359339",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "9fdb253e-3c1a-421a-80ce-1f962e359339",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "8b486c5b-5120-4943-ab33-d1ac0df5e447",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "8b486c5b-5120-4943-ab33-d1ac0df5e447",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "4a69f5f8-0225-4271-8305-69a852f3f073",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "4a69f5f8-0225-4271-8305-69a852f3f073",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d732c995-dba4-4227-9786-0c42a6bdef58",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "d732c995-dba4-4227-9786-0c42a6bdef58",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "457b0d25-eef7-4ea3-935a-8035d870bc31",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "457b0d25-eef7-4ea3-935a-8035d870bc31",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "ce495522-33ff-43cd-a021-f663d0b89982",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "ce495522-33ff-43cd-a021-f663d0b89982",
+      "object_id": "res:2670601",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "5dca74a2-0ec3-4cc7-bd08-36bb6dda6869",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "5dca74a2-0ec3-4cc7-bd08-36bb6dda6869",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "cdf697bd-d712-4934-87b6-48aab08d397b",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "cdf697bd-d712-4934-87b6-48aab08d397b",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "3bda99c5-72b5-4f7c-8cab-2d3ae71ddf3f",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "3bda99c5-72b5-4f7c-8cab-2d3ae71ddf3f",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "dce14184-a879-491e-8bbc-0203b6953ad8",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "dce14184-a879-491e-8bbc-0203b6953ad8",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d9b21b4c-b4fe-4b79-814d-0d7427c35663",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "d9b21b4c-b4fe-4b79-814d-0d7427c35663",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "c5958868-7174-41bb-9fdd-4220b17c4078",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "c5958868-7174-41bb-9fdd-4220b17c4078",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "dee064ef-1c76-4315-a4df-2e5538b0efda",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "dee064ef-1c76-4315-a4df-2e5538b0efda",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "fe67bd08-c15d-4061-82e0-f22a58f206d1",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "fe67bd08-c15d-4061-82e0-f22a58f206d1",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "93398226-3bcf-4021-956e-78d9d7beed3e",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "93398226-3bcf-4021-956e-78d9d7beed3e",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "4088577e-6ba3-48fc-927f-3d07556efdd6",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "4088577e-6ba3-48fc-927f-3d07556efdd6",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "3079f1a3-2cad-49ad-b817-e6ce77955c41",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "3079f1a3-2cad-49ad-b817-e6ce77955c41",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "9a3533f1-2fe4-4049-a9d4-9748346f2c0b",
+      "object_id": "9996445",
+      "role": "case"
+    },
+    {
+      "event_id": "9a3533f1-2fe4-4049-a9d4-9748346f2c0b",
+      "object_id": "res:560890",
+      "role": "org:resource"
+    }
+  ]
+}

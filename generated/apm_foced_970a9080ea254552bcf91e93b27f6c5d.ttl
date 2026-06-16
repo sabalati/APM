@@ -1,0 +1,3997 @@
+@prefix ex: <http://example.org/apm-foced#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Agent a rdfs:Class .
+
+ex:Attr a rdfs:Class .
+
+ex:Event a rdfs:Class .
+
+ex:Explanation a rdfs:Class .
+
+ex:Frame a rdfs:Class .
+
+ex:Goal a rdfs:Class .
+
+ex:Object a rdfs:Class .
+
+ex:Observe a rdfs:Class .
+
+ex:Tool a rdfs:Class .
+
+ex:Violation a rdfs:Class .
+
+ex:activity a rdf:Property .
+
+ex:actualValue a rdf:Property .
+
+ex:allowedValue a rdf:Property .
+
+ex:hasAttr a rdf:Property .
+
+ex:hasExplanation a rdf:Property .
+
+ex:hasGoal a rdf:Property .
+
+ex:hasViolation a rdf:Property .
+
+ex:name a rdf:Property .
+
+ex:obsEvent a rdf:Property .
+
+ex:obsObject a rdf:Property .
+
+ex:observe-0 a ex:Observe ;
+    ex:obsEvent ex:event-2dd268fa_4571_4699_a49b_a8e50f508013 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-1 a ex:Observe ;
+    ex:obsEvent ex:event-2dd268fa_4571_4699_a49b_a8e50f508013 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-10 a ex:Observe ;
+    ex:obsEvent ex:event-06632777_c147_49cb_a994_dc83a7a38ff6 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-100 a ex:Observe ;
+    ex:obsEvent ex:event-d9b21b4c_b4fe_4b79_814d_0d7427c35663 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-101 a ex:Observe ;
+    ex:obsEvent ex:event-d9b21b4c_b4fe_4b79_814d_0d7427c35663 ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-102 a ex:Observe ;
+    ex:obsEvent ex:event-c5958868_7174_41bb_9fdd_4220b17c4078 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-103 a ex:Observe ;
+    ex:obsEvent ex:event-c5958868_7174_41bb_9fdd_4220b17c4078 ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-104 a ex:Observe ;
+    ex:obsEvent ex:event-dee064ef_1c76_4315_a4df_2e5538b0efda ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-105 a ex:Observe ;
+    ex:obsEvent ex:event-dee064ef_1c76_4315_a4df_2e5538b0efda ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-106 a ex:Observe ;
+    ex:obsEvent ex:event-fe67bd08_c15d_4061_82e0_f22a58f206d1 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-107 a ex:Observe ;
+    ex:obsEvent ex:event-fe67bd08_c15d_4061_82e0_f22a58f206d1 ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-108 a ex:Observe ;
+    ex:obsEvent ex:event-93398226_3bcf_4021_956e_78d9d7beed3e ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-109 a ex:Observe ;
+    ex:obsEvent ex:event-93398226_3bcf_4021_956e_78d9d7beed3e ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-11 a ex:Observe ;
+    ex:obsEvent ex:event-06632777_c147_49cb_a994_dc83a7a38ff6 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-110 a ex:Observe ;
+    ex:obsEvent ex:event-4088577e_6ba3_48fc_927f_3d07556efdd6 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-111 a ex:Observe ;
+    ex:obsEvent ex:event-4088577e_6ba3_48fc_927f_3d07556efdd6 ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-112 a ex:Observe ;
+    ex:obsEvent ex:event-3079f1a3_2cad_49ad_b817_e6ce77955c41 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-113 a ex:Observe ;
+    ex:obsEvent ex:event-3079f1a3_2cad_49ad_b817_e6ce77955c41 ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-114 a ex:Observe ;
+    ex:obsEvent ex:event-9a3533f1_2fe4_4049_a9d4_9748346f2c0b ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-115 a ex:Observe ;
+    ex:obsEvent ex:event-9a3533f1_2fe4_4049_a9d4_9748346f2c0b ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-12 a ex:Observe ;
+    ex:obsEvent ex:event-30cb2625_e198_4c06_bba7_856d0085651f ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-13 a ex:Observe ;
+    ex:obsEvent ex:event-30cb2625_e198_4c06_bba7_856d0085651f ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-14 a ex:Observe ;
+    ex:obsEvent ex:event-7ebcfca8_7760_4d49_9e33_7463ca356960 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-15 a ex:Observe ;
+    ex:obsEvent ex:event-7ebcfca8_7760_4d49_9e33_7463ca356960 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-16 a ex:Observe ;
+    ex:obsEvent ex:event-a0893703_7a2f_4fcc_9b85_025d9b6664f6 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-17 a ex:Observe ;
+    ex:obsEvent ex:event-a0893703_7a2f_4fcc_9b85_025d9b6664f6 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-18 a ex:Observe ;
+    ex:obsEvent ex:event-664488c6_d9dd_46da_8425_bf283875ebe7 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-19 a ex:Observe ;
+    ex:obsEvent ex:event-664488c6_d9dd_46da_8425_bf283875ebe7 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-2 a ex:Observe ;
+    ex:obsEvent ex:event-8e37c3d2_c622_478a_a944_805e58b24cd0 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-20 a ex:Observe ;
+    ex:obsEvent ex:event-34507f3d_93e7_4071_984b_f15cd95f74a2 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-21 a ex:Observe ;
+    ex:obsEvent ex:event-34507f3d_93e7_4071_984b_f15cd95f74a2 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-22 a ex:Observe ;
+    ex:obsEvent ex:event-6152ca47_e670_4040_92c3_7cc6ce3ed973 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-23 a ex:Observe ;
+    ex:obsEvent ex:event-6152ca47_e670_4040_92c3_7cc6ce3ed973 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-24 a ex:Observe ;
+    ex:obsEvent ex:event-5529cfc1_6741_4189_aa46_f50d4f975917 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-25 a ex:Observe ;
+    ex:obsEvent ex:event-5529cfc1_6741_4189_aa46_f50d4f975917 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-26 a ex:Observe ;
+    ex:obsEvent ex:event-25c08b34_a6df_4f51_a26b_bd42bbf2dc96 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-27 a ex:Observe ;
+    ex:obsEvent ex:event-25c08b34_a6df_4f51_a26b_bd42bbf2dc96 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-28 a ex:Observe ;
+    ex:obsEvent ex:event-b19d257c_4632_4542_a9b3_5834877b44a1 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-29 a ex:Observe ;
+    ex:obsEvent ex:event-b19d257c_4632_4542_a9b3_5834877b44a1 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-3 a ex:Observe ;
+    ex:obsEvent ex:event-8e37c3d2_c622_478a_a944_805e58b24cd0 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-30 a ex:Observe ;
+    ex:obsEvent ex:event-c68b098c_6163_4e0f_8913_8d98a1a9b1ee ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-31 a ex:Observe ;
+    ex:obsEvent ex:event-c68b098c_6163_4e0f_8913_8d98a1a9b1ee ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-32 a ex:Observe ;
+    ex:obsEvent ex:event-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-33 a ex:Observe ;
+    ex:obsEvent ex:event-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-34 a ex:Observe ;
+    ex:obsEvent ex:event-a78eb3b6_4e3f_4601_9aff_b85093371876 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-35 a ex:Observe ;
+    ex:obsEvent ex:event-a78eb3b6_4e3f_4601_9aff_b85093371876 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-36 a ex:Observe ;
+    ex:obsEvent ex:event-5607180c_85c6_492d_b567_85659ea7ebc8 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-37 a ex:Observe ;
+    ex:obsEvent ex:event-5607180c_85c6_492d_b567_85659ea7ebc8 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-38 a ex:Observe ;
+    ex:obsEvent ex:event-cdc98fe8_a382_48a2_863d_d9a0a173fb5b ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-39 a ex:Observe ;
+    ex:obsEvent ex:event-cdc98fe8_a382_48a2_863d_d9a0a173fb5b ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-4 a ex:Observe ;
+    ex:obsEvent ex:event-f6c80ad2_2b3e_4292_aee6_8559b01935fd ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-40 a ex:Observe ;
+    ex:obsEvent ex:event-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-41 a ex:Observe ;
+    ex:obsEvent ex:event-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-42 a ex:Observe ;
+    ex:obsEvent ex:event-fff7ea23_77dd_4113_8631_2236e7794dac ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-43 a ex:Observe ;
+    ex:obsEvent ex:event-fff7ea23_77dd_4113_8631_2236e7794dac ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-44 a ex:Observe ;
+    ex:obsEvent ex:event-d36dd165_0b6d_4454_88b1_9a7ff943800d ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-45 a ex:Observe ;
+    ex:obsEvent ex:event-d36dd165_0b6d_4454_88b1_9a7ff943800d ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-46 a ex:Observe ;
+    ex:obsEvent ex:event-92ef7105_f736_4fff_80dc_defdafc1af68 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-47 a ex:Observe ;
+    ex:obsEvent ex:event-92ef7105_f736_4fff_80dc_defdafc1af68 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-48 a ex:Observe ;
+    ex:obsEvent ex:event-494173ce_a3b1_4d12_bf1a_1486ee8a65c6 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-49 a ex:Observe ;
+    ex:obsEvent ex:event-494173ce_a3b1_4d12_bf1a_1486ee8a65c6 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-5 a ex:Observe ;
+    ex:obsEvent ex:event-f6c80ad2_2b3e_4292_aee6_8559b01935fd ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-50 a ex:Observe ;
+    ex:obsEvent ex:event-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-51 a ex:Observe ;
+    ex:obsEvent ex:event-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-52 a ex:Observe ;
+    ex:obsEvent ex:event-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-53 a ex:Observe ;
+    ex:obsEvent ex:event-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-54 a ex:Observe ;
+    ex:obsEvent ex:event-3a2509f4_32b9_40f4_9055_83412e09e6e1 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-55 a ex:Observe ;
+    ex:obsEvent ex:event-3a2509f4_32b9_40f4_9055_83412e09e6e1 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-56 a ex:Observe ;
+    ex:obsEvent ex:event-aca03a95_e65a_4f7c_98a3_82886110cb54 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-57 a ex:Observe ;
+    ex:obsEvent ex:event-aca03a95_e65a_4f7c_98a3_82886110cb54 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-58 a ex:Observe ;
+    ex:obsEvent ex:event-6733ef77_bc83_4f85_be69_37e9af6da9f4 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-59 a ex:Observe ;
+    ex:obsEvent ex:event-6733ef77_bc83_4f85_be69_37e9af6da9f4 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-6 a ex:Observe ;
+    ex:obsEvent ex:event-25ef58af_075b_46e3_907c_15a09f95be4b ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-60 a ex:Observe ;
+    ex:obsEvent ex:event-0102e7d8_eec5_4071_a357_ada35785e2b4 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-61 a ex:Observe ;
+    ex:obsEvent ex:event-0102e7d8_eec5_4071_a357_ada35785e2b4 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-62 a ex:Observe ;
+    ex:obsEvent ex:event-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-63 a ex:Observe ;
+    ex:obsEvent ex:event-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-64 a ex:Observe ;
+    ex:obsEvent ex:event-6278cfb5_1d48_48b9_8faa_20675a6aa1ac ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-65 a ex:Observe ;
+    ex:obsEvent ex:event-6278cfb5_1d48_48b9_8faa_20675a6aa1ac ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-66 a ex:Observe ;
+    ex:obsEvent ex:event-d191c6cd_2488_434b_bf9a_5c2ecca84e6b ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-67 a ex:Observe ;
+    ex:obsEvent ex:event-d191c6cd_2488_434b_bf9a_5c2ecca84e6b ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-68 a ex:Observe ;
+    ex:obsEvent ex:event-2386a528_3c72_45a3_a36a_b7e3c8210338 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-69 a ex:Observe ;
+    ex:obsEvent ex:event-2386a528_3c72_45a3_a36a_b7e3c8210338 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-7 a ex:Observe ;
+    ex:obsEvent ex:event-25ef58af_075b_46e3_907c_15a09f95be4b ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-70 a ex:Observe ;
+    ex:obsEvent ex:event-2ee13ad5_a538_4ed7_9909_b5425ac8c945 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-71 a ex:Observe ;
+    ex:obsEvent ex:event-2ee13ad5_a538_4ed7_9909_b5425ac8c945 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-72 a ex:Observe ;
+    ex:obsEvent ex:event-30594b20_816d_4d85_aa1d_5bc300e3b163 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-73 a ex:Observe ;
+    ex:obsEvent ex:event-30594b20_816d_4d85_aa1d_5bc300e3b163 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-74 a ex:Observe ;
+    ex:obsEvent ex:event-1437355c_8acd_4673_b616_a4a4fc0e7bb4 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-75 a ex:Observe ;
+    ex:obsEvent ex:event-1437355c_8acd_4673_b616_a4a4fc0e7bb4 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-76 a ex:Observe ;
+    ex:obsEvent ex:event-60667cd0_0f29_4b1f_a70e_9af61057668e ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-77 a ex:Observe ;
+    ex:obsEvent ex:event-60667cd0_0f29_4b1f_a70e_9af61057668e ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-78 a ex:Observe ;
+    ex:obsEvent ex:event-dd409ed5_1be8_4cef_9c5a_537fae1d83c3 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-79 a ex:Observe ;
+    ex:obsEvent ex:event-dd409ed5_1be8_4cef_9c5a_537fae1d83c3 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-8 a ex:Observe ;
+    ex:obsEvent ex:event-6da852ea_0458_4b12_b98c_5a18ce513ca4 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-80 a ex:Observe ;
+    ex:obsEvent ex:event-9fdb253e_3c1a_421a_80ce_1f962e359339 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-81 a ex:Observe ;
+    ex:obsEvent ex:event-9fdb253e_3c1a_421a_80ce_1f962e359339 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-82 a ex:Observe ;
+    ex:obsEvent ex:event-8b486c5b_5120_4943_ab33_d1ac0df5e447 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-83 a ex:Observe ;
+    ex:obsEvent ex:event-8b486c5b_5120_4943_ab33_d1ac0df5e447 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-84 a ex:Observe ;
+    ex:obsEvent ex:event-4a69f5f8_0225_4271_8305_69a852f3f073 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-85 a ex:Observe ;
+    ex:obsEvent ex:event-4a69f5f8_0225_4271_8305_69a852f3f073 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-86 a ex:Observe ;
+    ex:obsEvent ex:event-d732c995_dba4_4227_9786_0c42a6bdef58 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-87 a ex:Observe ;
+    ex:obsEvent ex:event-d732c995_dba4_4227_9786_0c42a6bdef58 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-88 a ex:Observe ;
+    ex:obsEvent ex:event-457b0d25_eef7_4ea3_935a_8035d870bc31 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-89 a ex:Observe ;
+    ex:obsEvent ex:event-457b0d25_eef7_4ea3_935a_8035d870bc31 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-9 a ex:Observe ;
+    ex:obsEvent ex:event-6da852ea_0458_4b12_b98c_5a18ce513ca4 ;
+    ex:obsObject ex:object-res_560872 ;
+    ex:role "org:resource" .
+
+ex:observe-90 a ex:Observe ;
+    ex:obsEvent ex:event-ce495522_33ff_43cd_a021_f663d0b89982 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-91 a ex:Observe ;
+    ex:obsEvent ex:event-ce495522_33ff_43cd_a021_f663d0b89982 ;
+    ex:obsObject ex:object-res_2670601 ;
+    ex:role "org:resource" .
+
+ex:observe-92 a ex:Observe ;
+    ex:obsEvent ex:event-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-93 a ex:Observe ;
+    ex:obsEvent ex:event-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869 ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-94 a ex:Observe ;
+    ex:obsEvent ex:event-cdf697bd_d712_4934_87b6_48aab08d397b ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-95 a ex:Observe ;
+    ex:obsEvent ex:event-cdf697bd_d712_4934_87b6_48aab08d397b ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-96 a ex:Observe ;
+    ex:obsEvent ex:event-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-97 a ex:Observe ;
+    ex:obsEvent ex:event-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:observe-98 a ex:Observe ;
+    ex:obsEvent ex:event-dce14184_a879_491e_8bbc_0203b6953ad8 ;
+    ex:obsObject ex:object-9996445 ;
+    ex:role "case" .
+
+ex:observe-99 a ex:Observe ;
+    ex:obsEvent ex:event-dce14184_a879_491e_8bbc_0203b6953ad8 ;
+    ex:obsObject ex:object-res_560890 ;
+    ex:role "org:resource" .
+
+ex:otype a rdf:Property .
+
+ex:performedBy a rdf:Property .
+
+ex:role a rdf:Property .
+
+ex:timestamp a rdf:Property .
+
+ex:underFrame a rdf:Property .
+
+ex:usedTool a rdf:Property .
+
+ex:value a rdf:Property .
+
+ex:violationType a rdf:Property .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "11_AH_II_010" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "suspension ground applicable" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "aanhoudingsgrond van toepassing" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:48+02:00" .
+
+ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_065_0" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "create procedure confirmation" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "procedurebevestiging aanmaken" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:34:25+02:00" .
+
+ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_494a" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase decision ready" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase beschikking gereed" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:50:01+02:00" .
+
+ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_491" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "submit decision" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "beschikking voorleggen" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:49:58+02:00" .
+
+ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_005" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "request complete" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "aanvraag volledig" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-05-22 00:00:00" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-05-23 16:16:59+02:00" .
+
+ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "02_DRZ_010" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "forward to the competent authority" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "doorsturen aan bevoegd gezag" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-dueDate a ex:Attr ;
+    ex:name "dueDate" ;
+    ex:value "2014-04-18 11:34:17+02:00" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:34:17+02:00" .
+
+ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_010" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "register submission date request" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "registratie datum binnenkomst aanvraag" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-dueDate a ex:Attr ;
+    ex:name "dueDate" ;
+    ex:value "2014-04-16 11:16:44+02:00" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560872" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:16:44+02:00" .
+
+ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_030" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "receive additional information" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "aanvullende gegevens ontvangen" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-05-23 16:24:26+02:00" .
+
+ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "True" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_195" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase application receptive" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase aanvraag ontvankelijk" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:31+02:00" .
+
+ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_490_5a" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "set decision phase decision permitting decided" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "instellen besluitfase:besluit vergunnen besloten" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:14:12+02:00" .
+
+ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_110_0" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "create subcases completeness" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "deelzaken volledigheid aanmaken" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:34:27+02:00" .
+
+ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_015" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase application received" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase aanvraag ontvangen" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:29:20+02:00" .
+
+ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "09_AH_I_010" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "article 34  WABO applies" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "artikel 34 WABO van toepassing" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:43+02:00" .
+
+ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_510_1" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "transcript decision environmental permit to stakeholders" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "afschrift beschikking omgevingsvergunning aan belanghebbenden" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:14:49+02:00" .
+
+ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_510_2a" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "start decision phase decision permitting sent" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "instellen besluitfase:besluit vergunnen verzonden" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:17:55+02:00" .
+
+ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_375" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase advice known" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase advies bekend" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:45+02:00" .
+
+ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "13_CRD_010" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "coordination of application" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "coördinatie van toepassing" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:50+02:00" .
+
+ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_040" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "enter receipt of additional data" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "registreren ontvangst aanvullende gegevens" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 12:07:58+02:00" .
+
+ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "9-7-2014 0:00:00" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_196" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "procedure change after completeness" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "procedureverandering na volledigheid" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:31+02:00" .
+
+ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_370" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "assessment of content completed" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "inhoudelijke beoordeling afgerond" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:44+02:00" .
+
+ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_030_2" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "enter senddate acknowledgement" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "invoeren verzenddatum ontvangstbevestiging" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:34:17+02:00" .
+
+ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_020_1" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "retrieve missing data" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "opvragen ontbrekende gegevens" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-05-22 00:00:00" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-05-23 16:17:17+02:00" .
+
+ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_500" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "register objection and appeal periods" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "registreren bezwaar beroepstermijn" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:14:15+02:00" .
+
+ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "42" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_490_4" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "generating decision environmental permit" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "genereren beschikking omgevingsvergunning" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:33:05+02:00" .
+
+ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_101" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "registration date publication" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "registratie datum publicatie" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:34:27+02:00" .
+
+ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_480" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "by law" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "van rechtswege" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:53+02:00" .
+
+ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_030_1" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "send confirmation receipt" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "versturen ontvangstbevestiging" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:29:21+02:00" .
+
+ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_430" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "ask stakeholders views" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "belanghebbenden zienswijzen vragen" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:47+02:00" .
+
+ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "04_BPT_005" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "regular procedure without MER" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "reguliere procedure zonder MER" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:34:20+02:00" .
+
+ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "True" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_180" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "procedure change" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "procedure verandering" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-05-22 00:00:00" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:35:43+02:00" .
+
+ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_100_0" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "create publication document" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "publicatie document aanmaken" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:35:32+02:00" .
+
+ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_490_1" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "creating environmental permit decision" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "aanmaken besluit omgevingsvergunning" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:54+02:00" .
+
+ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_011" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "OLO messaging active" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "OLO berichtenverkeer actief" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:29:20+02:00" .
+
+ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_005" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "request complete" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "aanvraag volledig" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:28+02:00" .
+
+ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "True" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_490_5" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "record date of decision environmental permit" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "registreren datum besluit omgevingsvergunning2" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:50:01+02:00" .
+
+ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_510_2" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "enter senddate decision environmental permit" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "invoeren verzenddatum beschikking omgevingsvergunning" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:17:51+02:00" .
+
+ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_330" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "procedure change" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "procedure verandering" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:37+02:00" .
+
+ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_490_1a" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "set decision status" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "instellen besluitstatus" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:55+02:00" .
+
+ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_061" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "start WABOprocedure" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "WABOprocedure instellen" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:34:24+02:00" .
+
+ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_025" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase asked additional information" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase aanvullende gegevens gevraagd" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-05-22 00:00:00" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-05-23 16:24:25+02:00" .
+
+ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_380" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "grounds for refusal" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "weigeringsgrond" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:45+02:00" .
+
+ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_010" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "term for supplying missing data" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "termijn aanleveren ontbrekende gegevens" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-05-22 00:00:00" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-05-23 16:17:01+02:00" .
+
+ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "42" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_515" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase decision sent" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase beschikking verzonden" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:17:58+02:00" .
+
+ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_020_0" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "create letter requesting missing data" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "brief opvragen ontbrekende gegevens aanmaken" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-05-22 00:00:00" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-05-23 16:17:03+02:00" .
+
+ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "True" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_020_2" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "enter senddate retrieve missing data" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "invoeren verzenddatum opvragen ontbrekende gegevens" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-05-22 00:00:00" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-05-23 16:24:18+02:00" .
+
+ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_510_0" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "creating cover letter decision" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "begeleidende brief beschikking aanmaken" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:14:43+02:00" .
+
+ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "True" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_250_2" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "completed subcases content" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "deelzaken inhoudelijkheid afgerond" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:36+02:00" .
+
+ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_490_2" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "decision date prior to decision" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "besluitdatum voorafgaand aan beschikking" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:59+02:00" .
+
+ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_193" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "MER present in supplement" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "MER aanwezig bij aanvulling" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:27+02:00" .
+
+ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_045" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase additional information received" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase aanvullende gegevens ontvangen" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 12:08:05+02:00" .
+
+ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_200" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "send letter in progress" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "brief in behandeling versturen" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:33+02:00" .
+
+ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_510_3" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "enter senddate decision environmental permit" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "invoeren verzenddatum beschikking omgevingsvergunning" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:17:57+02:00" .
+
+ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_532" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "create monitoring case" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "controlehoofdzaak aanmaken" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:14:15+02:00" .
+
+ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_250_1" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "treat subcases content" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "behandelen deelzaken inhoudelijkheid" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 15:32:35+02:00" .
+
+ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_510_4" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "enter senddate decision" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "invoeren verzenddatum beschikking" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:17:57+02:00" .
+
+ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_020" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "send confirmation receipt" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "versturen ontvangstbevestiging" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-04-11 00:00:00" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-04-14 11:29:20+02:00" .
+
+ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "True" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "01_HOOFD_495" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "phase decision taken" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "fase besluit genomen" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-11 00:00:00" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "560890" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-14 10:14:15+02:00" .
+
+ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "EMPTY" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-action_code a ex:Attr ;
+    ex:name "action_code" ;
+    ex:value "08_AWB45_051_0" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-activityNameEN a ex:Attr ;
+    ex:name "activityNameEN" ;
+    ex:value "send confirmation receipt additional data" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-activityNameNL a ex:Attr ;
+    ex:name "activityNameNL" ;
+    ex:value "bevestiging ontvangst aanvullende gegevens versturen" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-dateFinished a ex:Attr ;
+    ex:name "dateFinished" ;
+    ex:value "2014-07-09 00:00:00" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "complete" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-monitoringResource a ex:Attr ;
+    ex:name "monitoringResource" ;
+    ex:value "2670601" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-planned a ex:Attr ;
+    ex:name "planned" ;
+    ex:value "2014-07-10 12:08:06+02:00" .
+
+ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-question a ex:Attr ;
+    ex:name "question" ;
+    ex:value "False" .
+
+ex:attr-o-9996445-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "9996445" .
+
+ex:attr-o-res_2670601-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "2670601" .
+
+ex:attr-o-res_560872-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560872" .
+
+ex:attr-o-res_560890-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "560890" .
+
+ex:explanation-0102e7d8_eec5_4071_a357_ada35785e2b4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-06632777_c147_49cb_a994_dc83a7a38ff6 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-1437355c_8acd_4673_b616_a4a4fc0e7bb4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-2386a528_3c72_45a3_a36a_b7e3c8210338 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-25c08b34_a6df_4f51_a26b_bd42bbf2dc96 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-25ef58af_075b_46e3_907c_15a09f95be4b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-2dd268fa_4571_4699_a49b_a8e50f508013 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-2ee13ad5_a538_4ed7_9909_b5425ac8c945 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-30594b20_816d_4d85_aa1d_5bc300e3b163 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-3079f1a3_2cad_49ad_b817_e6ce77955c41 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-30cb2625_e198_4c06_bba7_856d0085651f a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-34507f3d_93e7_4071_984b_f15cd95f74a2 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-3a2509f4_32b9_40f4_9055_83412e09e6e1 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-4088577e_6ba3_48fc_927f_3d07556efdd6 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-457b0d25_eef7_4ea3_935a_8035d870bc31 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-494173ce_a3b1_4d12_bf1a_1486ee8a65c6 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-4a69f5f8_0225_4271_8305_69a852f3f073 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-5529cfc1_6741_4189_aa46_f50d4f975917 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-5607180c_85c6_492d_b567_85659ea7ebc8 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-60667cd0_0f29_4b1f_a70e_9af61057668e a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-6152ca47_e670_4040_92c3_7cc6ce3ed973 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-6278cfb5_1d48_48b9_8faa_20675a6aa1ac a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-664488c6_d9dd_46da_8425_bf283875ebe7 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-6733ef77_bc83_4f85_be69_37e9af6da9f4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-6da852ea_0458_4b12_b98c_5a18ce513ca4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-7ebcfca8_7760_4d49_9e33_7463ca356960 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-8b486c5b_5120_4943_ab33_d1ac0df5e447 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-8e37c3d2_c622_478a_a944_805e58b24cd0 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-92ef7105_f736_4fff_80dc_defdafc1af68 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-93398226_3bcf_4021_956e_78d9d7beed3e a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-9a3533f1_2fe4_4049_a9d4_9748346f2c0b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-9fdb253e_3c1a_421a_80ce_1f962e359339 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-a0893703_7a2f_4fcc_9b85_025d9b6664f6 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-a78eb3b6_4e3f_4601_9aff_b85093371876 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-aca03a95_e65a_4f7c_98a3_82886110cb54 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-b19d257c_4632_4542_a9b3_5834877b44a1 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-c5958868_7174_41bb_9fdd_4220b17c4078 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-c68b098c_6163_4e0f_8913_8d98a1a9b1ee a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-cdc98fe8_a382_48a2_863d_d9a0a173fb5b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-cdf697bd_d712_4934_87b6_48aab08d397b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-ce495522_33ff_43cd_a021_f663d0b89982 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-d191c6cd_2488_434b_bf9a_5c2ecca84e6b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-d36dd165_0b6d_4454_88b1_9a7ff943800d a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-d732c995_dba4_4227_9786_0c42a6bdef58 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-d9b21b4c_b4fe_4b79_814d_0d7427c35663 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-dce14184_a879_491e_8bbc_0203b6953ad8 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-dd409ed5_1be8_4cef_9c5a_537fae1d83c3 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-dee064ef_1c76_4315_a4df_2e5538b0efda a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-f6c80ad2_2b3e_4292_aee6_8559b01935fd a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-fe67bd08_c15d_4061_82e0_f22a58f206d1 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-fff7ea23_77dd_4113_8631_2236e7794dac a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:event-0102e7d8_eec5_4071_a357_ada35785e2b4 a ex:Event ;
+    ex:activity "11_AH_II_010" ;
+    ex:hasAttr ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-action_code,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-activityNameEN,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-activityNameNL,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-dateFinished,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-lifecycle_transition,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-monitoringResource,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-org_resource,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-planned,
+        ex:attr-e-0102e7d8_eec5_4071_a357_ada35785e2b4-question ;
+    ex:hasExplanation ex:explanation-0102e7d8_eec5_4071_a357_ada35785e2b4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-06632777_c147_49cb_a994_dc83a7a38ff6 a ex:Event ;
+    ex:activity "01_HOOFD_065_0" ;
+    ex:hasAttr ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-action_code,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-activityNameEN,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-activityNameNL,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-dateFinished,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-lifecycle_transition,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-monitoringResource,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-org_resource,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-planned,
+        ex:attr-e-06632777_c147_49cb_a994_dc83a7a38ff6-question ;
+    ex:hasExplanation ex:explanation-06632777_c147_49cb_a994_dc83a7a38ff6 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-1437355c_8acd_4673_b616_a4a4fc0e7bb4 a ex:Event ;
+    ex:activity "01_HOOFD_494a" ;
+    ex:hasAttr ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-action_code,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-activityNameEN,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-activityNameNL,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-dateFinished,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-lifecycle_transition,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-monitoringResource,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-org_resource,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-planned,
+        ex:attr-e-1437355c_8acd_4673_b616_a4a4fc0e7bb4-question ;
+    ex:hasExplanation ex:explanation-1437355c_8acd_4673_b616_a4a4fc0e7bb4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-2386a528_3c72_45a3_a36a_b7e3c8210338 a ex:Event ;
+    ex:activity "01_HOOFD_491" ;
+    ex:hasAttr ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-action_code,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-activityNameEN,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-activityNameNL,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-dateFinished,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-lifecycle_transition,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-monitoringResource,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-org_resource,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-planned,
+        ex:attr-e-2386a528_3c72_45a3_a36a_b7e3c8210338-question ;
+    ex:hasExplanation ex:explanation-2386a528_3c72_45a3_a36a_b7e3c8210338 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-25c08b34_a6df_4f51_a26b_bd42bbf2dc96 a ex:Event ;
+    ex:activity "08_AWB45_005" ;
+    ex:hasAttr ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-action_code,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-activityNameEN,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-activityNameNL,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-dateFinished,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-lifecycle_transition,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-monitoringResource,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-org_resource,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-planned,
+        ex:attr-e-25c08b34_a6df_4f51_a26b_bd42bbf2dc96-question ;
+    ex:hasExplanation ex:explanation-25c08b34_a6df_4f51_a26b_bd42bbf2dc96 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-05-22T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-25ef58af_075b_46e3_907c_15a09f95be4b a ex:Event ;
+    ex:activity "02_DRZ_010" ;
+    ex:hasAttr ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-action_code,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-activityNameEN,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-activityNameNL,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-dateFinished,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-dueDate,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-lifecycle_transition,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-monitoringResource,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-org_resource,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-planned,
+        ex:attr-e-25ef58af_075b_46e3_907c_15a09f95be4b-question ;
+    ex:hasExplanation ex:explanation-25ef58af_075b_46e3_907c_15a09f95be4b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-2dd268fa_4571_4699_a49b_a8e50f508013 a ex:Event ;
+    ex:activity "01_HOOFD_010" ;
+    ex:hasAttr ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-action_code,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-activityNameEN,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-activityNameNL,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-dateFinished,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-dueDate,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-lifecycle_transition,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-monitoringResource,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-org_resource,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-planned,
+        ex:attr-e-2dd268fa_4571_4699_a49b_a8e50f508013-question ;
+    ex:hasExplanation ex:explanation-2dd268fa_4571_4699_a49b_a8e50f508013 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-10T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-2ee13ad5_a538_4ed7_9909_b5425ac8c945 a ex:Event ;
+    ex:activity "08_AWB45_030" ;
+    ex:hasAttr ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-action_code,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-activityNameEN,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-activityNameNL,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-dateFinished,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-lifecycle_transition,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-monitoringResource,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-org_resource,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-planned,
+        ex:attr-e-2ee13ad5_a538_4ed7_9909_b5425ac8c945-question ;
+    ex:hasExplanation ex:explanation-2ee13ad5_a538_4ed7_9909_b5425ac8c945 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-30594b20_816d_4d85_aa1d_5bc300e3b163 a ex:Event ;
+    ex:activity "01_HOOFD_195" ;
+    ex:hasAttr ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-action_code,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-activityNameEN,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-activityNameNL,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-dateFinished,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-lifecycle_transition,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-monitoringResource,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-org_resource,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-planned,
+        ex:attr-e-30594b20_816d_4d85_aa1d_5bc300e3b163-question ;
+    ex:hasExplanation ex:explanation-30594b20_816d_4d85_aa1d_5bc300e3b163 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-3079f1a3_2cad_49ad_b817_e6ce77955c41 a ex:Event ;
+    ex:activity "01_HOOFD_490_5a" ;
+    ex:hasAttr ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-action_code,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-activityNameEN,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-activityNameNL,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-dateFinished,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-lifecycle_transition,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-monitoringResource,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-org_resource,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-planned,
+        ex:attr-e-3079f1a3_2cad_49ad_b817_e6ce77955c41-question ;
+    ex:hasExplanation ex:explanation-3079f1a3_2cad_49ad_b817_e6ce77955c41 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-17T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-30cb2625_e198_4c06_bba7_856d0085651f a ex:Event ;
+    ex:activity "01_HOOFD_110_0" ;
+    ex:hasAttr ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-action_code,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-activityNameEN,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-activityNameNL,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-dateFinished,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-lifecycle_transition,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-monitoringResource,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-org_resource,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-planned,
+        ex:attr-e-30cb2625_e198_4c06_bba7_856d0085651f-question ;
+    ex:hasExplanation ex:explanation-30cb2625_e198_4c06_bba7_856d0085651f ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-34507f3d_93e7_4071_984b_f15cd95f74a2 a ex:Event ;
+    ex:activity "01_HOOFD_015" ;
+    ex:hasAttr ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-action_code,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-activityNameEN,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-activityNameNL,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-dateFinished,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-lifecycle_transition,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-monitoringResource,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-org_resource,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-planned,
+        ex:attr-e-34507f3d_93e7_4071_984b_f15cd95f74a2-question ;
+    ex:hasExplanation ex:explanation-34507f3d_93e7_4071_984b_f15cd95f74a2 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-3a2509f4_32b9_40f4_9055_83412e09e6e1 a ex:Event ;
+    ex:activity "09_AH_I_010" ;
+    ex:hasAttr ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-action_code,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-activityNameEN,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-activityNameNL,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-dateFinished,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-lifecycle_transition,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-monitoringResource,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-org_resource,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-planned,
+        ex:attr-e-3a2509f4_32b9_40f4_9055_83412e09e6e1-question ;
+    ex:hasExplanation ex:explanation-3a2509f4_32b9_40f4_9055_83412e09e6e1 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f a ex:Event ;
+    ex:activity "01_HOOFD_510_1" ;
+    ex:hasAttr ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-action_code,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-activityNameEN,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-activityNameNL,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-dateFinished,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-lifecycle_transition,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-monitoringResource,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-org_resource,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-planned,
+        ex:attr-e-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f-question ;
+    ex:hasExplanation ex:explanation-3bda99c5_72b5_4f7c_8cab_2d3ae71ddf3f ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4088577e_6ba3_48fc_927f_3d07556efdd6 a ex:Event ;
+    ex:activity "01_HOOFD_510_2a" ;
+    ex:hasAttr ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-action_code,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-activityNameEN,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-activityNameNL,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-dateFinished,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-lifecycle_transition,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-monitoringResource,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-org_resource,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-planned,
+        ex:attr-e-4088577e_6ba3_48fc_927f_3d07556efdd6-question ;
+    ex:hasExplanation ex:explanation-4088577e_6ba3_48fc_927f_3d07556efdd6 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-17T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-457b0d25_eef7_4ea3_935a_8035d870bc31 a ex:Event ;
+    ex:activity "01_HOOFD_375" ;
+    ex:hasAttr ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-action_code,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-activityNameEN,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-activityNameNL,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-dateFinished,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-lifecycle_transition,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-monitoringResource,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-org_resource,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-planned,
+        ex:attr-e-457b0d25_eef7_4ea3_935a_8035d870bc31-question ;
+    ex:hasExplanation ex:explanation-457b0d25_eef7_4ea3_935a_8035d870bc31 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9 a ex:Event ;
+    ex:activity "13_CRD_010" ;
+    ex:hasAttr ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-action_code,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-activityNameEN,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-activityNameNL,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-dateFinished,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-lifecycle_transition,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-monitoringResource,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-org_resource,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-planned,
+        ex:attr-e-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9-question ;
+    ex:hasExplanation ex:explanation-4869fbf9_18b6_44f5_a04b_bf1ba645a4b9 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe a ex:Event ;
+    ex:activity "08_AWB45_040" ;
+    ex:hasAttr ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-action_code,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-activityNameEN,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-activityNameNL,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-dateFinished,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-lifecycle_transition,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-monitoringResource,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-org_resource,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-planned,
+        ex:attr-e-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe-question ;
+    ex:hasExplanation ex:explanation-490b2ef1_7e1c_4a7b_94a3_c91b0ffbfebe ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-494173ce_a3b1_4d12_bf1a_1486ee8a65c6 a ex:Event ;
+    ex:activity "01_HOOFD_196" ;
+    ex:hasAttr ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-action_code,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-activityNameEN,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-activityNameNL,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-dateFinished,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-lifecycle_transition,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-monitoringResource,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-org_resource,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-planned,
+        ex:attr-e-494173ce_a3b1_4d12_bf1a_1486ee8a65c6-question ;
+    ex:hasExplanation ex:explanation-494173ce_a3b1_4d12_bf1a_1486ee8a65c6 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4a69f5f8_0225_4271_8305_69a852f3f073 a ex:Event ;
+    ex:activity "01_HOOFD_370" ;
+    ex:hasAttr ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-action_code,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-activityNameEN,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-activityNameNL,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-dateFinished,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-lifecycle_transition,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-monitoringResource,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-org_resource,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-planned,
+        ex:attr-e-4a69f5f8_0225_4271_8305_69a852f3f073-question ;
+    ex:hasExplanation ex:explanation-4a69f5f8_0225_4271_8305_69a852f3f073 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-5529cfc1_6741_4189_aa46_f50d4f975917 a ex:Event ;
+    ex:activity "01_HOOFD_030_2" ;
+    ex:hasAttr ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-action_code,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-activityNameEN,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-activityNameNL,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-dateFinished,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-lifecycle_transition,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-monitoringResource,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-org_resource,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-planned,
+        ex:attr-e-5529cfc1_6741_4189_aa46_f50d4f975917-question ;
+    ex:hasExplanation ex:explanation-5529cfc1_6741_4189_aa46_f50d4f975917 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-14T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-5607180c_85c6_492d_b567_85659ea7ebc8 a ex:Event ;
+    ex:activity "08_AWB45_020_1" ;
+    ex:hasAttr ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-action_code,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-activityNameEN,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-activityNameNL,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-dateFinished,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-lifecycle_transition,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-monitoringResource,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-org_resource,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-planned,
+        ex:attr-e-5607180c_85c6_492d_b567_85659ea7ebc8-question ;
+    ex:hasExplanation ex:explanation-5607180c_85c6_492d_b567_85659ea7ebc8 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-05-22T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869 a ex:Event ;
+    ex:activity "01_HOOFD_500" ;
+    ex:hasAttr ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-action_code,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-activityNameEN,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-activityNameNL,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-dateFinished,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-lifecycle_transition,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-monitoringResource,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-org_resource,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-planned,
+        ex:attr-e-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869-question ;
+    ex:hasExplanation ex:explanation-5dca74a2_0ec3_4cc7_bd08_36bb6dda6869 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-60667cd0_0f29_4b1f_a70e_9af61057668e a ex:Event ;
+    ex:activity "01_HOOFD_490_4" ;
+    ex:hasAttr ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-action_code,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-activityNameEN,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-activityNameNL,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-dateFinished,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-lifecycle_transition,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-monitoringResource,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-org_resource,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-planned,
+        ex:attr-e-60667cd0_0f29_4b1f_a70e_9af61057668e-question ;
+    ex:hasExplanation ex:explanation-60667cd0_0f29_4b1f_a70e_9af61057668e ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-6152ca47_e670_4040_92c3_7cc6ce3ed973 a ex:Event ;
+    ex:activity "01_HOOFD_101" ;
+    ex:hasAttr ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-action_code,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-activityNameEN,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-activityNameNL,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-dateFinished,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-lifecycle_transition,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-monitoringResource,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-org_resource,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-planned,
+        ex:attr-e-6152ca47_e670_4040_92c3_7cc6ce3ed973-question ;
+    ex:hasExplanation ex:explanation-6152ca47_e670_4040_92c3_7cc6ce3ed973 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-6278cfb5_1d48_48b9_8faa_20675a6aa1ac a ex:Event ;
+    ex:activity "01_HOOFD_480" ;
+    ex:hasAttr ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-action_code,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-activityNameEN,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-activityNameNL,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-dateFinished,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-lifecycle_transition,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-monitoringResource,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-org_resource,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-planned,
+        ex:attr-e-6278cfb5_1d48_48b9_8faa_20675a6aa1ac-question ;
+    ex:hasExplanation ex:explanation-6278cfb5_1d48_48b9_8faa_20675a6aa1ac ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-664488c6_d9dd_46da_8425_bf283875ebe7 a ex:Event ;
+    ex:activity "01_HOOFD_030_1" ;
+    ex:hasAttr ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-action_code,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-activityNameEN,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-activityNameNL,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-dateFinished,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-lifecycle_transition,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-monitoringResource,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-org_resource,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-planned,
+        ex:attr-e-664488c6_d9dd_46da_8425_bf283875ebe7-question ;
+    ex:hasExplanation ex:explanation-664488c6_d9dd_46da_8425_bf283875ebe7 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-6733ef77_bc83_4f85_be69_37e9af6da9f4 a ex:Event ;
+    ex:activity "01_HOOFD_430" ;
+    ex:hasAttr ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-action_code,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-activityNameEN,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-activityNameNL,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-dateFinished,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-lifecycle_transition,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-monitoringResource,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-org_resource,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-planned,
+        ex:attr-e-6733ef77_bc83_4f85_be69_37e9af6da9f4-question ;
+    ex:hasExplanation ex:explanation-6733ef77_bc83_4f85_be69_37e9af6da9f4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-6da852ea_0458_4b12_b98c_5a18ce513ca4 a ex:Event ;
+    ex:activity "04_BPT_005" ;
+    ex:hasAttr ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-action_code,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-activityNameEN,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-activityNameNL,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-dateFinished,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-lifecycle_transition,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-monitoringResource,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-org_resource,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-planned,
+        ex:attr-e-6da852ea_0458_4b12_b98c_5a18ce513ca4-question ;
+    ex:hasExplanation ex:explanation-6da852ea_0458_4b12_b98c_5a18ce513ca4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e a ex:Event ;
+    ex:activity "01_HOOFD_180" ;
+    ex:hasAttr ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-action_code,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-activityNameEN,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-activityNameNL,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-dateFinished,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-lifecycle_transition,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-monitoringResource,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-org_resource,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-planned,
+        ex:attr-e-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e-question ;
+    ex:hasExplanation ex:explanation-6ee428ca_6a15_4a3e_ade3_559e16fc6e1e ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-05-22T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-7ebcfca8_7760_4d49_9e33_7463ca356960 a ex:Event ;
+    ex:activity "01_HOOFD_100_0" ;
+    ex:hasAttr ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-action_code,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-activityNameEN,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-activityNameNL,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-dateFinished,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-lifecycle_transition,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-monitoringResource,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-org_resource,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-planned,
+        ex:attr-e-7ebcfca8_7760_4d49_9e33_7463ca356960-question ;
+    ex:hasExplanation ex:explanation-7ebcfca8_7760_4d49_9e33_7463ca356960 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-8b486c5b_5120_4943_ab33_d1ac0df5e447 a ex:Event ;
+    ex:activity "01_HOOFD_490_1" ;
+    ex:hasAttr ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-action_code,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-activityNameEN,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-activityNameNL,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-dateFinished,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-lifecycle_transition,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-monitoringResource,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-org_resource,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-planned,
+        ex:attr-e-8b486c5b_5120_4943_ab33_d1ac0df5e447-question ;
+    ex:hasExplanation ex:explanation-8b486c5b_5120_4943_ab33_d1ac0df5e447 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-8e37c3d2_c622_478a_a944_805e58b24cd0 a ex:Event ;
+    ex:activity "01_HOOFD_011" ;
+    ex:hasAttr ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-action_code,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-activityNameEN,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-activityNameNL,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-dateFinished,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-lifecycle_transition,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-monitoringResource,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-org_resource,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-planned,
+        ex:attr-e-8e37c3d2_c622_478a_a944_805e58b24cd0-question ;
+    ex:hasExplanation ex:explanation-8e37c3d2_c622_478a_a944_805e58b24cd0 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-92ef7105_f736_4fff_80dc_defdafc1af68 a ex:Event ;
+    ex:activity "08_AWB45_005" ;
+    ex:hasAttr ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-action_code,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-activityNameEN,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-activityNameNL,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-dateFinished,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-lifecycle_transition,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-monitoringResource,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-org_resource,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-planned,
+        ex:attr-e-92ef7105_f736_4fff_80dc_defdafc1af68-question ;
+    ex:hasExplanation ex:explanation-92ef7105_f736_4fff_80dc_defdafc1af68 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-93398226_3bcf_4021_956e_78d9d7beed3e a ex:Event ;
+    ex:activity "01_HOOFD_490_5" ;
+    ex:hasAttr ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-action_code,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-activityNameEN,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-activityNameNL,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-dateFinished,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-lifecycle_transition,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-monitoringResource,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-org_resource,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-planned,
+        ex:attr-e-93398226_3bcf_4021_956e_78d9d7beed3e-question ;
+    ex:hasExplanation ex:explanation-93398226_3bcf_4021_956e_78d9d7beed3e ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-17T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-9a3533f1_2fe4_4049_a9d4_9748346f2c0b a ex:Event ;
+    ex:activity "01_HOOFD_510_2" ;
+    ex:hasAttr ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-action_code,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-activityNameEN,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-activityNameNL,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-dateFinished,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-lifecycle_transition,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-monitoringResource,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-org_resource,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-planned,
+        ex:attr-e-9a3533f1_2fe4_4049_a9d4_9748346f2c0b-question ;
+    ex:hasExplanation ex:explanation-9a3533f1_2fe4_4049_a9d4_9748346f2c0b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-17T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc a ex:Event ;
+    ex:activity "01_HOOFD_330" ;
+    ex:hasAttr ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-action_code,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-activityNameEN,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-activityNameNL,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-dateFinished,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-lifecycle_transition,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-monitoringResource,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-org_resource,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-planned,
+        ex:attr-e-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc-question ;
+    ex:hasExplanation ex:explanation-9a4a2c7b_e7d4_45f3_baf0_8682eff98ffc ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-9fdb253e_3c1a_421a_80ce_1f962e359339 a ex:Event ;
+    ex:activity "01_HOOFD_490_1a" ;
+    ex:hasAttr ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-action_code,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-activityNameEN,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-activityNameNL,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-dateFinished,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-lifecycle_transition,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-monitoringResource,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-org_resource,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-planned,
+        ex:attr-e-9fdb253e_3c1a_421a_80ce_1f962e359339-question ;
+    ex:hasExplanation ex:explanation-9fdb253e_3c1a_421a_80ce_1f962e359339 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a0893703_7a2f_4fcc_9b85_025d9b6664f6 a ex:Event ;
+    ex:activity "01_HOOFD_061" ;
+    ex:hasAttr ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-action_code,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-activityNameEN,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-activityNameNL,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-dateFinished,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-lifecycle_transition,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-monitoringResource,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-org_resource,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-planned,
+        ex:attr-e-a0893703_7a2f_4fcc_9b85_025d9b6664f6-question ;
+    ex:hasExplanation ex:explanation-a0893703_7a2f_4fcc_9b85_025d9b6664f6 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a78eb3b6_4e3f_4601_9aff_b85093371876 a ex:Event ;
+    ex:activity "08_AWB45_025" ;
+    ex:hasAttr ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-action_code,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-activityNameEN,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-activityNameNL,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-dateFinished,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-lifecycle_transition,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-monitoringResource,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-org_resource,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-planned,
+        ex:attr-e-a78eb3b6_4e3f_4601_9aff_b85093371876-question ;
+    ex:hasExplanation ex:explanation-a78eb3b6_4e3f_4601_9aff_b85093371876 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-05-22T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-aca03a95_e65a_4f7c_98a3_82886110cb54 a ex:Event ;
+    ex:activity "01_HOOFD_380" ;
+    ex:hasAttr ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-action_code,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-activityNameEN,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-activityNameNL,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-dateFinished,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-lifecycle_transition,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-monitoringResource,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-org_resource,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-planned,
+        ex:attr-e-aca03a95_e65a_4f7c_98a3_82886110cb54-question ;
+    ex:hasExplanation ex:explanation-aca03a95_e65a_4f7c_98a3_82886110cb54 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-b19d257c_4632_4542_a9b3_5834877b44a1 a ex:Event ;
+    ex:activity "08_AWB45_010" ;
+    ex:hasAttr ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-action_code,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-activityNameEN,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-activityNameNL,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-dateFinished,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-lifecycle_transition,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-monitoringResource,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-org_resource,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-planned,
+        ex:attr-e-b19d257c_4632_4542_a9b3_5834877b44a1-question ;
+    ex:hasExplanation ex:explanation-b19d257c_4632_4542_a9b3_5834877b44a1 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-05-22T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-c5958868_7174_41bb_9fdd_4220b17c4078 a ex:Event ;
+    ex:activity "01_HOOFD_515" ;
+    ex:hasAttr ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-action_code,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-activityNameEN,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-activityNameNL,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-dateFinished,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-lifecycle_transition,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-monitoringResource,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-org_resource,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-planned,
+        ex:attr-e-c5958868_7174_41bb_9fdd_4220b17c4078-question ;
+    ex:hasExplanation ex:explanation-c5958868_7174_41bb_9fdd_4220b17c4078 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-c68b098c_6163_4e0f_8913_8d98a1a9b1ee a ex:Event ;
+    ex:activity "08_AWB45_020_0" ;
+    ex:hasAttr ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-action_code,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-activityNameEN,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-activityNameNL,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-dateFinished,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-lifecycle_transition,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-monitoringResource,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-org_resource,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-planned,
+        ex:attr-e-c68b098c_6163_4e0f_8913_8d98a1a9b1ee-question ;
+    ex:hasExplanation ex:explanation-c68b098c_6163_4e0f_8913_8d98a1a9b1ee ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-05-22T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-cdc98fe8_a382_48a2_863d_d9a0a173fb5b a ex:Event ;
+    ex:activity "08_AWB45_020_2" ;
+    ex:hasAttr ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-action_code,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-activityNameEN,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-activityNameNL,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-dateFinished,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-lifecycle_transition,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-monitoringResource,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-org_resource,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-planned,
+        ex:attr-e-cdc98fe8_a382_48a2_863d_d9a0a173fb5b-question ;
+    ex:hasExplanation ex:explanation-cdc98fe8_a382_48a2_863d_d9a0a173fb5b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-05-23T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-cdf697bd_d712_4934_87b6_48aab08d397b a ex:Event ;
+    ex:activity "01_HOOFD_510_0" ;
+    ex:hasAttr ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-action_code,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-activityNameEN,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-activityNameNL,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-dateFinished,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-lifecycle_transition,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-monitoringResource,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-org_resource,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-planned,
+        ex:attr-e-cdf697bd_d712_4934_87b6_48aab08d397b-question ;
+    ex:hasExplanation ex:explanation-cdf697bd_d712_4934_87b6_48aab08d397b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-ce495522_33ff_43cd_a021_f663d0b89982 a ex:Event ;
+    ex:activity "01_HOOFD_250_2" ;
+    ex:hasAttr ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-action_code,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-activityNameEN,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-activityNameNL,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-dateFinished,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-lifecycle_transition,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-monitoringResource,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-org_resource,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-planned,
+        ex:attr-e-ce495522_33ff_43cd_a021_f663d0b89982-question ;
+    ex:hasExplanation ex:explanation-ce495522_33ff_43cd_a021_f663d0b89982 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d191c6cd_2488_434b_bf9a_5c2ecca84e6b a ex:Event ;
+    ex:activity "01_HOOFD_490_2" ;
+    ex:hasAttr ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-action_code,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-activityNameEN,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-activityNameNL,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-dateFinished,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-lifecycle_transition,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-monitoringResource,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-org_resource,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-planned,
+        ex:attr-e-d191c6cd_2488_434b_bf9a_5c2ecca84e6b-question ;
+    ex:hasExplanation ex:explanation-d191c6cd_2488_434b_bf9a_5c2ecca84e6b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d36dd165_0b6d_4454_88b1_9a7ff943800d a ex:Event ;
+    ex:activity "01_HOOFD_193" ;
+    ex:hasAttr ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-action_code,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-activityNameEN,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-activityNameNL,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-dateFinished,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-lifecycle_transition,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-monitoringResource,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-org_resource,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-planned,
+        ex:attr-e-d36dd165_0b6d_4454_88b1_9a7ff943800d-question ;
+    ex:hasExplanation ex:explanation-d36dd165_0b6d_4454_88b1_9a7ff943800d ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d732c995_dba4_4227_9786_0c42a6bdef58 a ex:Event ;
+    ex:activity "08_AWB45_045" ;
+    ex:hasAttr ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-action_code,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-activityNameEN,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-activityNameNL,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-dateFinished,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-lifecycle_transition,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-monitoringResource,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-org_resource,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-planned,
+        ex:attr-e-d732c995_dba4_4227_9786_0c42a6bdef58-question ;
+    ex:hasExplanation ex:explanation-d732c995_dba4_4227_9786_0c42a6bdef58 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b a ex:Event ;
+    ex:activity "01_HOOFD_200" ;
+    ex:hasAttr ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-action_code,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-activityNameEN,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-activityNameNL,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-dateFinished,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-lifecycle_transition,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-monitoringResource,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-org_resource,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-planned,
+        ex:attr-e-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b-question ;
+    ex:hasExplanation ex:explanation-d762b1e2_65fe_4a68_b6b6_73fa4da76e3b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d9b21b4c_b4fe_4b79_814d_0d7427c35663 a ex:Event ;
+    ex:activity "01_HOOFD_510_3" ;
+    ex:hasAttr ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-action_code,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-activityNameEN,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-activityNameNL,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-dateFinished,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-lifecycle_transition,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-monitoringResource,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-org_resource,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-planned,
+        ex:attr-e-d9b21b4c_b4fe_4b79_814d_0d7427c35663-question ;
+    ex:hasExplanation ex:explanation-d9b21b4c_b4fe_4b79_814d_0d7427c35663 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-dce14184_a879_491e_8bbc_0203b6953ad8 a ex:Event ;
+    ex:activity "01_HOOFD_532" ;
+    ex:hasAttr ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-action_code,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-activityNameEN,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-activityNameNL,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-dateFinished,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-lifecycle_transition,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-monitoringResource,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-org_resource,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-planned,
+        ex:attr-e-dce14184_a879_491e_8bbc_0203b6953ad8-question ;
+    ex:hasExplanation ex:explanation-dce14184_a879_491e_8bbc_0203b6953ad8 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-dd409ed5_1be8_4cef_9c5a_537fae1d83c3 a ex:Event ;
+    ex:activity "01_HOOFD_250_1" ;
+    ex:hasAttr ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-action_code,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-activityNameEN,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-activityNameNL,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-dateFinished,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-lifecycle_transition,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-monitoringResource,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-org_resource,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-planned,
+        ex:attr-e-dd409ed5_1be8_4cef_9c5a_537fae1d83c3-question ;
+    ex:hasExplanation ex:explanation-dd409ed5_1be8_4cef_9c5a_537fae1d83c3 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-dee064ef_1c76_4315_a4df_2e5538b0efda a ex:Event ;
+    ex:activity "01_HOOFD_510_4" ;
+    ex:hasAttr ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-action_code,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-activityNameEN,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-activityNameNL,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-dateFinished,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-lifecycle_transition,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-monitoringResource,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-org_resource,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-planned,
+        ex:attr-e-dee064ef_1c76_4315_a4df_2e5538b0efda-question ;
+    ex:hasExplanation ex:explanation-dee064ef_1c76_4315_a4df_2e5538b0efda ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-f6c80ad2_2b3e_4292_aee6_8559b01935fd a ex:Event ;
+    ex:activity "01_HOOFD_020" ;
+    ex:hasAttr ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-action_code,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-activityNameEN,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-activityNameNL,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-dateFinished,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-lifecycle_transition,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-monitoringResource,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-org_resource,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-planned,
+        ex:attr-e-f6c80ad2_2b3e_4292_aee6_8559b01935fd-question ;
+    ex:hasExplanation ex:explanation-f6c80ad2_2b3e_4292_aee6_8559b01935fd ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-04-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-fe67bd08_c15d_4061_82e0_f22a58f206d1 a ex:Event ;
+    ex:activity "01_HOOFD_495" ;
+    ex:hasAttr ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-action_code,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-activityNameEN,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-activityNameNL,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-dateFinished,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-lifecycle_transition,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-monitoringResource,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-org_resource,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-planned,
+        ex:attr-e-fe67bd08_c15d_4061_82e0_f22a58f206d1-question ;
+    ex:hasExplanation ex:explanation-fe67bd08_c15d_4061_82e0_f22a58f206d1 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-11T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-fff7ea23_77dd_4113_8631_2236e7794dac a ex:Event ;
+    ex:activity "08_AWB45_051_0" ;
+    ex:hasAttr ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-action_code,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-activityNameEN,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-activityNameNL,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-dateFinished,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-lifecycle_transition,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-monitoringResource,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-org_resource,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-planned,
+        ex:attr-e-fff7ea23_77dd_4113_8631_2236e7794dac-question ;
+    ex:hasExplanation ex:explanation-fff7ea23_77dd_4113_8631_2236e7794dac ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2014-07-09T00:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:object-res_560890 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_560890-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_560872 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_560872-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_2670601 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_2670601-org_resource ;
+    ex:otype "Resource" .
+
+ex:agent-agent_1 a ex:Agent .
+
+ex:frame-organizational_policy a ex:Frame .
+
+ex:goal-process_completion a ex:Goal .
+
+ex:object-9996445 a ex:Object ;
+    ex:hasAttr ex:attr-o-9996445-concept_name ;
+    ex:otype "Case" .
+
+ex:tool-foced_pipeline a ex:Tool .
+

@@ -1,0 +1,799 @@
+@prefix ex: <http://example.org/apm-foced#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Agent a rdfs:Class .
+
+ex:Attr a rdfs:Class .
+
+ex:Event a rdfs:Class .
+
+ex:Explanation a rdfs:Class .
+
+ex:Frame a rdfs:Class .
+
+ex:Goal a rdfs:Class .
+
+ex:Object a rdfs:Class .
+
+ex:Observe a rdfs:Class .
+
+ex:Tool a rdfs:Class .
+
+ex:activity a rdf:Property .
+
+ex:hasAttr a rdf:Property .
+
+ex:hasExplanation a rdf:Property .
+
+ex:hasGoal a rdf:Property .
+
+ex:name a rdf:Property .
+
+ex:obsEvent a rdf:Property .
+
+ex:obsObject a rdf:Property .
+
+ex:observe-0 a ex:Observe ;
+    ex:obsEvent ex:event-9870284a_96ef_494b_bb01_d0cfb9b96c68 ;
+    ex:obsObject ex:object-case_1 ;
+    ex:role "case" .
+
+ex:observe-1 a ex:Observe ;
+    ex:obsEvent ex:event-9870284a_96ef_494b_bb01_d0cfb9b96c68 ;
+    ex:obsObject ex:object-res_agent_1 ;
+    ex:role "org:resource" .
+
+ex:observe-10 a ex:Observe ;
+    ex:obsEvent ex:event-87640f0b_f146_44fc_8a7c_1cdd32b00d80 ;
+    ex:obsObject ex:object-case_3 ;
+    ex:role "case" .
+
+ex:observe-11 a ex:Observe ;
+    ex:obsEvent ex:event-87640f0b_f146_44fc_8a7c_1cdd32b00d80 ;
+    ex:obsObject ex:object-res_agent_6 ;
+    ex:role "org:resource" .
+
+ex:observe-12 a ex:Observe ;
+    ex:obsEvent ex:event-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65 ;
+    ex:obsObject ex:object-case_4 ;
+    ex:role "case" .
+
+ex:observe-13 a ex:Observe ;
+    ex:obsEvent ex:event-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65 ;
+    ex:obsObject ex:object-res_agent_7 ;
+    ex:role "org:resource" .
+
+ex:observe-14 a ex:Observe ;
+    ex:obsEvent ex:event-89ebb072_63bf_4e62_9635_c5035654b8dd ;
+    ex:obsObject ex:object-case_4 ;
+    ex:role "case" .
+
+ex:observe-15 a ex:Observe ;
+    ex:obsEvent ex:event-89ebb072_63bf_4e62_9635_c5035654b8dd ;
+    ex:obsObject ex:object-res_agent_8 ;
+    ex:role "org:resource" .
+
+ex:observe-16 a ex:Observe ;
+    ex:obsEvent ex:event-f6249981_28a4_42b5_a97d_71f7cb7b11d7 ;
+    ex:obsObject ex:object-case_5 ;
+    ex:role "case" .
+
+ex:observe-17 a ex:Observe ;
+    ex:obsEvent ex:event-f6249981_28a4_42b5_a97d_71f7cb7b11d7 ;
+    ex:obsObject ex:object-res_agent_9 ;
+    ex:role "org:resource" .
+
+ex:observe-18 a ex:Observe ;
+    ex:obsEvent ex:event-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee ;
+    ex:obsObject ex:object-case_5 ;
+    ex:role "case" .
+
+ex:observe-19 a ex:Observe ;
+    ex:obsEvent ex:event-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee ;
+    ex:obsObject ex:object-res_agent_10 ;
+    ex:role "org:resource" .
+
+ex:observe-2 a ex:Observe ;
+    ex:obsEvent ex:event-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9 ;
+    ex:obsObject ex:object-case_1 ;
+    ex:role "case" .
+
+ex:observe-3 a ex:Observe ;
+    ex:obsEvent ex:event-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9 ;
+    ex:obsObject ex:object-res_agent_2 ;
+    ex:role "org:resource" .
+
+ex:observe-4 a ex:Observe ;
+    ex:obsEvent ex:event-a04db634_d69e_462e_9539_37b9c432c0bf ;
+    ex:obsObject ex:object-case_2 ;
+    ex:role "case" .
+
+ex:observe-5 a ex:Observe ;
+    ex:obsEvent ex:event-a04db634_d69e_462e_9539_37b9c432c0bf ;
+    ex:obsObject ex:object-res_agent_3 ;
+    ex:role "org:resource" .
+
+ex:observe-6 a ex:Observe ;
+    ex:obsEvent ex:event-fdfc439b_8d73_442f_b4e7_9ac6e7690d68 ;
+    ex:obsObject ex:object-case_2 ;
+    ex:role "case" .
+
+ex:observe-7 a ex:Observe ;
+    ex:obsEvent ex:event-fdfc439b_8d73_442f_b4e7_9ac6e7690d68 ;
+    ex:obsObject ex:object-res_agent_4 ;
+    ex:role "org:resource" .
+
+ex:observe-8 a ex:Observe ;
+    ex:obsEvent ex:event-2070739d_328c_470c_98fc_a3db03ff458a ;
+    ex:obsObject ex:object-case_3 ;
+    ex:role "case" .
+
+ex:observe-9 a ex:Observe ;
+    ex:obsEvent ex:event-2070739d_328c_470c_98fc_a3db03ff458a ;
+    ex:obsObject ex:object-res_agent_5 ;
+    ex:role "org:resource" .
+
+ex:otype a rdf:Property .
+
+ex:performedBy a rdf:Property .
+
+ex:role a rdf:Property .
+
+ex:timestamp a rdf:Property .
+
+ex:underFrame a rdf:Property .
+
+ex:usedTool a rdf:Property .
+
+ex:value a rdf:Property .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Opened compliance incident." .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "compliance_policy" .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "incident_handling" .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "auditor" .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "audit_dashboard" .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-ocel_oid_casefile_1 a ex:Attr ;
+    ex:name "ocel:oid:casefile_1" ;
+    ex:value "casefile_1" .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-ocel_oid_ticket_1 a ex:Attr ;
+    ex:name "ocel:oid:ticket_1" ;
+    ex:value "ticket_1" .
+
+ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_5" .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Approved review after checks." .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "procurement_policy" .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "approval" .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "approver" .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "contract_tool" .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-ocel_oid_record_1 a ex:Attr ;
+    ex:name "ocel:oid:record_1" ;
+    ex:value "record_1" .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-ocel_oid_review_1 a ex:Attr ;
+    ex:name "ocel:oid:review_1" ;
+    ex:value "review_1" .
+
+ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_10" .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Investigated issue and recorded findings." .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "compliance_policy" .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "root_cause_analysis" .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "process_worker" .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "rule_engine" .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-ocel_oid_casefile_1 a ex:Attr ;
+    ex:name "ocel:oid:casefile_1" ;
+    ex:value "casefile_1" .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-ocel_oid_ticket_1 a ex:Attr ;
+    ex:name "ocel:oid:ticket_1" ;
+    ex:value "ticket_1" .
+
+ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_6" .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Completed assigned task." .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "organizational_policy" .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "task_completion" .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "process_worker" .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "foced_pipeline" .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-ocel_oid_person_1 a ex:Attr ;
+    ex:name "ocel:oid:person_1" ;
+    ex:value "person_1" .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-ocel_oid_task_1 a ex:Attr ;
+    ex:name "ocel:oid:task_1" ;
+    ex:value "task_1" .
+
+ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_8" .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Created the request under policy frame." .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "organizational_policy" .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "process_completion" .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "process_worker" .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "foced_pipeline" .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-ocel_oid_doc_1 a ex:Attr ;
+    ex:name "ocel:oid:doc_1" ;
+    ex:value "doc_1" .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-ocel_oid_order_1 a ex:Attr ;
+    ex:name "ocel:oid:order_1" ;
+    ex:value "order_1" .
+
+ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_1" .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Submitted application through portal." .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "procurement_policy" .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "application_submission" .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "buyer_agent" .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "procurement_portal" .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-ocel_oid_app_1 a ex:Attr ;
+    ex:name "ocel:oid:app_1" ;
+    ex:value "app_1" .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-ocel_oid_user_1 a ex:Attr ;
+    ex:name "ocel:oid:user_1" ;
+    ex:value "user_1" .
+
+ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_3" .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Assigned task to responsible worker." .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "organizational_policy" .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "task_allocation" .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "supervisor" .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "notification_service" .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-ocel_oid_person_1 a ex:Attr ;
+    ex:name "ocel:oid:person_1" ;
+    ex:value "person_1" .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-ocel_oid_task_1 a ex:Attr ;
+    ex:name "ocel:oid:task_1" ;
+    ex:value "task_1" .
+
+ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_7" .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Reviewed the request for compliance." .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "organizational_policy" .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "quality_check" .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "supervisor" .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "audit_dashboard" .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-ocel_oid_doc_1 a ex:Attr ;
+    ex:name "ocel:oid:doc_1" ;
+    ex:value "doc_1" .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-ocel_oid_order_1 a ex:Attr ;
+    ex:name "ocel:oid:order_1" ;
+    ex:value "order_1" .
+
+ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_2" .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Started procurement review." .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "procurement_policy" .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "review_start" .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "buyer_agent" .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "procurement_portal" .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-ocel_oid_record_1 a ex:Attr ;
+    ex:name "ocel:oid:record_1" ;
+    ex:value "record_1" .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-ocel_oid_review_1 a ex:Attr ;
+    ex:name "ocel:oid:review_1" ;
+    ex:value "review_1" .
+
+ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_9" .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_explanation a ex:Attr ;
+    ex:name "apm:explanation" ;
+    ex:value "Validated application data." .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_frame a ex:Attr ;
+    ex:name "apm:frame" ;
+    ex:value "procurement_policy" .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_goal a ex:Attr ;
+    ex:name "apm:goal" ;
+    ex:value "validation" .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_role a ex:Attr ;
+    ex:name "apm:role" ;
+    ex:value "approver" .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_tool a ex:Attr ;
+    ex:name "apm:tool" ;
+    ex:value "contract_tool" .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-ocel_oid_app_1 a ex:Attr ;
+    ex:name "ocel:oid:app_1" ;
+    ex:value "app_1" .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-ocel_oid_user_1 a ex:Attr ;
+    ex:name "ocel:oid:user_1" ;
+    ex:value "user_1" .
+
+ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_4" .
+
+ex:attr-o-case_1-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "case_1" .
+
+ex:attr-o-case_2-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "case_2" .
+
+ex:attr-o-case_3-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "case_3" .
+
+ex:attr-o-case_4-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "case_4" .
+
+ex:attr-o-case_5-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "case_5" .
+
+ex:attr-o-res_agent_1-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_1" .
+
+ex:attr-o-res_agent_10-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_10" .
+
+ex:attr-o-res_agent_2-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_2" .
+
+ex:attr-o-res_agent_3-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_3" .
+
+ex:attr-o-res_agent_4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_4" .
+
+ex:attr-o-res_agent_5-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_5" .
+
+ex:attr-o-res_agent_6-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_6" .
+
+ex:attr-o-res_agent_7-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_7" .
+
+ex:attr-o-res_agent_8-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_8" .
+
+ex:attr-o-res_agent_9-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "agent_9" .
+
+ex:explanation-2070739d_328c_470c_98fc_a3db03ff458a a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-87640f0b_f146_44fc_8a7c_1cdd32b00d80 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-89ebb072_63bf_4e62_9635_c5035654b8dd a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-9870284a_96ef_494b_bb01_d0cfb9b96c68 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-a04db634_d69e_462e_9539_37b9c432c0bf a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-f6249981_28a4_42b5_a97d_71f7cb7b11d7 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:explanation-fdfc439b_8d73_442f_b4e7_9ac6e7690d68 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints" .
+
+ex:object-res_agent_1 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_1-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_10 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_10-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_2 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_2-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_3 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_3-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_4 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_4-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_5 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_5-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_6 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_6-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_7 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_7-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_8 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_8-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_agent_9 a ex:Object ;
+    ex:hasAttr ex:attr-o-res_agent_9-org_resource ;
+    ex:otype "Resource" .
+
+ex:event-2070739d_328c_470c_98fc_a3db03ff458a a ex:Event ;
+    ex:activity "Open Ticket" ;
+    ex:hasAttr ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_explanation,
+        ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_frame,
+        ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_goal,
+        ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_role,
+        ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-apm_tool,
+        ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-ocel_oid_casefile_1,
+        ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-ocel_oid_ticket_1,
+        ex:attr-e-2070739d_328c_470c_98fc_a3db03ff458a-org_resource ;
+    ex:hasExplanation ex:explanation-2070739d_328c_470c_98fc_a3db03ff458a ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T08:45:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee a ex:Event ;
+    ex:activity "Approve Review" ;
+    ex:hasAttr ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_explanation,
+        ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_frame,
+        ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_goal,
+        ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_role,
+        ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-apm_tool,
+        ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-ocel_oid_record_1,
+        ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-ocel_oid_review_1,
+        ex:attr-e-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee-org_resource ;
+    ex:hasExplanation ex:explanation-5fb69f7c_bc31_4e48_8cfc_721128d2c9ee ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T14:40:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-87640f0b_f146_44fc_8a7c_1cdd32b00d80 a ex:Event ;
+    ex:activity "Investigate Ticket" ;
+    ex:hasAttr ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_explanation,
+        ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_frame,
+        ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_goal,
+        ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_role,
+        ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-apm_tool,
+        ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-ocel_oid_casefile_1,
+        ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-ocel_oid_ticket_1,
+        ex:attr-e-87640f0b_f146_44fc_8a7c_1cdd32b00d80-org_resource ;
+    ex:hasExplanation ex:explanation-87640f0b_f146_44fc_8a7c_1cdd32b00d80 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T12:20:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-89ebb072_63bf_4e62_9635_c5035654b8dd a ex:Event ;
+    ex:activity "Complete Task" ;
+    ex:hasAttr ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_explanation,
+        ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_frame,
+        ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_goal,
+        ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_role,
+        ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-apm_tool,
+        ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-ocel_oid_person_1,
+        ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-ocel_oid_task_1,
+        ex:attr-e-89ebb072_63bf_4e62_9635_c5035654b8dd-org_resource ;
+    ex:hasExplanation ex:explanation-89ebb072_63bf_4e62_9635_c5035654b8dd ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T13:10:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-9870284a_96ef_494b_bb01_d0cfb9b96c68 a ex:Event ;
+    ex:activity "Create Request" ;
+    ex:hasAttr ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_explanation,
+        ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_frame,
+        ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_goal,
+        ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_role,
+        ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-apm_tool,
+        ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-ocel_oid_doc_1,
+        ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-ocel_oid_order_1,
+        ex:attr-e-9870284a_96ef_494b_bb01_d0cfb9b96c68-org_resource ;
+    ex:hasExplanation ex:explanation-9870284a_96ef_494b_bb01_d0cfb9b96c68 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T09:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a04db634_d69e_462e_9539_37b9c432c0bf a ex:Event ;
+    ex:activity "Submit Application" ;
+    ex:hasAttr ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_explanation,
+        ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_frame,
+        ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_goal,
+        ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_role,
+        ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-apm_tool,
+        ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-ocel_oid_app_1,
+        ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-ocel_oid_user_1,
+        ex:attr-e-a04db634_d69e_462e_9539_37b9c432c0bf-org_resource ;
+    ex:hasExplanation ex:explanation-a04db634_d69e_462e_9539_37b9c432c0bf ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T09:30:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65 a ex:Event ;
+    ex:activity "Assign Task" ;
+    ex:hasAttr ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_explanation,
+        ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_frame,
+        ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_goal,
+        ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_role,
+        ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-apm_tool,
+        ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-ocel_oid_person_1,
+        ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-ocel_oid_task_1,
+        ex:attr-e-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65-org_resource ;
+    ex:hasExplanation ex:explanation-d85479c5_ce9d_486d_a5e6_27bfa6ed4b65 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T09:15:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9 a ex:Event ;
+    ex:activity "Review Request" ;
+    ex:hasAttr ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_explanation,
+        ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_frame,
+        ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_goal,
+        ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_role,
+        ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-apm_tool,
+        ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-ocel_oid_doc_1,
+        ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-ocel_oid_order_1,
+        ex:attr-e-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9-org_resource ;
+    ex:hasExplanation ex:explanation-d8eb486a_86c0_418e_9ad3_96e7ae6c2ca9 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T10:15:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-f6249981_28a4_42b5_a97d_71f7cb7b11d7 a ex:Event ;
+    ex:activity "Start Review" ;
+    ex:hasAttr ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_explanation,
+        ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_frame,
+        ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_goal,
+        ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_role,
+        ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-apm_tool,
+        ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-ocel_oid_record_1,
+        ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-ocel_oid_review_1,
+        ex:attr-e-f6249981_28a4_42b5_a97d_71f7cb7b11d7-org_resource ;
+    ex:hasExplanation ex:explanation-f6249981_28a4_42b5_a97d_71f7cb7b11d7 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T10:05:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-fdfc439b_8d73_442f_b4e7_9ac6e7690d68 a ex:Event ;
+    ex:activity "Validate Application" ;
+    ex:hasAttr ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_explanation,
+        ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_frame,
+        ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_goal,
+        ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_role,
+        ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-apm_tool,
+        ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-ocel_oid_app_1,
+        ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-ocel_oid_user_1,
+        ex:attr-e-fdfc439b_8d73_442f_b4e7_9ac6e7690d68-org_resource ;
+    ex:hasExplanation ex:explanation-fdfc439b_8d73_442f_b4e7_9ac6e7690d68 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2026-05-31T11:00:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:object-case_1 a ex:Object ;
+    ex:hasAttr ex:attr-o-case_1-concept_name ;
+    ex:otype "Case" .
+
+ex:object-case_2 a ex:Object ;
+    ex:hasAttr ex:attr-o-case_2-concept_name ;
+    ex:otype "Case" .
+
+ex:object-case_3 a ex:Object ;
+    ex:hasAttr ex:attr-o-case_3-concept_name ;
+    ex:otype "Case" .
+
+ex:object-case_4 a ex:Object ;
+    ex:hasAttr ex:attr-o-case_4-concept_name ;
+    ex:otype "Case" .
+
+ex:object-case_5 a ex:Object ;
+    ex:hasAttr ex:attr-o-case_5-concept_name ;
+    ex:otype "Case" .
+
+ex:agent-agent_1 a ex:Agent .
+
+ex:frame-organizational_policy a ex:Frame .
+
+ex:goal-process_completion a ex:Goal .
+
+ex:tool-foced_pipeline a ex:Tool .
+

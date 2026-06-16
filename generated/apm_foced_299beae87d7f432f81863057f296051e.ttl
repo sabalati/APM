@@ -1,0 +1,4419 @@
+@prefix ex: <http://example.org/apm-foced#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Agent a rdfs:Class .
+
+ex:Attr a rdfs:Class .
+
+ex:Event a rdfs:Class .
+
+ex:Explanation a rdfs:Class .
+
+ex:Frame a rdfs:Class .
+
+ex:Goal a rdfs:Class .
+
+ex:Object a rdfs:Class .
+
+ex:Observe a rdfs:Class .
+
+ex:Tool a rdfs:Class .
+
+ex:activity a rdf:Property .
+
+ex:hasAttr a rdf:Property .
+
+ex:hasExplanation a rdf:Property .
+
+ex:hasGoal a rdf:Property .
+
+ex:name a rdf:Property .
+
+ex:object-product_PROD453 a ex:Object ;
+    ex:hasAttr ex:attr-o-product_PROD453-product ;
+    ex:otype "Product" .
+
+ex:object-product_PROD582 a ex:Object ;
+    ex:hasAttr ex:attr-o-product_PROD582-product ;
+    ex:otype "Product" .
+
+ex:obsEvent a rdf:Property .
+
+ex:obsObject a rdf:Property .
+
+ex:observe-0 a ex:Observe ;
+    ex:obsEvent ex:event-78fde407_87e4_4237_9275_d03f57e25e5c ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-1 a ex:Observe ;
+    ex:obsEvent ex:event-78fde407_87e4_4237_9275_d03f57e25e5c ;
+    ex:obsObject ex:object-grp_V30 ;
+    ex:role "org:group" .
+
+ex:observe-10 a ex:Observe ;
+    ex:obsEvent ex:event-1b0e2a0d_d505_46bb_a597_93f4326d5874 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-100 a ex:Observe ;
+    ex:obsEvent ex:event-e9c945f0_30f4_4257_911b_a48aba726597 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-101 a ex:Observe ;
+    ex:obsEvent ex:event-e9c945f0_30f4_4257_911b_a48aba726597 ;
+    ex:obsObject ex:object-res_Åse ;
+    ex:role "org:resource" .
+
+ex:observe-102 a ex:Observe ;
+    ex:obsEvent ex:event-45f18dfc_50ff_474a_8de4_607664b5a8ec ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-103 a ex:Observe ;
+    ex:obsEvent ex:event-45f18dfc_50ff_474a_8de4_607664b5a8ec ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-104 a ex:Observe ;
+    ex:obsEvent ex:event-45f18dfc_50ff_474a_8de4_607664b5a8ec ;
+    ex:obsObject ex:object-res_Åse ;
+    ex:role "org:resource" .
+
+ex:observe-105 a ex:Observe ;
+    ex:obsEvent ex:event-7b1bb170_b003_43ce_b85d_faa7217dac06 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-106 a ex:Observe ;
+    ex:obsEvent ex:event-7b1bb170_b003_43ce_b85d_faa7217dac06 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-107 a ex:Observe ;
+    ex:obsEvent ex:event-7b1bb170_b003_43ce_b85d_faa7217dac06 ;
+    ex:obsObject ex:object-res_Suliman ;
+    ex:role "org:resource" .
+
+ex:observe-108 a ex:Observe ;
+    ex:obsEvent ex:event-4e580a78_5342_48f9_aa1d_4a42f1162afb ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-109 a ex:Observe ;
+    ex:obsEvent ex:event-4e580a78_5342_48f9_aa1d_4a42f1162afb ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-11 a ex:Observe ;
+    ex:obsEvent ex:event-1b0e2a0d_d505_46bb_a597_93f4326d5874 ;
+    ex:obsObject ex:object-res_Anne_Claire ;
+    ex:role "org:resource" .
+
+ex:observe-110 a ex:Observe ;
+    ex:obsEvent ex:event-4e580a78_5342_48f9_aa1d_4a42f1162afb ;
+    ex:obsObject ex:object-res_Suliman ;
+    ex:role "org:resource" .
+
+ex:observe-111 a ex:Observe ;
+    ex:obsEvent ex:event-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-112 a ex:Observe ;
+    ex:obsEvent ex:event-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-113 a ex:Observe ;
+    ex:obsEvent ex:event-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9 ;
+    ex:obsObject ex:object-res_Denny ;
+    ex:role "org:resource" .
+
+ex:observe-114 a ex:Observe ;
+    ex:obsEvent ex:event-4eff11ef_be2c_4583_8c7a_4915d8634210 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-115 a ex:Observe ;
+    ex:obsEvent ex:event-4eff11ef_be2c_4583_8c7a_4915d8634210 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-116 a ex:Observe ;
+    ex:obsEvent ex:event-4eff11ef_be2c_4583_8c7a_4915d8634210 ;
+    ex:obsObject ex:object-res_Denny ;
+    ex:role "org:resource" .
+
+ex:observe-117 a ex:Observe ;
+    ex:obsEvent ex:event-27d6f352_f95b_4283_9f47_871da1b41acf ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-118 a ex:Observe ;
+    ex:obsEvent ex:event-27d6f352_f95b_4283_9f47_871da1b41acf ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-119 a ex:Observe ;
+    ex:obsEvent ex:event-27d6f352_f95b_4283_9f47_871da1b41acf ;
+    ex:obsObject ex:object-res_Jon ;
+    ex:role "org:resource" .
+
+ex:observe-12 a ex:Observe ;
+    ex:obsEvent ex:event-4188689e_3706_4b00_9942_350ed9355052 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-120 a ex:Observe ;
+    ex:obsEvent ex:event-275b3f22_7840_4f3c_a31a_3fb50f11a903 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-121 a ex:Observe ;
+    ex:obsEvent ex:event-275b3f22_7840_4f3c_a31a_3fb50f11a903 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-122 a ex:Observe ;
+    ex:obsEvent ex:event-275b3f22_7840_4f3c_a31a_3fb50f11a903 ;
+    ex:obsObject ex:object-res_Jon ;
+    ex:role "org:resource" .
+
+ex:observe-123 a ex:Observe ;
+    ex:obsEvent ex:event-526ce29b_beb0_4ec7_9184_82a6464a4a31 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-124 a ex:Observe ;
+    ex:obsEvent ex:event-526ce29b_beb0_4ec7_9184_82a6464a4a31 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-125 a ex:Observe ;
+    ex:obsEvent ex:event-526ce29b_beb0_4ec7_9184_82a6464a4a31 ;
+    ex:obsObject ex:object-res_Jon ;
+    ex:role "org:resource" .
+
+ex:observe-126 a ex:Observe ;
+    ex:obsEvent ex:event-a197531f_a8b6_4702_b5be_671d16a53130 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-127 a ex:Observe ;
+    ex:obsEvent ex:event-a197531f_a8b6_4702_b5be_671d16a53130 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-128 a ex:Observe ;
+    ex:obsEvent ex:event-a197531f_a8b6_4702_b5be_671d16a53130 ;
+    ex:obsObject ex:object-res_Jon ;
+    ex:role "org:resource" .
+
+ex:observe-129 a ex:Observe ;
+    ex:obsEvent ex:event-344e8963_1c38_4d27_8d74_2fce16f9bfb5 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-13 a ex:Observe ;
+    ex:obsEvent ex:event-4188689e_3706_4b00_9942_350ed9355052 ;
+    ex:obsObject ex:object-grp_V30 ;
+    ex:role "org:group" .
+
+ex:observe-130 a ex:Observe ;
+    ex:obsEvent ex:event-344e8963_1c38_4d27_8d74_2fce16f9bfb5 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-131 a ex:Observe ;
+    ex:obsEvent ex:event-344e8963_1c38_4d27_8d74_2fce16f9bfb5 ;
+    ex:obsObject ex:object-res_Jon ;
+    ex:role "org:resource" .
+
+ex:observe-132 a ex:Observe ;
+    ex:obsEvent ex:event-6515a1a1_193a_4715_8f69_5647bd7b6d39 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-133 a ex:Observe ;
+    ex:obsEvent ex:event-6515a1a1_193a_4715_8f69_5647bd7b6d39 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-134 a ex:Observe ;
+    ex:obsEvent ex:event-6515a1a1_193a_4715_8f69_5647bd7b6d39 ;
+    ex:obsObject ex:object-res_Jon ;
+    ex:role "org:resource" .
+
+ex:observe-135 a ex:Observe ;
+    ex:obsEvent ex:event-59c62d85_ea5a_4890_91f1_a76c77722ea3 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-136 a ex:Observe ;
+    ex:obsEvent ex:event-59c62d85_ea5a_4890_91f1_a76c77722ea3 ;
+    ex:obsObject ex:object-grp_G137_2nd ;
+    ex:role "org:group" .
+
+ex:observe-137 a ex:Observe ;
+    ex:obsEvent ex:event-59c62d85_ea5a_4890_91f1_a76c77722ea3 ;
+    ex:obsObject ex:object-res_Jon ;
+    ex:role "org:resource" .
+
+ex:observe-138 a ex:Observe ;
+    ex:obsEvent ex:event-25702861_01bf_499f_9721_a7144b68267f ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-139 a ex:Observe ;
+    ex:obsEvent ex:event-25702861_01bf_499f_9721_a7144b68267f ;
+    ex:obsObject ex:object-grp_G137_2nd ;
+    ex:role "org:group" .
+
+ex:observe-14 a ex:Observe ;
+    ex:obsEvent ex:event-4188689e_3706_4b00_9942_350ed9355052 ;
+    ex:obsObject ex:object-res_Anne_Claire ;
+    ex:role "org:resource" .
+
+ex:observe-140 a ex:Observe ;
+    ex:obsEvent ex:event-25702861_01bf_499f_9721_a7144b68267f ;
+    ex:obsObject ex:object-res_Gustav ;
+    ex:role "org:resource" .
+
+ex:observe-141 a ex:Observe ;
+    ex:obsEvent ex:event-65392c88_4bc0_4950_8ab8_9dde0f1e5d15 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-142 a ex:Observe ;
+    ex:obsEvent ex:event-65392c88_4bc0_4950_8ab8_9dde0f1e5d15 ;
+    ex:obsObject ex:object-grp_M25 ;
+    ex:role "org:group" .
+
+ex:observe-143 a ex:Observe ;
+    ex:obsEvent ex:event-65392c88_4bc0_4950_8ab8_9dde0f1e5d15 ;
+    ex:obsObject ex:object-res_Magnus ;
+    ex:role "org:resource" .
+
+ex:observe-144 a ex:Observe ;
+    ex:obsEvent ex:event-a4da2253_2077_495e_b91d_741958e6aff4 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-145 a ex:Observe ;
+    ex:obsEvent ex:event-a4da2253_2077_495e_b91d_741958e6aff4 ;
+    ex:obsObject ex:object-grp_M25 ;
+    ex:role "org:group" .
+
+ex:observe-146 a ex:Observe ;
+    ex:obsEvent ex:event-a4da2253_2077_495e_b91d_741958e6aff4 ;
+    ex:obsObject ex:object-res_Magnus ;
+    ex:role "org:resource" .
+
+ex:observe-147 a ex:Observe ;
+    ex:obsEvent ex:event-1bd0df74_7cb9_404f_a638_e6bfeddd2c03 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-148 a ex:Observe ;
+    ex:obsEvent ex:event-1bd0df74_7cb9_404f_a638_e6bfeddd2c03 ;
+    ex:obsObject ex:object-grp_M25 ;
+    ex:role "org:group" .
+
+ex:observe-149 a ex:Observe ;
+    ex:obsEvent ex:event-1bd0df74_7cb9_404f_a638_e6bfeddd2c03 ;
+    ex:obsObject ex:object-res_Magnus ;
+    ex:role "org:resource" .
+
+ex:observe-15 a ex:Observe ;
+    ex:obsEvent ex:event-cb8f065b_f6db_49ff_b650_789dc9eba3bf ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-150 a ex:Observe ;
+    ex:obsEvent ex:event-96579db2_724a_4740_90a5_0bb9782ae300 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-151 a ex:Observe ;
+    ex:obsEvent ex:event-96579db2_724a_4740_90a5_0bb9782ae300 ;
+    ex:obsObject ex:object-grp_M25 ;
+    ex:role "org:group" .
+
+ex:observe-152 a ex:Observe ;
+    ex:obsEvent ex:event-96579db2_724a_4740_90a5_0bb9782ae300 ;
+    ex:obsObject ex:object-res_Magnus ;
+    ex:role "org:resource" .
+
+ex:observe-153 a ex:Observe ;
+    ex:obsEvent ex:event-72062093_c553_4fa6_bf24_73cd08782bf4 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-154 a ex:Observe ;
+    ex:obsEvent ex:event-72062093_c553_4fa6_bf24_73cd08782bf4 ;
+    ex:obsObject ex:object-grp_G142_2nd ;
+    ex:role "org:group" .
+
+ex:observe-155 a ex:Observe ;
+    ex:obsEvent ex:event-72062093_c553_4fa6_bf24_73cd08782bf4 ;
+    ex:obsObject ex:object-res_Magnus ;
+    ex:role "org:resource" .
+
+ex:observe-156 a ex:Observe ;
+    ex:obsEvent ex:event-27274c67_c241_4ced_8e1d_72e6479bf609 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-157 a ex:Observe ;
+    ex:obsEvent ex:event-27274c67_c241_4ced_8e1d_72e6479bf609 ;
+    ex:obsObject ex:object-grp_G142_2nd ;
+    ex:role "org:group" .
+
+ex:observe-158 a ex:Observe ;
+    ex:obsEvent ex:event-27274c67_c241_4ced_8e1d_72e6479bf609 ;
+    ex:obsObject ex:object-res_Andreas ;
+    ex:role "org:resource" .
+
+ex:observe-159 a ex:Observe ;
+    ex:obsEvent ex:event-1b1140a0_37f8_4a53_baef_5486e1dd5087 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-16 a ex:Observe ;
+    ex:obsEvent ex:event-cb8f065b_f6db_49ff_b650_789dc9eba3bf ;
+    ex:obsObject ex:object-grp_V13_2nd_3rd ;
+    ex:role "org:group" .
+
+ex:observe-160 a ex:Observe ;
+    ex:obsEvent ex:event-1b1140a0_37f8_4a53_baef_5486e1dd5087 ;
+    ex:obsObject ex:object-grp_M25 ;
+    ex:role "org:group" .
+
+ex:observe-161 a ex:Observe ;
+    ex:obsEvent ex:event-1b1140a0_37f8_4a53_baef_5486e1dd5087 ;
+    ex:obsObject ex:object-res_Andreas ;
+    ex:role "org:resource" .
+
+ex:observe-162 a ex:Observe ;
+    ex:obsEvent ex:event-bff840d9_5662_4e95_ab5b_d45213a682e4 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-163 a ex:Observe ;
+    ex:obsEvent ex:event-bff840d9_5662_4e95_ab5b_d45213a682e4 ;
+    ex:obsObject ex:object-grp_S42 ;
+    ex:role "org:group" .
+
+ex:observe-164 a ex:Observe ;
+    ex:obsEvent ex:event-bff840d9_5662_4e95_ab5b_d45213a682e4 ;
+    ex:obsObject ex:object-res_Torbjörn ;
+    ex:role "org:resource" .
+
+ex:observe-165 a ex:Observe ;
+    ex:obsEvent ex:event-20cd1530_2bde_484f_9552_ff709964a4c9 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-166 a ex:Observe ;
+    ex:obsEvent ex:event-20cd1530_2bde_484f_9552_ff709964a4c9 ;
+    ex:obsObject ex:object-grp_S42 ;
+    ex:role "org:group" .
+
+ex:observe-167 a ex:Observe ;
+    ex:obsEvent ex:event-20cd1530_2bde_484f_9552_ff709964a4c9 ;
+    ex:obsObject ex:object-res_Torbjörn ;
+    ex:role "org:resource" .
+
+ex:observe-168 a ex:Observe ;
+    ex:obsEvent ex:event-7dc82e8f_cce3_44a4_b06d_e90a29c7e151 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-169 a ex:Observe ;
+    ex:obsEvent ex:event-7dc82e8f_cce3_44a4_b06d_e90a29c7e151 ;
+    ex:obsObject ex:object-grp_S42 ;
+    ex:role "org:group" .
+
+ex:observe-17 a ex:Observe ;
+    ex:obsEvent ex:event-cb8f065b_f6db_49ff_b650_789dc9eba3bf ;
+    ex:obsObject ex:object-res_Anne_Claire ;
+    ex:role "org:resource" .
+
+ex:observe-170 a ex:Observe ;
+    ex:obsEvent ex:event-7dc82e8f_cce3_44a4_b06d_e90a29c7e151 ;
+    ex:obsObject ex:object-res_Siebel ;
+    ex:role "org:resource" .
+
+ex:observe-18 a ex:Observe ;
+    ex:obsEvent ex:event-9dca4fba_99ee_4fb4_8746_aff1c0061d92 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-19 a ex:Observe ;
+    ex:obsEvent ex:event-9dca4fba_99ee_4fb4_8746_aff1c0061d92 ;
+    ex:obsObject ex:object-grp_V13_2nd_3rd ;
+    ex:role "org:group" .
+
+ex:observe-2 a ex:Observe ;
+    ex:obsEvent ex:event-78fde407_87e4_4237_9275_d03f57e25e5c ;
+    ex:obsObject ex:object-res_Frederic ;
+    ex:role "org:resource" .
+
+ex:observe-20 a ex:Observe ;
+    ex:obsEvent ex:event-9dca4fba_99ee_4fb4_8746_aff1c0061d92 ;
+    ex:obsObject ex:object-res_Anne_Claire ;
+    ex:role "org:resource" .
+
+ex:observe-21 a ex:Observe ;
+    ex:obsEvent ex:event-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-22 a ex:Observe ;
+    ex:obsEvent ex:event-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1 ;
+    ex:obsObject ex:object-grp_V30 ;
+    ex:role "org:group" .
+
+ex:observe-23 a ex:Observe ;
+    ex:obsEvent ex:event-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1 ;
+    ex:obsObject ex:object-res_Anne_Claire ;
+    ex:role "org:resource" .
+
+ex:observe-24 a ex:Observe ;
+    ex:obsEvent ex:event-a1b43690_4fdd_4151_b82f_4a8e910802ce ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-25 a ex:Observe ;
+    ex:obsEvent ex:event-a1b43690_4fdd_4151_b82f_4a8e910802ce ;
+    ex:obsObject ex:object-grp_V30 ;
+    ex:role "org:group" .
+
+ex:observe-26 a ex:Observe ;
+    ex:obsEvent ex:event-a1b43690_4fdd_4151_b82f_4a8e910802ce ;
+    ex:obsObject ex:object-res_Eric ;
+    ex:role "org:resource" .
+
+ex:observe-27 a ex:Observe ;
+    ex:obsEvent ex:event-2e8cd45d_29ba_476b_903c_cb6fc88c7238 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-28 a ex:Observe ;
+    ex:obsEvent ex:event-2e8cd45d_29ba_476b_903c_cb6fc88c7238 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-29 a ex:Observe ;
+    ex:obsEvent ex:event-2e8cd45d_29ba_476b_903c_cb6fc88c7238 ;
+    ex:obsObject ex:object-res_Eric ;
+    ex:role "org:resource" .
+
+ex:observe-3 a ex:Observe ;
+    ex:obsEvent ex:event-f25edc87_7a92_4c0b_af91_651ed3e958f4 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-30 a ex:Observe ;
+    ex:obsEvent ex:event-33001ed8_9e74_4734_9da1_56a48698a0d0 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-31 a ex:Observe ;
+    ex:obsEvent ex:event-33001ed8_9e74_4734_9da1_56a48698a0d0 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-32 a ex:Observe ;
+    ex:obsEvent ex:event-33001ed8_9e74_4734_9da1_56a48698a0d0 ;
+    ex:obsObject ex:object-res_Anne_Claire ;
+    ex:role "org:resource" .
+
+ex:observe-33 a ex:Observe ;
+    ex:obsEvent ex:event-1c53b941_9c34_407f_8d6e_9c5cf761d464 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-34 a ex:Observe ;
+    ex:obsEvent ex:event-1c53b941_9c34_407f_8d6e_9c5cf761d464 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-35 a ex:Observe ;
+    ex:obsEvent ex:event-1c53b941_9c34_407f_8d6e_9c5cf761d464 ;
+    ex:obsObject ex:object-res_Anne_Claire ;
+    ex:role "org:resource" .
+
+ex:observe-36 a ex:Observe ;
+    ex:obsEvent ex:event-99f51fd7_4cbb_4bab_9698_a51e0c0e7696 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-37 a ex:Observe ;
+    ex:obsEvent ex:event-99f51fd7_4cbb_4bab_9698_a51e0c0e7696 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-38 a ex:Observe ;
+    ex:obsEvent ex:event-99f51fd7_4cbb_4bab_9698_a51e0c0e7696 ;
+    ex:obsObject ex:object-res_Sarah ;
+    ex:role "org:resource" .
+
+ex:observe-39 a ex:Observe ;
+    ex:obsEvent ex:event-cc9f51c3_d846_455d_a222_39ae0045ffcd ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-4 a ex:Observe ;
+    ex:obsEvent ex:event-f25edc87_7a92_4c0b_af91_651ed3e958f4 ;
+    ex:obsObject ex:object-grp_V30 ;
+    ex:role "org:group" .
+
+ex:observe-40 a ex:Observe ;
+    ex:obsEvent ex:event-cc9f51c3_d846_455d_a222_39ae0045ffcd ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-41 a ex:Observe ;
+    ex:obsEvent ex:event-cc9f51c3_d846_455d_a222_39ae0045ffcd ;
+    ex:obsObject ex:object-res_Sarah ;
+    ex:role "org:resource" .
+
+ex:observe-42 a ex:Observe ;
+    ex:obsEvent ex:event-a8c09390_1c51_4da3_a461_ae85fe10e852 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-43 a ex:Observe ;
+    ex:obsEvent ex:event-a8c09390_1c51_4da3_a461_ae85fe10e852 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-44 a ex:Observe ;
+    ex:obsEvent ex:event-a8c09390_1c51_4da3_a461_ae85fe10e852 ;
+    ex:obsObject ex:object-res_Loic ;
+    ex:role "org:resource" .
+
+ex:observe-45 a ex:Observe ;
+    ex:obsEvent ex:event-3a252213_06a1_424b_9daa_4b952f0c880c ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-46 a ex:Observe ;
+    ex:obsEvent ex:event-3a252213_06a1_424b_9daa_4b952f0c880c ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-47 a ex:Observe ;
+    ex:obsEvent ex:event-3a252213_06a1_424b_9daa_4b952f0c880c ;
+    ex:obsObject ex:object-res_Loic ;
+    ex:role "org:resource" .
+
+ex:observe-48 a ex:Observe ;
+    ex:obsEvent ex:event-39b65938_9871_40fd_83f5_ac25858ddc06 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-49 a ex:Observe ;
+    ex:obsEvent ex:event-39b65938_9871_40fd_83f5_ac25858ddc06 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-5 a ex:Observe ;
+    ex:obsEvent ex:event-f25edc87_7a92_4c0b_af91_651ed3e958f4 ;
+    ex:obsObject ex:object-res_Frederic ;
+    ex:role "org:resource" .
+
+ex:observe-50 a ex:Observe ;
+    ex:obsEvent ex:event-39b65938_9871_40fd_83f5_ac25858ddc06 ;
+    ex:obsObject ex:object-res_Siebel ;
+    ex:role "org:resource" .
+
+ex:observe-51 a ex:Observe ;
+    ex:obsEvent ex:event-6f17508e_2400_4f8a_98c7_f00728fe0a19 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-52 a ex:Observe ;
+    ex:obsEvent ex:event-6f17508e_2400_4f8a_98c7_f00728fe0a19 ;
+    ex:obsObject ex:object-grp_S42 ;
+    ex:role "org:group" .
+
+ex:observe-53 a ex:Observe ;
+    ex:obsEvent ex:event-6f17508e_2400_4f8a_98c7_f00728fe0a19 ;
+    ex:obsObject ex:object-res_Adam ;
+    ex:role "org:resource" .
+
+ex:observe-54 a ex:Observe ;
+    ex:obsEvent ex:event-31d17034_e1e8_4578_a365_8daccc31d19f ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-55 a ex:Observe ;
+    ex:obsEvent ex:event-31d17034_e1e8_4578_a365_8daccc31d19f ;
+    ex:obsObject ex:object-grp_S42 ;
+    ex:role "org:group" .
+
+ex:observe-56 a ex:Observe ;
+    ex:obsEvent ex:event-31d17034_e1e8_4578_a365_8daccc31d19f ;
+    ex:obsObject ex:object-res_Adam ;
+    ex:role "org:resource" .
+
+ex:observe-57 a ex:Observe ;
+    ex:obsEvent ex:event-897b7dee_65e5_415c_a3b5_62a20095806b ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-58 a ex:Observe ;
+    ex:obsEvent ex:event-897b7dee_65e5_415c_a3b5_62a20095806b ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-59 a ex:Observe ;
+    ex:obsEvent ex:event-897b7dee_65e5_415c_a3b5_62a20095806b ;
+    ex:obsObject ex:object-res_Adam ;
+    ex:role "org:resource" .
+
+ex:observe-6 a ex:Observe ;
+    ex:obsEvent ex:event-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-60 a ex:Observe ;
+    ex:obsEvent ex:event-4b79f9e5_8dfc_4195_ba04_df040a609b13 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-61 a ex:Observe ;
+    ex:obsEvent ex:event-4b79f9e5_8dfc_4195_ba04_df040a609b13 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-62 a ex:Observe ;
+    ex:obsEvent ex:event-4b79f9e5_8dfc_4195_ba04_df040a609b13 ;
+    ex:obsObject ex:object-res_Denny ;
+    ex:role "org:resource" .
+
+ex:observe-63 a ex:Observe ;
+    ex:obsEvent ex:event-4cd555c9_df7f_4afc_9a14_8d88e821e3f4 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-64 a ex:Observe ;
+    ex:obsEvent ex:event-4cd555c9_df7f_4afc_9a14_8d88e821e3f4 ;
+    ex:obsObject ex:object-grp_N52_2nd ;
+    ex:role "org:group" .
+
+ex:observe-65 a ex:Observe ;
+    ex:obsEvent ex:event-4cd555c9_df7f_4afc_9a14_8d88e821e3f4 ;
+    ex:obsObject ex:object-res_Denny ;
+    ex:role "org:resource" .
+
+ex:observe-66 a ex:Observe ;
+    ex:obsEvent ex:event-a3ad91cf_f088_4b7e_b810_e376de488f7a ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-67 a ex:Observe ;
+    ex:obsEvent ex:event-a3ad91cf_f088_4b7e_b810_e376de488f7a ;
+    ex:obsObject ex:object-grp_O3_3rd ;
+    ex:role "org:group" .
+
+ex:observe-68 a ex:Observe ;
+    ex:obsEvent ex:event-a3ad91cf_f088_4b7e_b810_e376de488f7a ;
+    ex:obsObject ex:object-res_Denny ;
+    ex:role "org:resource" .
+
+ex:observe-69 a ex:Observe ;
+    ex:obsEvent ex:event-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-7 a ex:Observe ;
+    ex:obsEvent ex:event-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751 ;
+    ex:obsObject ex:object-grp_V5_3rd ;
+    ex:role "org:group" .
+
+ex:observe-70 a ex:Observe ;
+    ex:obsEvent ex:event-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd ;
+    ex:obsObject ex:object-grp_O3_3rd ;
+    ex:role "org:group" .
+
+ex:observe-71 a ex:Observe ;
+    ex:obsEvent ex:event-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd ;
+    ex:obsObject ex:object-res_Paul ;
+    ex:role "org:resource" .
+
+ex:observe-72 a ex:Observe ;
+    ex:obsEvent ex:event-1eb3566a_82e9_4200_b5b7_4338e184f256 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-73 a ex:Observe ;
+    ex:obsEvent ex:event-1eb3566a_82e9_4200_b5b7_4338e184f256 ;
+    ex:obsObject ex:object-grp_O3_3rd ;
+    ex:role "org:group" .
+
+ex:observe-74 a ex:Observe ;
+    ex:obsEvent ex:event-1eb3566a_82e9_4200_b5b7_4338e184f256 ;
+    ex:obsObject ex:object-res_Paul ;
+    ex:role "org:resource" .
+
+ex:observe-75 a ex:Observe ;
+    ex:obsEvent ex:event-e8ffb665_9079_458c_8a20_133c507c1423 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-76 a ex:Observe ;
+    ex:obsEvent ex:event-e8ffb665_9079_458c_8a20_133c507c1423 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-77 a ex:Observe ;
+    ex:obsEvent ex:event-e8ffb665_9079_458c_8a20_133c507c1423 ;
+    ex:obsObject ex:object-res_Åse ;
+    ex:role "org:resource" .
+
+ex:observe-78 a ex:Observe ;
+    ex:obsEvent ex:event-739fe0e9_7b9f_434b_8ee1_81d5005142cc ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-79 a ex:Observe ;
+    ex:obsEvent ex:event-739fe0e9_7b9f_434b_8ee1_81d5005142cc ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-8 a ex:Observe ;
+    ex:obsEvent ex:event-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751 ;
+    ex:obsObject ex:object-res_Frederic ;
+    ex:role "org:resource" .
+
+ex:observe-80 a ex:Observe ;
+    ex:obsEvent ex:event-739fe0e9_7b9f_434b_8ee1_81d5005142cc ;
+    ex:obsObject ex:object-res_Åse ;
+    ex:role "org:resource" .
+
+ex:observe-81 a ex:Observe ;
+    ex:obsEvent ex:event-806e0e35_ae9b_4841_85cd_60227e79c5f7 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-82 a ex:Observe ;
+    ex:obsEvent ex:event-806e0e35_ae9b_4841_85cd_60227e79c5f7 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-83 a ex:Observe ;
+    ex:obsEvent ex:event-806e0e35_ae9b_4841_85cd_60227e79c5f7 ;
+    ex:obsObject ex:object-res_Joseph ;
+    ex:role "org:resource" .
+
+ex:observe-84 a ex:Observe ;
+    ex:obsEvent ex:event-60d29842_5f52_4f9b_b513_4026ca1ce169 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-85 a ex:Observe ;
+    ex:obsEvent ex:event-60d29842_5f52_4f9b_b513_4026ca1ce169 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-86 a ex:Observe ;
+    ex:obsEvent ex:event-60d29842_5f52_4f9b_b513_4026ca1ce169 ;
+    ex:obsObject ex:object-res_Joseph ;
+    ex:role "org:resource" .
+
+ex:observe-87 a ex:Observe ;
+    ex:obsEvent ex:event-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-88 a ex:Observe ;
+    ex:obsEvent ex:event-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-89 a ex:Observe ;
+    ex:obsEvent ex:event-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b ;
+    ex:obsObject ex:object-res_Björn_T ;
+    ex:role "org:resource" .
+
+ex:observe-9 a ex:Observe ;
+    ex:obsEvent ex:event-1b0e2a0d_d505_46bb_a597_93f4326d5874 ;
+    ex:obsObject ex:object-1_364285768 ;
+    ex:role "case" .
+
+ex:observe-90 a ex:Observe ;
+    ex:obsEvent ex:event-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-91 a ex:Observe ;
+    ex:obsEvent ex:event-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-92 a ex:Observe ;
+    ex:obsEvent ex:event-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55 ;
+    ex:obsObject ex:object-res_Björn_T ;
+    ex:role "org:resource" .
+
+ex:observe-93 a ex:Observe ;
+    ex:obsEvent ex:event-c0f820ba_ac2f_4eb7_a83d_06311df57d64 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-94 a ex:Observe ;
+    ex:obsEvent ex:event-c0f820ba_ac2f_4eb7_a83d_06311df57d64 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-95 a ex:Observe ;
+    ex:obsEvent ex:event-c0f820ba_ac2f_4eb7_a83d_06311df57d64 ;
+    ex:obsObject ex:object-res_Björn_T ;
+    ex:role "org:resource" .
+
+ex:observe-96 a ex:Observe ;
+    ex:obsEvent ex:event-52593cc3_5539_442c_af53_cd0aba6d95d0 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:observe-97 a ex:Observe ;
+    ex:obsEvent ex:event-52593cc3_5539_442c_af53_cd0aba6d95d0 ;
+    ex:obsObject ex:object-grp_G140_2nd ;
+    ex:role "org:group" .
+
+ex:observe-98 a ex:Observe ;
+    ex:obsEvent ex:event-52593cc3_5539_442c_af53_cd0aba6d95d0 ;
+    ex:obsObject ex:object-res_Björn_T ;
+    ex:role "org:resource" .
+
+ex:observe-99 a ex:Observe ;
+    ex:obsEvent ex:event-e9c945f0_30f4_4257_911b_a48aba726597 ;
+    ex:obsObject ex:object-1_467153946 ;
+    ex:role "case" .
+
+ex:otype a rdf:Property .
+
+ex:performedBy a rdf:Property .
+
+ex:role a rdf:Property .
+
+ex:timestamp a rdf:Property .
+
+ex:underFrame a rdf:Property .
+
+ex:usedTool a rdf:Property .
+
+ex:value a rdf:Property .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "M25" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Andreas" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "M25" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Magnus" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Assigned" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait - Implementation" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "O3 3rd" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Paul" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "C_6" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Resolved" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "S42" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Torbjörn" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G137 2nd" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Gustav" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G142 2nd" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Andreas" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait - User" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Björn T" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Eric" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "S42" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Adam" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Closed" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Siebel" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "0" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Resolved" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Loic" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V30" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_4" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Åse" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Denny" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait - User" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Denny" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Suliman" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Assigned" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Denny" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Assigned" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Björn T" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G137 2nd" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Assigned" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Joseph" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "M25" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Magnus" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "S42" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Adam" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G142 2nd" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Magnus" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait - Implementation" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Åse" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V30" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Frederic" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_4" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Suliman" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Closed" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "S42" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Siebel" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "0" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Joseph" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Adam" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait - Implementation" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "M25" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Magnus" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Sarah" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Resolved" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V13 2nd 3rd" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V30" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Eric" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_4" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "O3 3rd" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Denny" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "C_6" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "O3 3rd" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Paul" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "C_6" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Assigned" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "M25" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Magnus" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Loic" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Frederic" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "S42" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Torbjörn" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Björn T" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Awaiting Assignment" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V30" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_4" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V13 2nd 3rd" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Assigned" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Sarah" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_5" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Denny" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "V3_2" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Åse" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Åse" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "Wait - User" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Björn T" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "E_10" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "se" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line C" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "Sweden" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-impact a ex:Attr ;
+    ex:name "impact" ;
+    ex:value "Medium" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-lifecycle_transition a ex:Attr ;
+    ex:name "lifecycle:transition" ;
+    ex:value "In Progress" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V30" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Frederic" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-org_role a ex:Attr ;
+    ex:name "org:role" ;
+    ex:value "A2_4" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-organization_country a ex:Attr ;
+    ex:name "organization country" ;
+    ex:value "fr" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-organization_involved a ex:Attr ;
+    ex:name "organization involved" ;
+    ex:value "Org line A2" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-resource_country a ex:Attr ;
+    ex:name "resource country" ;
+    ex:value "France" .
+
+ex:attr-o-1_364285768-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "1-364285768" .
+
+ex:attr-o-1_467153946-concept_name a ex:Attr ;
+    ex:name "concept:name" ;
+    ex:value "1-467153946" .
+
+ex:attr-o-grp_G137_2nd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G137 2nd" .
+
+ex:attr-o-grp_G140_2nd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G140 2nd" .
+
+ex:attr-o-grp_G142_2nd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "G142 2nd" .
+
+ex:attr-o-grp_M25-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "M25" .
+
+ex:attr-o-grp_N52_2nd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "N52 2nd" .
+
+ex:attr-o-grp_O3_3rd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "O3 3rd" .
+
+ex:attr-o-grp_S42-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "S42" .
+
+ex:attr-o-grp_V13_2nd_3rd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V13 2nd 3rd" .
+
+ex:attr-o-grp_V30-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V30" .
+
+ex:attr-o-grp_V5_3rd-org_group a ex:Attr ;
+    ex:name "org:group" ;
+    ex:value "V5 3rd" .
+
+ex:attr-o-product_PROD453-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD453" .
+
+ex:attr-o-product_PROD582-product a ex:Attr ;
+    ex:name "product" ;
+    ex:value "PROD582" .
+
+ex:attr-o-res_Adam-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Adam" .
+
+ex:attr-o-res_Andreas-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Andreas" .
+
+ex:attr-o-res_Anne_Claire-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Anne Claire" .
+
+ex:attr-o-res_Björn_T-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Björn T" .
+
+ex:attr-o-res_Denny-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Denny" .
+
+ex:attr-o-res_Eric-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Eric" .
+
+ex:attr-o-res_Frederic-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Frederic" .
+
+ex:attr-o-res_Gustav-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Gustav" .
+
+ex:attr-o-res_Jon-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Jon" .
+
+ex:attr-o-res_Joseph-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Joseph" .
+
+ex:attr-o-res_Loic-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Loic" .
+
+ex:attr-o-res_Magnus-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Magnus" .
+
+ex:attr-o-res_Paul-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Paul" .
+
+ex:attr-o-res_Sarah-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Sarah" .
+
+ex:attr-o-res_Siebel-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Siebel" .
+
+ex:attr-o-res_Suliman-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Suliman" .
+
+ex:attr-o-res_Torbjörn-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Torbjörn" .
+
+ex:attr-o-res_Åse-org_resource a ex:Attr ;
+    ex:name "org:resource" ;
+    ex:value "Åse" .
+
+ex:explanation-1b0e2a0d_d505_46bb_a597_93f4326d5874 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-1b1140a0_37f8_4a53_baef_5486e1dd5087 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-1bd0df74_7cb9_404f_a638_e6bfeddd2c03 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-1c53b941_9c34_407f_8d6e_9c5cf761d464 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-1eb3566a_82e9_4200_b5b7_4338e184f256 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-20cd1530_2bde_484f_9552_ff709964a4c9 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-25702861_01bf_499f_9721_a7144b68267f a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-27274c67_c241_4ced_8e1d_72e6479bf609 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-275b3f22_7840_4f3c_a31a_3fb50f11a903 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-27d6f352_f95b_4283_9f47_871da1b41acf a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-2e8cd45d_29ba_476b_903c_cb6fc88c7238 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-31d17034_e1e8_4578_a365_8daccc31d19f a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-33001ed8_9e74_4734_9da1_56a48698a0d0 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-344e8963_1c38_4d27_8d74_2fce16f9bfb5 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-39b65938_9871_40fd_83f5_ac25858ddc06 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-3a252213_06a1_424b_9daa_4b952f0c880c a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-4188689e_3706_4b00_9942_350ed9355052 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-45f18dfc_50ff_474a_8de4_607664b5a8ec a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-4b79f9e5_8dfc_4195_ba04_df040a609b13 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-4cd555c9_df7f_4afc_9a14_8d88e821e3f4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-4e580a78_5342_48f9_aa1d_4a42f1162afb a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-4eff11ef_be2c_4583_8c7a_4915d8634210 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-52593cc3_5539_442c_af53_cd0aba6d95d0 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-526ce29b_beb0_4ec7_9184_82a6464a4a31 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-59c62d85_ea5a_4890_91f1_a76c77722ea3 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-60d29842_5f52_4f9b_b513_4026ca1ce169 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-6515a1a1_193a_4715_8f69_5647bd7b6d39 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-65392c88_4bc0_4950_8ab8_9dde0f1e5d15 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-6f17508e_2400_4f8a_98c7_f00728fe0a19 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-72062093_c553_4fa6_bf24_73cd08782bf4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-739fe0e9_7b9f_434b_8ee1_81d5005142cc a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-78fde407_87e4_4237_9275_d03f57e25e5c a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-7b1bb170_b003_43ce_b85d_faa7217dac06 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-7dc82e8f_cce3_44a4_b06d_e90a29c7e151 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-806e0e35_ae9b_4841_85cd_60227e79c5f7 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-897b7dee_65e5_415c_a3b5_62a20095806b a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-96579db2_724a_4740_90a5_0bb9782ae300 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-99f51fd7_4cbb_4bab_9698_a51e0c0e7696 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-9dca4fba_99ee_4fb4_8746_aff1c0061d92 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-a197531f_a8b6_4702_b5be_671d16a53130 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-a1b43690_4fdd_4151_b82f_4a8e910802ce a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-a3ad91cf_f088_4b7e_b810_e376de488f7a a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-a4da2253_2077_495e_b91d_741958e6aff4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-a8c09390_1c51_4da3_a461_ae85fe10e852 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-bff840d9_5662_4e95_ab5b_d45213a682e4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-c0f820ba_ac2f_4eb7_a83d_06311df57d64 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-cb8f065b_f6db_49ff_b650_789dc9eba3bf a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-cc9f51c3_d846_455d_a222_39ae0045ffcd a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-e8ffb665_9079_458c_8a20_133c507c1423 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-e9c945f0_30f4_4257_911b_a48aba726597 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:explanation-f25edc87_7a92_4c0b_af91_651ed3e958f4 a ex:Explanation ;
+    rdfs:label "Validated under APM-aware FOCED constraints." .
+
+ex:object-res_Gustav a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Gustav-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-grp_G137_2nd a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_G137_2nd-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-grp_G142_2nd a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_G142_2nd-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-grp_V13_2nd_3rd a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_V13_2nd_3rd-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-res_Andreas a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Andreas-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Eric a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Eric-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Joseph a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Joseph-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Loic a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Loic-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Paul a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Paul-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Sarah a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Sarah-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Siebel a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Siebel-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Suliman a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Suliman-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Torbjörn a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Torbjörn-org_resource ;
+    ex:otype "Resource" .
+
+ex:event-1b0e2a0d_d505_46bb_a597_93f4326d5874 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-impact,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-lifecycle_transition,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-org_group,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-org_resource,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-org_role,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-organization_country,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-organization_involved,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-product,
+        ex:attr-e-1b0e2a0d_d505_46bb_a597_93f4326d5874-resource_country ;
+    ex:hasExplanation ex:explanation-1b0e2a0d_d505_46bb_a597_93f4326d5874 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-06T16:44:07+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-1b1140a0_37f8_4a53_baef_5486e1dd5087 a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-impact,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-lifecycle_transition,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-org_group,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-org_resource,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-org_role,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-organization_country,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-organization_involved,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-product,
+        ex:attr-e-1b1140a0_37f8_4a53_baef_5486e1dd5087-resource_country ;
+    ex:hasExplanation ex:explanation-1b1140a0_37f8_4a53_baef_5486e1dd5087 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-01-25T15:54:00+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-1bd0df74_7cb9_404f_a638_e6bfeddd2c03 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-impact,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-lifecycle_transition,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-org_group,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-org_resource,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-org_role,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-organization_country,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-organization_involved,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-product,
+        ex:attr-e-1bd0df74_7cb9_404f_a638_e6bfeddd2c03-resource_country ;
+    ex:hasExplanation ex:explanation-1bd0df74_7cb9_404f_a638_e6bfeddd2c03 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-11-21T13:52:19+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-1c53b941_9c34_407f_8d6e_9c5cf761d464 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-impact,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-lifecycle_transition,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-org_group,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-org_resource,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-org_role,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-organization_country,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-organization_involved,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-product,
+        ex:attr-e-1c53b941_9c34_407f_8d6e_9c5cf761d464-resource_country ;
+    ex:hasExplanation ex:explanation-1c53b941_9c34_407f_8d6e_9c5cf761d464 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-20T11:07:19+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-1eb3566a_82e9_4200_b5b7_4338e184f256 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-impact,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-lifecycle_transition,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-org_group,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-org_resource,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-org_role,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-organization_country,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-organization_involved,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-product,
+        ex:attr-e-1eb3566a_82e9_4200_b5b7_4338e184f256-resource_country ;
+    ex:hasExplanation ex:explanation-1eb3566a_82e9_4200_b5b7_4338e184f256 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-02-07T12:38:25+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-20cd1530_2bde_484f_9552_ff709964a4c9 a ex:Event ;
+    ex:activity "Completed" ;
+    ex:hasAttr ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-impact,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-lifecycle_transition,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-org_group,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-org_resource,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-org_role,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-organization_country,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-organization_involved,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-product,
+        ex:attr-e-20cd1530_2bde_484f_9552_ff709964a4c9-resource_country ;
+    ex:hasExplanation ex:explanation-20cd1530_2bde_484f_9552_ff709964a4c9 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-05-15T17:57:39+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-25702861_01bf_499f_9721_a7144b68267f a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-impact,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-lifecycle_transition,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-org_group,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-org_resource,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-org_role,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-organization_country,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-organization_involved,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-product,
+        ex:attr-e-25702861_01bf_499f_9721_a7144b68267f-resource_country ;
+    ex:hasExplanation ex:explanation-25702861_01bf_499f_9721_a7144b68267f ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-12T15:16:47+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-27274c67_c241_4ced_8e1d_72e6479bf609 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-impact,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-lifecycle_transition,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-org_group,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-org_resource,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-org_role,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-organization_country,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-organization_involved,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-product,
+        ex:attr-e-27274c67_c241_4ced_8e1d_72e6479bf609-resource_country ;
+    ex:hasExplanation ex:explanation-27274c67_c241_4ced_8e1d_72e6479bf609 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-01-25T15:53:07+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-275b3f22_7840_4f3c_a31a_3fb50f11a903 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-impact,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-lifecycle_transition,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-org_group,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-org_resource,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-org_role,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-organization_country,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-organization_involved,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-product,
+        ex:attr-e-275b3f22_7840_4f3c_a31a_3fb50f11a903-resource_country ;
+    ex:hasExplanation ex:explanation-275b3f22_7840_4f3c_a31a_3fb50f11a903 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-06T12:08:47+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-27d6f352_f95b_4283_9f47_871da1b41acf a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-impact,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-lifecycle_transition,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-org_group,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-org_resource,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-org_role,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-organization_country,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-organization_involved,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-product,
+        ex:attr-e-27d6f352_f95b_4283_9f47_871da1b41acf-resource_country ;
+    ex:hasExplanation ex:explanation-27d6f352_f95b_4283_9f47_871da1b41acf ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-06T11:48:33+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-impact,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-lifecycle_transition,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-org_group,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-org_resource,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-org_role,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-organization_country,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-organization_involved,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-product,
+        ex:attr-e-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b-resource_country ;
+    ex:hasExplanation ex:explanation-2b32061e_2806_4f7c_85b2_9a9c64fd0c4b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-10T12:17:22+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-2e8cd45d_29ba_476b_903c_cb6fc88c7238 a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-impact,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-lifecycle_transition,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-org_group,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-org_resource,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-org_role,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-organization_country,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-organization_involved,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-product,
+        ex:attr-e-2e8cd45d_29ba_476b_903c_cb6fc88c7238-resource_country ;
+    ex:hasExplanation ex:explanation-2e8cd45d_29ba_476b_903c_cb6fc88c7238 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-08T12:53:35+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-31d17034_e1e8_4578_a365_8daccc31d19f a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-impact,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-lifecycle_transition,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-org_group,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-org_resource,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-org_role,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-organization_country,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-organization_involved,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-product,
+        ex:attr-e-31d17034_e1e8_4578_a365_8daccc31d19f-resource_country ;
+    ex:hasExplanation ex:explanation-31d17034_e1e8_4578_a365_8daccc31d19f ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-01-31T11:18:44+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-33001ed8_9e74_4734_9da1_56a48698a0d0 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-impact,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-lifecycle_transition,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-org_group,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-org_resource,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-org_role,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-organization_country,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-organization_involved,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-product,
+        ex:attr-e-33001ed8_9e74_4734_9da1_56a48698a0d0-resource_country ;
+    ex:hasExplanation ex:explanation-33001ed8_9e74_4734_9da1_56a48698a0d0 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-20T11:07:11+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-344e8963_1c38_4d27_8d74_2fce16f9bfb5 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-impact,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-lifecycle_transition,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-org_group,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-org_resource,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-org_role,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-organization_country,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-organization_involved,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-product,
+        ex:attr-e-344e8963_1c38_4d27_8d74_2fce16f9bfb5-resource_country ;
+    ex:hasExplanation ex:explanation-344e8963_1c38_4d27_8d74_2fce16f9bfb5 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-08T14:10:59+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-39b65938_9871_40fd_83f5_ac25858ddc06 a ex:Event ;
+    ex:activity "Completed" ;
+    ex:hasAttr ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-impact,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-lifecycle_transition,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-org_group,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-org_resource,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-org_role,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-organization_country,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-organization_involved,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-product,
+        ex:attr-e-39b65938_9871_40fd_83f5_ac25858ddc06-resource_country ;
+    ex:hasExplanation ex:explanation-39b65938_9871_40fd_83f5_ac25858ddc06 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-05-11T01:26:15+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-3a252213_06a1_424b_9daa_4b952f0c880c a ex:Event ;
+    ex:activity "Completed" ;
+    ex:hasAttr ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-impact,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-lifecycle_transition,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-org_group,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-org_resource,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-org_role,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-organization_country,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-organization_involved,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-product,
+        ex:attr-e-3a252213_06a1_424b_9daa_4b952f0c880c-resource_country ;
+    ex:hasExplanation ex:explanation-3a252213_06a1_424b_9daa_4b952f0c880c ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-05-03T11:10:12+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4188689e_3706_4b00_9942_350ed9355052 a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-impact,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-lifecycle_transition,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-org_group,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-org_resource,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-org_role,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-organization_country,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-organization_involved,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-product,
+        ex:attr-e-4188689e_3706_4b00_9942_350ed9355052-resource_country ;
+    ex:hasExplanation ex:explanation-4188689e_3706_4b00_9942_350ed9355052 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-06T16:44:38+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-45f18dfc_50ff_474a_8de4_607664b5a8ec a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-impact,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-lifecycle_transition,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-org_group,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-org_resource,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-org_role,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-organization_country,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-organization_involved,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-product,
+        ex:attr-e-45f18dfc_50ff_474a_8de4_607664b5a8ec-resource_country ;
+    ex:hasExplanation ex:explanation-45f18dfc_50ff_474a_8de4_607664b5a8ec ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-14T07:58:55+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4b79f9e5_8dfc_4195_ba04_df040a609b13 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-impact,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-lifecycle_transition,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-org_group,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-org_resource,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-org_role,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-organization_country,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-organization_involved,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-product,
+        ex:attr-e-4b79f9e5_8dfc_4195_ba04_df040a609b13-resource_country ;
+    ex:hasExplanation ex:explanation-4b79f9e5_8dfc_4195_ba04_df040a609b13 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-01-31T12:59:46+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4cd555c9_df7f_4afc_9a14_8d88e821e3f4 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-impact,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-lifecycle_transition,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-org_group,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-org_resource,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-org_role,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-organization_country,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-organization_involved,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-product,
+        ex:attr-e-4cd555c9_df7f_4afc_9a14_8d88e821e3f4-resource_country ;
+    ex:hasExplanation ex:explanation-4cd555c9_df7f_4afc_9a14_8d88e821e3f4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-01-31T14:37:55+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4e580a78_5342_48f9_aa1d_4a42f1162afb a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-impact,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-lifecycle_transition,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-org_group,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-org_resource,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-org_role,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-organization_country,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-organization_involved,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-product,
+        ex:attr-e-4e580a78_5342_48f9_aa1d_4a42f1162afb-resource_country ;
+    ex:hasExplanation ex:explanation-4e580a78_5342_48f9_aa1d_4a42f1162afb ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-05T18:02:01+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-4eff11ef_be2c_4583_8c7a_4915d8634210 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-impact,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-lifecycle_transition,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-org_group,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-org_resource,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-org_role,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-organization_country,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-organization_involved,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-product,
+        ex:attr-e-4eff11ef_be2c_4583_8c7a_4915d8634210-resource_country ;
+    ex:hasExplanation ex:explanation-4eff11ef_be2c_4583_8c7a_4915d8634210 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-06T11:47:50+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-52593cc3_5539_442c_af53_cd0aba6d95d0 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-impact,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-lifecycle_transition,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-org_group,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-org_resource,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-org_role,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-organization_country,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-organization_involved,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-product,
+        ex:attr-e-52593cc3_5539_442c_af53_cd0aba6d95d0-resource_country ;
+    ex:hasExplanation ex:explanation-52593cc3_5539_442c_af53_cd0aba6d95d0 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-14T07:56:20+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-526ce29b_beb0_4ec7_9184_82a6464a4a31 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-impact,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-lifecycle_transition,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-org_group,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-org_resource,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-org_role,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-organization_country,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-organization_involved,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-product,
+        ex:attr-e-526ce29b_beb0_4ec7_9184_82a6464a4a31-resource_country ;
+    ex:hasExplanation ex:explanation-526ce29b_beb0_4ec7_9184_82a6464a4a31 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-07T13:36:47+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-59c62d85_ea5a_4890_91f1_a76c77722ea3 a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-impact,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-lifecycle_transition,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-org_group,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-org_resource,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-org_role,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-organization_country,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-organization_involved,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-product,
+        ex:attr-e-59c62d85_ea5a_4890_91f1_a76c77722ea3-resource_country ;
+    ex:hasExplanation ex:explanation-59c62d85_ea5a_4890_91f1_a76c77722ea3 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-08T14:20:00+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-60d29842_5f52_4f9b_b513_4026ca1ce169 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-impact,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-lifecycle_transition,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-org_group,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-org_resource,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-org_role,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-organization_country,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-organization_involved,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-product,
+        ex:attr-e-60d29842_5f52_4f9b_b513_4026ca1ce169-resource_country ;
+    ex:hasExplanation ex:explanation-60d29842_5f52_4f9b_b513_4026ca1ce169 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-10T11:53:22+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-6515a1a1_193a_4715_8f69_5647bd7b6d39 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-impact,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-lifecycle_transition,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-org_group,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-org_resource,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-org_role,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-organization_country,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-organization_involved,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-product,
+        ex:attr-e-6515a1a1_193a_4715_8f69_5647bd7b6d39-resource_country ;
+    ex:hasExplanation ex:explanation-6515a1a1_193a_4715_8f69_5647bd7b6d39 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-08T14:17:44+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-65392c88_4bc0_4950_8ab8_9dde0f1e5d15 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-impact,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-lifecycle_transition,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-org_group,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-org_resource,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-org_role,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-organization_country,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-organization_involved,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-product,
+        ex:attr-e-65392c88_4bc0_4950_8ab8_9dde0f1e5d15-resource_country ;
+    ex:hasExplanation ex:explanation-65392c88_4bc0_4950_8ab8_9dde0f1e5d15 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-08-08T15:28:38+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-6f17508e_2400_4f8a_98c7_f00728fe0a19 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-impact,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-lifecycle_transition,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-org_group,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-org_resource,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-org_role,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-organization_country,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-organization_involved,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-product,
+        ex:attr-e-6f17508e_2400_4f8a_98c7_f00728fe0a19-resource_country ;
+    ex:hasExplanation ex:explanation-6f17508e_2400_4f8a_98c7_f00728fe0a19 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-01-31T11:12:22+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-72062093_c553_4fa6_bf24_73cd08782bf4 a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-impact,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-lifecycle_transition,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-org_group,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-org_resource,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-org_role,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-organization_country,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-organization_involved,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-product,
+        ex:attr-e-72062093_c553_4fa6_bf24_73cd08782bf4-resource_country ;
+    ex:hasExplanation ex:explanation-72062093_c553_4fa6_bf24_73cd08782bf4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-01-25T15:50:41+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-739fe0e9_7b9f_434b_8ee1_81d5005142cc a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-impact,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-lifecycle_transition,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-org_group,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-org_resource,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-org_role,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-organization_country,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-organization_involved,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-product,
+        ex:attr-e-739fe0e9_7b9f_434b_8ee1_81d5005142cc-resource_country ;
+    ex:hasExplanation ex:explanation-739fe0e9_7b9f_434b_8ee1_81d5005142cc ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-09T11:27:05+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-78fde407_87e4_4237_9275_d03f57e25e5c a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-impact,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-lifecycle_transition,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-org_group,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-org_resource,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-org_role,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-organization_country,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-organization_involved,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-product,
+        ex:attr-e-78fde407_87e4_4237_9275_d03f57e25e5c-resource_country ;
+    ex:hasExplanation ex:explanation-78fde407_87e4_4237_9275_d03f57e25e5c ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-03-31T16:59:42+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-7b1bb170_b003_43ce_b85d_faa7217dac06 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-impact,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-lifecycle_transition,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-org_group,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-org_resource,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-org_role,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-organization_country,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-organization_involved,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-product,
+        ex:attr-e-7b1bb170_b003_43ce_b85d_faa7217dac06-resource_country ;
+    ex:hasExplanation ex:explanation-7b1bb170_b003_43ce_b85d_faa7217dac06 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-05T17:59:52+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-7dc82e8f_cce3_44a4_b06d_e90a29c7e151 a ex:Event ;
+    ex:activity "Completed" ;
+    ex:hasAttr ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-impact,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-lifecycle_transition,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-org_group,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-org_resource,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-org_role,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-organization_country,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-organization_involved,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-product,
+        ex:attr-e-7dc82e8f_cce3_44a4_b06d_e90a29c7e151-resource_country ;
+    ex:hasExplanation ex:explanation-7dc82e8f_cce3_44a4_b06d_e90a29c7e151 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-05-23T01:22:25+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-806e0e35_ae9b_4841_85cd_60227e79c5f7 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-impact,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-lifecycle_transition,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-org_group,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-org_resource,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-org_role,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-organization_country,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-organization_involved,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-product,
+        ex:attr-e-806e0e35_ae9b_4841_85cd_60227e79c5f7-resource_country ;
+    ex:hasExplanation ex:explanation-806e0e35_ae9b_4841_85cd_60227e79c5f7 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-10T11:53:10+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-897b7dee_65e5_415c_a3b5_62a20095806b a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-impact,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-lifecycle_transition,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-org_group,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-org_resource,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-org_role,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-organization_country,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-organization_involved,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-product,
+        ex:attr-e-897b7dee_65e5_415c_a3b5_62a20095806b-resource_country ;
+    ex:hasExplanation ex:explanation-897b7dee_65e5_415c_a3b5_62a20095806b ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-01-31T11:19:05+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-96579db2_724a_4740_90a5_0bb9782ae300 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-impact,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-lifecycle_transition,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-org_group,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-org_resource,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-org_role,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-organization_country,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-organization_involved,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-product,
+        ex:attr-e-96579db2_724a_4740_90a5_0bb9782ae300-resource_country ;
+    ex:hasExplanation ex:explanation-96579db2_724a_4740_90a5_0bb9782ae300 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-11-21T13:52:57+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-99f51fd7_4cbb_4bab_9698_a51e0c0e7696 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-impact,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-lifecycle_transition,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-org_group,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-org_resource,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-org_role,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-organization_country,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-organization_involved,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-product,
+        ex:attr-e-99f51fd7_4cbb_4bab_9698_a51e0c0e7696-resource_country ;
+    ex:hasExplanation ex:explanation-99f51fd7_4cbb_4bab_9698_a51e0c0e7696 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-04-11T17:11:17+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-9dca4fba_99ee_4fb4_8746_aff1c0061d92 a ex:Event ;
+    ex:activity "Completed" ;
+    ex:hasAttr ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-impact,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-lifecycle_transition,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-org_group,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-org_resource,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-org_role,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-organization_country,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-organization_involved,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-product,
+        ex:attr-e-9dca4fba_99ee_4fb4_8746_aff1c0061d92-resource_country ;
+    ex:hasExplanation ex:explanation-9dca4fba_99ee_4fb4_8746_aff1c0061d92 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-06T16:44:51+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a197531f_a8b6_4702_b5be_671d16a53130 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-impact,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-lifecycle_transition,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-org_group,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-org_resource,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-org_role,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-organization_country,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-organization_involved,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-product,
+        ex:attr-e-a197531f_a8b6_4702_b5be_671d16a53130-resource_country ;
+    ex:hasExplanation ex:explanation-a197531f_a8b6_4702_b5be_671d16a53130 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-07T14:06:06+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a1b43690_4fdd_4151_b82f_4a8e910802ce a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-impact,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-lifecycle_transition,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-org_group,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-org_resource,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-org_role,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-organization_country,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-organization_involved,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-product,
+        ex:attr-e-a1b43690_4fdd_4151_b82f_4a8e910802ce-resource_country ;
+    ex:hasExplanation ex:explanation-a1b43690_4fdd_4151_b82f_4a8e910802ce ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-08T12:52:23+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a3ad91cf_f088_4b7e_b810_e376de488f7a a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-impact,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-lifecycle_transition,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-org_group,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-org_resource,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-org_role,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-organization_country,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-organization_involved,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-product,
+        ex:attr-e-a3ad91cf_f088_4b7e_b810_e376de488f7a-resource_country ;
+    ex:hasExplanation ex:explanation-a3ad91cf_f088_4b7e_b810_e376de488f7a ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-02-03T08:28:58+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-impact,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-lifecycle_transition,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-org_group,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-org_resource,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-org_role,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-organization_country,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-organization_involved,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-product,
+        ex:attr-e-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd-resource_country ;
+    ex:hasExplanation ex:explanation-a3e5e897_7b96_4cc3_b7c5_c6289c6072cd ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-02-07T12:37:33+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a4da2253_2077_495e_b91d_741958e6aff4 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-impact,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-lifecycle_transition,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-org_group,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-org_resource,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-org_role,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-organization_country,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-organization_involved,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-product,
+        ex:attr-e-a4da2253_2077_495e_b91d_741958e6aff4-resource_country ;
+    ex:hasExplanation ex:explanation-a4da2253_2077_495e_b91d_741958e6aff4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-09-12T11:22:38+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-a8c09390_1c51_4da3_a461_ae85fe10e852 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-impact,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-lifecycle_transition,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-org_group,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-org_resource,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-org_role,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-organization_country,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-organization_involved,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-product,
+        ex:attr-e-a8c09390_1c51_4da3_a461_ae85fe10e852-resource_country ;
+    ex:hasExplanation ex:explanation-a8c09390_1c51_4da3_a461_ae85fe10e852 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-05-03T11:10:10+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751 a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-impact,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-lifecycle_transition,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-org_group,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-org_resource,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-org_role,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-organization_country,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-organization_involved,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-product,
+        ex:attr-e-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751-resource_country ;
+    ex:hasExplanation ex:explanation-b4eda7bf_3323_4e7c_84c1_f7f2c48cd751 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-03-31T17:45:48+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-bff840d9_5662_4e95_ab5b_d45213a682e4 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-impact,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-lifecycle_transition,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-org_group,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-org_resource,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-org_role,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-organization_country,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-organization_involved,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-product,
+        ex:attr-e-bff840d9_5662_4e95_ab5b_d45213a682e4-resource_country ;
+    ex:hasExplanation ex:explanation-bff840d9_5662_4e95_ab5b_d45213a682e4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-05-15T17:56:51+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-c0f820ba_ac2f_4eb7_a83d_06311df57d64 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-impact,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-lifecycle_transition,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-org_group,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-org_resource,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-org_role,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-organization_country,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-organization_involved,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-product,
+        ex:attr-e-c0f820ba_ac2f_4eb7_a83d_06311df57d64-resource_country ;
+    ex:hasExplanation ex:explanation-c0f820ba_ac2f_4eb7_a83d_06311df57d64 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-10T14:45:27+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1 a ex:Event ;
+    ex:activity "Queued" ;
+    ex:hasAttr ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-impact,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-lifecycle_transition,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-org_group,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-org_resource,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-org_role,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-organization_country,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-organization_involved,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-product,
+        ex:attr-e-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1-resource_country ;
+    ex:hasExplanation ex:explanation-c7ec74a3_128a_4688_9ec7_2dbc180ad5f1 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-06T16:45:07+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-cb8f065b_f6db_49ff_b650_789dc9eba3bf a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-impact,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-lifecycle_transition,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-org_group,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-org_resource,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-org_role,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-organization_country,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-organization_involved,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-product,
+        ex:attr-e-cb8f065b_f6db_49ff_b650_789dc9eba3bf-resource_country ;
+    ex:hasExplanation ex:explanation-cb8f065b_f6db_49ff_b650_789dc9eba3bf ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-04-06T16:44:47+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-cc9f51c3_d846_455d_a222_39ae0045ffcd a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-impact,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-lifecycle_transition,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-org_group,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-org_resource,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-org_role,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-organization_country,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-organization_involved,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-product,
+        ex:attr-e-cc9f51c3_d846_455d_a222_39ae0045ffcd-resource_country ;
+    ex:hasExplanation ex:explanation-cc9f51c3_d846_455d_a222_39ae0045ffcd ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2012-04-11T17:11:25+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-impact,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-lifecycle_transition,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-org_group,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-org_resource,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-org_role,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-organization_country,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-organization_involved,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-product,
+        ex:attr-e-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9-resource_country ;
+    ex:hasExplanation ex:explanation-d53aa93c_aa04_4d6f_af91_f8bf55bd17c9 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-04-06T10:32:07+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-e8ffb665_9079_458c_8a20_133c507c1423 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-impact,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-lifecycle_transition,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-org_group,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-org_resource,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-org_role,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-organization_country,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-organization_involved,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-product,
+        ex:attr-e-e8ffb665_9079_458c_8a20_133c507c1423-resource_country ;
+    ex:hasExplanation ex:explanation-e8ffb665_9079_458c_8a20_133c507c1423 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-09T11:08:06+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-e9c945f0_30f4_4257_911b_a48aba726597 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-impact,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-lifecycle_transition,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-org_group,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-org_resource,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-org_role,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-organization_country,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-organization_involved,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-product,
+        ex:attr-e-e9c945f0_30f4_4257_911b_a48aba726597-resource_country ;
+    ex:hasExplanation ex:explanation-e9c945f0_30f4_4257_911b_a48aba726597 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-14T07:58:01+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-impact,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-lifecycle_transition,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-org_group,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-org_resource,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-org_role,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-organization_country,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-organization_involved,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-product,
+        ex:attr-e-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55-resource_country ;
+    ex:hasExplanation ex:explanation-ef7d3ddd_fa6a_4bd4_9d61_c2334f464e55 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2011-03-10T12:21:51+01:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:event-f25edc87_7a92_4c0b_af91_651ed3e958f4 a ex:Event ;
+    ex:activity "Accepted" ;
+    ex:hasAttr ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-impact,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-lifecycle_transition,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-org_group,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-org_resource,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-org_role,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-organization_country,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-organization_involved,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-product,
+        ex:attr-e-f25edc87_7a92_4c0b_af91_651ed3e958f4-resource_country ;
+    ex:hasExplanation ex:explanation-f25edc87_7a92_4c0b_af91_651ed3e958f4 ;
+    ex:hasGoal ex:goal-process_completion ;
+    ex:performedBy ex:agent-agent_1 ;
+    ex:timestamp "2010-03-31T17:00:56+02:00"^^xsd:dateTime ;
+    ex:underFrame ex:frame-organizational_policy ;
+    ex:usedTool ex:tool-foced_pipeline .
+
+ex:object-grp_O3_3rd a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_O3_3rd-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-res_Adam a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Adam-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Frederic a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Frederic-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Björn_T a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Björn_T-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Åse a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Åse-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-grp_M25 a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_M25-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-grp_S42 a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_S42-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-grp_V30 a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_V30-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-res_Denny a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Denny-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Magnus a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Magnus-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Anne_Claire a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Anne_Claire-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-res_Jon a ex:Object ;
+    ex:hasAttr ex:attr-o-res_Jon-org_resource ;
+    ex:otype "Resource" .
+
+ex:object-grp_V5_3rd a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_V5_3rd-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-grp_G140_2nd a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_G140_2nd-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-grp_N52_2nd a ex:Object ;
+    ex:hasAttr ex:attr-o-grp_N52_2nd-org_group ;
+    ex:otype "OrgGroup" .
+
+ex:object-1_364285768 a ex:Object ;
+    ex:hasAttr ex:attr-o-1_364285768-concept_name ;
+    ex:otype "Case" .
+
+ex:object-1_467153946 a ex:Object ;
+    ex:hasAttr ex:attr-o-1_467153946-concept_name ;
+    ex:otype "Case" .
+
+ex:agent-agent_1 a ex:Agent .
+
+ex:frame-organizational_policy a ex:Frame .
+
+ex:goal-process_completion a ex:Goal .
+
+ex:tool-foced_pipeline a ex:Tool .
+

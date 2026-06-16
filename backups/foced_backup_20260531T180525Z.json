@@ -1,0 +1,363 @@
+{
+  "events": [
+    {
+      "id": "1e69be83-0c13-41d7-bef0-c42f9462d9ca",
+      "activity": "Create Request",
+      "timestamp": "2026-05-31T09:00:00+02:00",
+      "attrs": {
+        "org:resource": "agent_1",
+        "apm:role": "process_worker",
+        "apm:goal": "process_completion",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "foced_pipeline",
+        "apm:explanation": "Created the request under policy frame.",
+        "ocel:oid:order_1": "order_1",
+        "ocel:oid:doc_1": "doc_1"
+      }
+    },
+    {
+      "id": "b99ad9bc-7fde-4fd4-ab5b-7341288b6b3e",
+      "activity": "Review Request",
+      "timestamp": "2026-05-31T10:15:00+02:00",
+      "attrs": {
+        "org:resource": "agent_2",
+        "apm:role": "supervisor",
+        "apm:goal": "quality_check",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "audit_dashboard",
+        "apm:explanation": "Reviewed the request for compliance.",
+        "ocel:oid:order_1": "order_1",
+        "ocel:oid:doc_1": "doc_1"
+      }
+    },
+    {
+      "id": "eaea0bf9-f8dc-4f3e-b5f2-e40f369ab62a",
+      "activity": "Submit Application",
+      "timestamp": "2026-05-31T09:30:00+02:00",
+      "attrs": {
+        "org:resource": "agent_3",
+        "apm:role": "buyer_agent",
+        "apm:goal": "application_submission",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "procurement_portal",
+        "apm:explanation": "Submitted application through portal.",
+        "ocel:oid:app_1": "app_1",
+        "ocel:oid:user_1": "user_1"
+      }
+    },
+    {
+      "id": "c3247340-79d1-4522-90d2-2dbc023f27f0",
+      "activity": "Validate Application",
+      "timestamp": "2026-05-31T11:00:00+02:00",
+      "attrs": {
+        "org:resource": "agent_4",
+        "apm:role": "approver",
+        "apm:goal": "validation",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "contract_tool",
+        "apm:explanation": "Validated application data.",
+        "ocel:oid:app_1": "app_1",
+        "ocel:oid:user_1": "user_1"
+      }
+    },
+    {
+      "id": "83eb8f37-81f1-48db-9e3f-6cc19a944299",
+      "activity": "Open Ticket",
+      "timestamp": "2026-05-31T08:45:00+02:00",
+      "attrs": {
+        "org:resource": "agent_5",
+        "apm:role": "auditor",
+        "apm:goal": "incident_handling",
+        "apm:frame": "compliance_policy",
+        "apm:tool": "audit_dashboard",
+        "apm:explanation": "Opened compliance incident.",
+        "ocel:oid:ticket_1": "ticket_1",
+        "ocel:oid:casefile_1": "casefile_1"
+      }
+    },
+    {
+      "id": "c6a038b7-dca2-484f-8a27-c8e9acda91f7",
+      "activity": "Investigate Ticket",
+      "timestamp": "2026-05-31T12:20:00+02:00",
+      "attrs": {
+        "org:resource": "agent_6",
+        "apm:role": "process_worker",
+        "apm:goal": "root_cause_analysis",
+        "apm:frame": "compliance_policy",
+        "apm:tool": "rule_engine",
+        "apm:explanation": "Investigated issue and recorded findings.",
+        "ocel:oid:ticket_1": "ticket_1",
+        "ocel:oid:casefile_1": "casefile_1"
+      }
+    },
+    {
+      "id": "e67fba1b-5b54-4a5c-a66b-71cae3a9a5e6",
+      "activity": "Assign Task",
+      "timestamp": "2026-05-31T09:15:00+02:00",
+      "attrs": {
+        "org:resource": "agent_7",
+        "apm:role": "supervisor",
+        "apm:goal": "task_allocation",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "notification_service",
+        "apm:explanation": "Assigned task to responsible worker.",
+        "ocel:oid:task_1": "task_1",
+        "ocel:oid:person_1": "person_1"
+      }
+    },
+    {
+      "id": "62c70bb6-6ab7-4d26-a68c-d81ae2be7fa1",
+      "activity": "Complete Task",
+      "timestamp": "2026-05-31T13:10:00+02:00",
+      "attrs": {
+        "org:resource": "agent_8",
+        "apm:role": "process_worker",
+        "apm:goal": "task_completion",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "foced_pipeline",
+        "apm:explanation": "Completed assigned task.",
+        "ocel:oid:task_1": "task_1",
+        "ocel:oid:person_1": "person_1"
+      }
+    },
+    {
+      "id": "28ce0e18-d80d-4c7d-9b2e-bef83d91a82b",
+      "activity": "Start Review",
+      "timestamp": "2026-05-31T10:05:00+02:00",
+      "attrs": {
+        "org:resource": "agent_9",
+        "apm:role": "buyer_agent",
+        "apm:goal": "review_start",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "procurement_portal",
+        "apm:explanation": "Started procurement review.",
+        "ocel:oid:record_1": "record_1",
+        "ocel:oid:review_1": "review_1"
+      }
+    },
+    {
+      "id": "0dc61770-2d61-40f7-8a44-0cdd0d6e99a4",
+      "activity": "Approve Review",
+      "timestamp": "2026-05-31T14:40:00+02:00",
+      "attrs": {
+        "org:resource": "agent_10",
+        "apm:role": "approver",
+        "apm:goal": "approval",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "contract_tool",
+        "apm:explanation": "Approved review after checks.",
+        "ocel:oid:record_1": "record_1",
+        "ocel:oid:review_1": "review_1"
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "case_1",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "case_1"
+      }
+    },
+    {
+      "id": "res:agent_1",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_1"
+      }
+    },
+    {
+      "id": "res:agent_2",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_2"
+      }
+    },
+    {
+      "id": "case_2",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "case_2"
+      }
+    },
+    {
+      "id": "res:agent_3",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_3"
+      }
+    },
+    {
+      "id": "res:agent_4",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_4"
+      }
+    },
+    {
+      "id": "case_3",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "case_3"
+      }
+    },
+    {
+      "id": "res:agent_5",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_5"
+      }
+    },
+    {
+      "id": "res:agent_6",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_6"
+      }
+    },
+    {
+      "id": "case_4",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "case_4"
+      }
+    },
+    {
+      "id": "res:agent_7",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_7"
+      }
+    },
+    {
+      "id": "res:agent_8",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_8"
+      }
+    },
+    {
+      "id": "case_5",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "case_5"
+      }
+    },
+    {
+      "id": "res:agent_9",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_9"
+      }
+    },
+    {
+      "id": "res:agent_10",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "agent_10"
+      }
+    }
+  ],
+  "event_object": [
+    {
+      "event_id": "1e69be83-0c13-41d7-bef0-c42f9462d9ca",
+      "object_id": "case_1",
+      "role": "case"
+    },
+    {
+      "event_id": "1e69be83-0c13-41d7-bef0-c42f9462d9ca",
+      "object_id": "res:agent_1",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "b99ad9bc-7fde-4fd4-ab5b-7341288b6b3e",
+      "object_id": "case_1",
+      "role": "case"
+    },
+    {
+      "event_id": "b99ad9bc-7fde-4fd4-ab5b-7341288b6b3e",
+      "object_id": "res:agent_2",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "eaea0bf9-f8dc-4f3e-b5f2-e40f369ab62a",
+      "object_id": "case_2",
+      "role": "case"
+    },
+    {
+      "event_id": "eaea0bf9-f8dc-4f3e-b5f2-e40f369ab62a",
+      "object_id": "res:agent_3",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "c3247340-79d1-4522-90d2-2dbc023f27f0",
+      "object_id": "case_2",
+      "role": "case"
+    },
+    {
+      "event_id": "c3247340-79d1-4522-90d2-2dbc023f27f0",
+      "object_id": "res:agent_4",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "83eb8f37-81f1-48db-9e3f-6cc19a944299",
+      "object_id": "case_3",
+      "role": "case"
+    },
+    {
+      "event_id": "83eb8f37-81f1-48db-9e3f-6cc19a944299",
+      "object_id": "res:agent_5",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "c6a038b7-dca2-484f-8a27-c8e9acda91f7",
+      "object_id": "case_3",
+      "role": "case"
+    },
+    {
+      "event_id": "c6a038b7-dca2-484f-8a27-c8e9acda91f7",
+      "object_id": "res:agent_6",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "e67fba1b-5b54-4a5c-a66b-71cae3a9a5e6",
+      "object_id": "case_4",
+      "role": "case"
+    },
+    {
+      "event_id": "e67fba1b-5b54-4a5c-a66b-71cae3a9a5e6",
+      "object_id": "res:agent_7",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "62c70bb6-6ab7-4d26-a68c-d81ae2be7fa1",
+      "object_id": "case_4",
+      "role": "case"
+    },
+    {
+      "event_id": "62c70bb6-6ab7-4d26-a68c-d81ae2be7fa1",
+      "object_id": "res:agent_8",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "28ce0e18-d80d-4c7d-9b2e-bef83d91a82b",
+      "object_id": "case_5",
+      "role": "case"
+    },
+    {
+      "event_id": "28ce0e18-d80d-4c7d-9b2e-bef83d91a82b",
+      "object_id": "res:agent_9",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "0dc61770-2d61-40f7-8a44-0cdd0d6e99a4",
+      "object_id": "case_5",
+      "role": "case"
+    },
+    {
+      "event_id": "0dc61770-2d61-40f7-8a44-0cdd0d6e99a4",
+      "object_id": "res:agent_10",
+      "role": "org:resource"
+    }
+  ]
+}

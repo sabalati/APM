@@ -1,0 +1,181 @@
+'''
+result_html = r'''<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APM-aware FOCED Results</title>
+  <style>
+    :root { --bg:#0b1220; --card:#121a2b; --card2:#0f1726; --text:#e8eefc; --muted:#9db0d0; --line:#24314b; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:linear-gradient(180deg, #0b1220, #111a2d 40%, #0b1220); color:var(--text); }
+    .wrap { max-width: 1400px; margin: 0 auto; padding: 28px 18px 56px; }
+    .panel { background:rgba(18,26,43,.94); border:1px solid var(--line); border-radius:16px; box-shadow: 0 10px 30px rgba(0,0,0,.18); margin-bottom:18px; }
+    .hd { padding:18px 20px 0; }
+    .bd { padding:18px 20px 20px; }
+    h1, h2 { margin:0 0 12px; }
+    p { color:var(--muted); line-height:1.55; }
+    pre { background:#08101d; color:#d7e7ff; padding:14px; border-radius:12px; overflow:auto; border:1px solid var(--line); max-height: 360px; white-space: pre-wrap; word-break: break-word; }
+    .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+    .grid3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap:18px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:14px; }
+    .btn { background:linear-gradient(90deg, #2f7cf6, #6c5ce7); color:white; border:0; border-radius:12px; padding:12px 16px; font-weight:700; cursor:pointer; text-decoration:none; display:inline-block; }
+    .btn.secondary { background:#23304a; border:1px solid var(--line); }
+    table { width:100%; border-collapse: collapse; }
+    th, td { border-bottom:1px solid var(--line); padding:10px 8px; text-align:left; vertical-align:top; }
+    th { background:rgba(255,255,255,.03); }
+    .small { font-size:13px; }
+    .tag { display:inline-block; padding:4px 8px; border-radius:999px; font-size:12px; font-weight:700; margin-right:6px; }
+    .ok { background:#143f2d; color:#a7f3d0; }
+    .warn { background:#4a3414; color:#fde68a; }
+    .muted { color:var(--muted); }
+    .section { margin-top:16px; }
+    @media (max-width: 1100px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="panel">
+    <div class="hd">
+      <h1>Run results</h1>
+      <p>These outputs come from the FOCED pipeline after Alloy validation and APM enrichment. The Turtle layer can be queried with SPARQL, and governance violations are shown explicitly.</p>
+    </div>
+    <div class="bd">
+      <div class="actions">
+        <a class="btn secondary" href="{{ url_for('index') }}">Back to upload</a>
+        <a class="btn secondary" href="{{ url_for('query') }}">Open SPARQL query page</a>
+        {% if ttl_filename %}
+          <a class="btn" href="{{ url_for('download_ttl', filename=ttl_filename) }}">Download Turtle</a>
+        {% endif %}
+        <a class="btn" href="{{ url_for('download_backup', filename=backup_filename) }}">Download backup</a>
+        <a class="btn secondary" href="{{ url_for('download_upload', filename=upload_name) }}">Download input</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid3">
+    <div class="panel"><div class="bd"><span class="tag ok">Events</span><h2>{{ stats.events }}</h2><p class="small muted">Validated event records</p></div></div>
+    <div class="panel"><div class="bd"><span class="tag ok">Objects</span><h2>{{ stats.objects }}</h2><p class="small muted">Object-centric entities</p></div></div>
+    <div class="panel"><div class="bd"><span class="tag ok">Links</span><h2>{{ stats.links }}</h2><p class="small muted">Event-object observations</p></div></div>
+  </div>
+
+  <div class="grid3 section">
+    <div class="panel"><div class="bd"><span class="tag warn">Violations</span><h2>{{ governance_violations|length }}</h2><p class="small muted">Frame-role/tool/explanation mismatches</p></div></div>
+    <div class="panel"><div class="bd"><span class="tag ok">Max observes</span><h2>{{ stats.max_obs }}</h2><p class="small muted">Alloy constraint parameter</p></div></div>
+    <div class="panel"><div class="bd"><span class="tag ok">Frame checked</span><h2>{{ 'Yes' if frame_checked else 'No' }}</h2><p class="small muted">Governance validation enabled</p></div></div>
+  </div>
+
+  <div class="grid2 section">
+    <div class="panel">
+      <div class="hd"><h2>Input preview</h2></div>
+      <div class="bd"><pre>{{ input_preview }}</pre></div>
+    </div>
+    <div class="panel">
+      <div class="hd"><h2>Normalized model</h2></div>
+      <div class="bd"><pre>{{ normalized_json }}</pre></div>
+    </div>
+  </div>
+
+  <div class="grid2 section">
+    <div class="panel">
+      <div class="hd"><h2>Repaired FOCED</h2></div>
+      <div class="bd"><pre>{{ repaired_foced_json }}</pre></div>
+    </div>
+    <div class="panel">
+      <div class="hd"><h2>APM-enriched model</h2></div>
+      <div class="bd"><pre>{{ apm_json }}</pre></div>
+    </div>
+  </div>
+
+  <div class="grid2 section">
+    <div class="panel">
+      <div class="hd"><h2>SPARQL results</h2></div>
+      <div class="bd">
+        {% if query_results and query_results|length > 0 %}
+          {% for block in query_results %}
+            <div class="section">
+              <h3>{{ block.title }}</h3>
+              <p class="small muted">Status: {{ block.status }} | Rows: {{ block.total_rows }}</p>
+              {% if block.rows and block.rows|length > 0 %}
+                <table>
+                  <thead>
+                    <tr>
+                      {% for key in block.rows[0].keys() %}
+                        <th>{{ key }}</th>
+                      {% endfor %}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for row in block.rows %}
+                      <tr>
+                        {% for value in row.values() %}
+                          <td>{{ value }}</td>
+                        {% endfor %}
+                      </tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+              {% else %}
+                <p class="muted small">No rows returned.</p>
+              {% endif %}
+              <pre>{{ block.query }}</pre>
+            </div>
+          {% endfor %}
+        {% else %}
+          <p class="muted">No SPARQL results were generated for this run.</p>
+        {% endif %}
+      </div>
+    </div>
+    <div class="panel">
+      <div class="hd"><h2>Turtle preview</h2></div>
+      <div class="bd">
+        {% if ttl_preview %}
+          <pre>{{ ttl_preview }}</pre>
+        {% else %}
+          <p class="muted">Turtle export was not requested.</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2 section">
+    <div class="panel">
+      <div class="hd"><h2>Governance violations</h2></div>
+      <div class="bd">
+        {% if governance_violations and governance_violations|length > 0 %}
+          <table>
+            <thead>
+              <tr>
+                <th>Event</th><th>Type</th><th>Frame</th><th>Actual</th><th>Allowed</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for v in governance_violations %}
+              <tr>
+                <td>{{ v.event_id }}</td>
+                <td>{{ v.violation_type }}</td>
+                <td>{{ v.frame }}</td>
+                <td>{{ v.actual }}</td>
+                <td>{{ v.allowed }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        {% else %}
+          <p class="muted">No governance violations detected.</p>
+        {% endif %}
+      </div>
+    </div>
+    <div class="panel">
+      <div class="hd"><h2>Run report</h2></div>
+      <div class="bd"><pre>{{ stats }}</pre></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+'''
+
+(base / 'index.html').write_text(index_html)
+(base / 'query.html').write_text(query_html)
+(base / 'result.html').write_text(result_html)
+print('written templates/index.html templates/query.html templates/result.html')

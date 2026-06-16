@@ -1,0 +1,1999 @@
+{
+  "events": [
+    {
+      "id": "6d22f7cf-21d0-4878-916b-84ce95a05371",
+      "activity": "Accepted",
+      "timestamp": "2010-03-31T16:59:42+02:00",
+      "attrs": {
+        "org:group": "V30",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Frederic",
+        "organization involved": "Org line A2",
+        "org:role": "A2_4",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "5682da7a-ddd9-4c42-87d8-12ea7b5d3291",
+      "activity": "Accepted",
+      "timestamp": "2010-03-31T17:00:56+02:00",
+      "attrs": {
+        "org:group": "V30",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Frederic",
+        "organization involved": "Org line A2",
+        "org:role": "A2_4",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "d8eb568c-9ebd-4e9e-83fb-b122a10450dd",
+      "activity": "Queued",
+      "timestamp": "2010-03-31T17:45:48+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Frederic",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "3f24b2e6-a9b1-491b-a700-4aaeb6b407f1",
+      "activity": "Accepted",
+      "timestamp": "2010-04-06T16:44:07+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Anne Claire",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "4d21b666-20f3-48d8-be39-241f276c2afe",
+      "activity": "Queued",
+      "timestamp": "2010-04-06T16:44:38+02:00",
+      "attrs": {
+        "org:group": "V30",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Anne Claire",
+        "organization involved": "Org line A2",
+        "org:role": "A2_4",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "817124c3-364c-4e1f-adf8-454beb4b65e3",
+      "activity": "Accepted",
+      "timestamp": "2010-04-06T16:44:47+02:00",
+      "attrs": {
+        "org:group": "V13 2nd 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Anne Claire",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "cf12c46a-7c27-44f7-ac1f-9564239538b9",
+      "activity": "Completed",
+      "timestamp": "2010-04-06T16:44:51+02:00",
+      "attrs": {
+        "org:group": "V13 2nd 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Anne Claire",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Resolved"
+      }
+    },
+    {
+      "id": "910fe376-88ed-45a7-bfcf-23bb6f064c2e",
+      "activity": "Queued",
+      "timestamp": "2010-04-06T16:45:07+02:00",
+      "attrs": {
+        "org:group": "V30",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Anne Claire",
+        "organization involved": "Org line A2",
+        "org:role": "A2_4",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "a280b6d1-a048-4603-a59c-41b1b2b24da6",
+      "activity": "Accepted",
+      "timestamp": "2010-04-08T12:52:23+02:00",
+      "attrs": {
+        "org:group": "V30",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Eric",
+        "organization involved": "Org line A2",
+        "org:role": "A2_4",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "f2307258-7f8b-4943-8250-4a0bc87b8f9f",
+      "activity": "Queued",
+      "timestamp": "2010-04-08T12:53:35+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Eric",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "74484f37-cc4a-49f7-86f6-1a21c9bbf9f4",
+      "activity": "Accepted",
+      "timestamp": "2010-04-20T11:07:11+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Anne Claire",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "d6075ee3-88d2-4670-b29e-06da372c713b",
+      "activity": "Accepted",
+      "timestamp": "2010-04-20T11:07:19+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Anne Claire",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Assigned"
+      }
+    },
+    {
+      "id": "caee035f-db1c-4312-b400-0eb3009445d2",
+      "activity": "Accepted",
+      "timestamp": "2012-04-11T17:11:17+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Sarah",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "c58e5ad8-ca41-4164-ae9b-d18e2261064e",
+      "activity": "Accepted",
+      "timestamp": "2012-04-11T17:11:25+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Sarah",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Assigned"
+      }
+    },
+    {
+      "id": "b10cf624-786c-4cae-97a9-a478859140ec",
+      "activity": "Accepted",
+      "timestamp": "2012-05-03T11:10:10+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Loic",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "30974b2a-43cd-41a0-be9f-ca262883b416",
+      "activity": "Completed",
+      "timestamp": "2012-05-03T11:10:12+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "France",
+        "organization country": "fr",
+        "org:resource": "Loic",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Resolved"
+      }
+    },
+    {
+      "id": "bd13f0fb-89a1-4aa7-8bb1-97c5b593f95d",
+      "activity": "Completed",
+      "timestamp": "2012-05-11T01:26:15+02:00",
+      "attrs": {
+        "org:group": "V5 3rd",
+        "resource country": "0",
+        "organization country": "fr",
+        "org:resource": "Siebel",
+        "organization involved": "Org line A2",
+        "org:role": "A2_5",
+        "impact": "Medium",
+        "product": "PROD582",
+        "lifecycle:transition": "Closed"
+      }
+    },
+    {
+      "id": "cbdd64ab-97b1-4470-94cb-1f8fb05bbeac",
+      "activity": "Accepted",
+      "timestamp": "2011-01-31T11:12:22+01:00",
+      "attrs": {
+        "org:group": "S42",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Adam",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "96643ed1-5d18-413a-8064-d81976107e9d",
+      "activity": "Accepted",
+      "timestamp": "2011-01-31T11:18:44+01:00",
+      "attrs": {
+        "org:group": "S42",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Adam",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "a3e02b31-1190-455e-8041-d000a1440d40",
+      "activity": "Queued",
+      "timestamp": "2011-01-31T11:19:05+01:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Adam",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "c6c0b98c-38b0-49be-a180-3463d6a51250",
+      "activity": "Accepted",
+      "timestamp": "2011-01-31T12:59:46+01:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Denny",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "0481d505-7e5a-4f76-89d6-73d069caa4d7",
+      "activity": "Accepted",
+      "timestamp": "2011-01-31T14:37:55+01:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Denny",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait - User"
+      }
+    },
+    {
+      "id": "0523edd0-424f-493d-8d2c-9d371dc77a52",
+      "activity": "Queued",
+      "timestamp": "2011-02-03T08:28:58+01:00",
+      "attrs": {
+        "org:group": "O3 3rd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Denny",
+        "organization involved": "Org line C",
+        "org:role": "C_6",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "b5f43620-b972-4e83-a968-8a9aa3ef3d96",
+      "activity": "Accepted",
+      "timestamp": "2011-02-07T12:37:33+01:00",
+      "attrs": {
+        "org:group": "O3 3rd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Paul",
+        "organization involved": "Org line C",
+        "org:role": "C_6",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "1629e717-0eb6-4ae8-8816-e7288250f92f",
+      "activity": "Accepted",
+      "timestamp": "2011-02-07T12:38:25+01:00",
+      "attrs": {
+        "org:group": "O3 3rd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Paul",
+        "organization involved": "Org line C",
+        "org:role": "C_6",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait - Implementation"
+      }
+    },
+    {
+      "id": "847ee585-24bb-4414-b08f-a70a88c63330",
+      "activity": "Accepted",
+      "timestamp": "2011-03-09T11:08:06+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Åse",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "cfecef74-78ab-4785-8c28-f626bb1ac3c7",
+      "activity": "Accepted",
+      "timestamp": "2011-03-09T11:27:05+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Åse",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait - Implementation"
+      }
+    },
+    {
+      "id": "84727e31-a338-4c04-921a-ee3376187f76",
+      "activity": "Accepted",
+      "timestamp": "2011-03-10T11:53:10+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Joseph",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "80298b23-6fd9-4dbe-b421-30d5bd4baf16",
+      "activity": "Accepted",
+      "timestamp": "2011-03-10T11:53:22+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Joseph",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Assigned"
+      }
+    },
+    {
+      "id": "cf4f4acd-6cdf-43c4-87da-a5d879606912",
+      "activity": "Accepted",
+      "timestamp": "2011-03-10T12:17:22+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Björn T",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "02a5fd4e-b014-460a-b263-ccbd2f91c70a",
+      "activity": "Accepted",
+      "timestamp": "2011-03-10T12:21:51+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Björn T",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait - User"
+      }
+    },
+    {
+      "id": "c21ee511-8dcb-465d-89c8-a15cc12fd4b1",
+      "activity": "Accepted",
+      "timestamp": "2011-03-10T14:45:27+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Björn T",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait"
+      }
+    },
+    {
+      "id": "28f33f33-c12b-43a2-a083-886a61cb6e1e",
+      "activity": "Accepted",
+      "timestamp": "2011-03-14T07:56:20+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Björn T",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Assigned"
+      }
+    },
+    {
+      "id": "aa00887c-f69d-4769-9b44-ece25282a162",
+      "activity": "Accepted",
+      "timestamp": "2011-03-14T07:58:01+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Åse",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "b5064070-2827-4cbc-9b95-8d49b3f6a4a8",
+      "activity": "Accepted",
+      "timestamp": "2011-03-14T07:58:55+01:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Åse",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait"
+      }
+    },
+    {
+      "id": "bf5002ef-a97a-4eaa-8f7d-41d32c3f48b4",
+      "activity": "Accepted",
+      "timestamp": "2011-04-05T17:59:52+02:00",
+      "attrs": {
+        "org:group": "G140 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Suliman",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "191cbb07-b0c3-460b-a363-4f23731c5689",
+      "activity": "Queued",
+      "timestamp": "2011-04-05T18:02:01+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Suliman",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "aff0ec11-b6cc-43da-99ed-65e65defc56d",
+      "activity": "Accepted",
+      "timestamp": "2011-04-06T10:32:07+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Denny",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "a2e3ed8c-1ff1-47a2-b7a8-2283a66b7d83",
+      "activity": "Accepted",
+      "timestamp": "2011-04-06T11:47:50+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Denny",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Assigned"
+      }
+    },
+    {
+      "id": "56f15e34-e53f-452d-b44b-6e0ca47c7e4c",
+      "activity": "Accepted",
+      "timestamp": "2011-04-06T11:48:33+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Jon",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "0483af71-ebcc-4048-9763-0dcbdf60c57f",
+      "activity": "Accepted",
+      "timestamp": "2011-04-06T12:08:47+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Jon",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait - User"
+      }
+    },
+    {
+      "id": "39f4d48f-2e75-419a-aaf6-243a1851911c",
+      "activity": "Accepted",
+      "timestamp": "2011-04-07T13:36:47+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Jon",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "4b8424d0-7d9f-425b-8242-393291b25fc9",
+      "activity": "Accepted",
+      "timestamp": "2011-04-07T14:06:06+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Jon",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait"
+      }
+    },
+    {
+      "id": "1154269d-3a0c-42c0-8a8f-a06c40beb1d6",
+      "activity": "Accepted",
+      "timestamp": "2011-04-08T14:10:59+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Jon",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "3f8c797d-d2f0-4880-b395-8d3fa6dd0fd5",
+      "activity": "Accepted",
+      "timestamp": "2011-04-08T14:17:44+02:00",
+      "attrs": {
+        "org:group": "N52 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Jon",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait"
+      }
+    },
+    {
+      "id": "dab477dc-2447-4ddd-bbe4-bdd2519d0d4b",
+      "activity": "Queued",
+      "timestamp": "2011-04-08T14:20:00+02:00",
+      "attrs": {
+        "org:group": "G137 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Jon",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "accebc16-6521-4de0-910f-36a5097abf0c",
+      "activity": "Accepted",
+      "timestamp": "2011-04-12T15:16:47+02:00",
+      "attrs": {
+        "org:group": "G137 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Gustav",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "fd534c48-c748-423f-9953-e6ac30f651b2",
+      "activity": "Accepted",
+      "timestamp": "2011-08-08T15:28:38+02:00",
+      "attrs": {
+        "org:group": "M25",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Magnus",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "cfef0174-61b3-4d88-9714-0e62b208ffe1",
+      "activity": "Accepted",
+      "timestamp": "2011-09-12T11:22:38+02:00",
+      "attrs": {
+        "org:group": "M25",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Magnus",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Assigned"
+      }
+    },
+    {
+      "id": "28be83e5-8d75-4934-a3b6-1c406ccee2ab",
+      "activity": "Accepted",
+      "timestamp": "2011-11-21T13:52:19+01:00",
+      "attrs": {
+        "org:group": "M25",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Magnus",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "9a2401fc-b0e2-4374-aebc-4158f3a6dc86",
+      "activity": "Accepted",
+      "timestamp": "2011-11-21T13:52:57+01:00",
+      "attrs": {
+        "org:group": "M25",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Magnus",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Wait - Implementation"
+      }
+    },
+    {
+      "id": "aec935c2-db26-4956-bfea-c9fed7681d9e",
+      "activity": "Queued",
+      "timestamp": "2012-01-25T15:50:41+01:00",
+      "attrs": {
+        "org:group": "G142 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Magnus",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "0ceb81e9-6d17-4b8d-8f7c-821e18e2e81f",
+      "activity": "Accepted",
+      "timestamp": "2012-01-25T15:53:07+01:00",
+      "attrs": {
+        "org:group": "G142 2nd",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Andreas",
+        "organization involved": "Org line C",
+        "org:role": "E_10",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "4fa7ecf0-3601-4730-a5ee-13e29ca074ec",
+      "activity": "Queued",
+      "timestamp": "2012-01-25T15:54:00+01:00",
+      "attrs": {
+        "org:group": "M25",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Andreas",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Awaiting Assignment"
+      }
+    },
+    {
+      "id": "9e37ac4a-54fa-4b2a-986e-f002598daa29",
+      "activity": "Accepted",
+      "timestamp": "2012-05-15T17:56:51+02:00",
+      "attrs": {
+        "org:group": "S42",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Torbjörn",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "In Progress"
+      }
+    },
+    {
+      "id": "8be15d68-fda0-4fc5-b78b-854d3db0c115",
+      "activity": "Completed",
+      "timestamp": "2012-05-15T17:57:39+02:00",
+      "attrs": {
+        "org:group": "S42",
+        "resource country": "Sweden",
+        "organization country": "se",
+        "org:resource": "Torbjörn",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Resolved"
+      }
+    },
+    {
+      "id": "d1218a55-5e92-4b81-9c67-0e56bd46a7be",
+      "activity": "Completed",
+      "timestamp": "2012-05-23T01:22:25+02:00",
+      "attrs": {
+        "org:group": "S42",
+        "resource country": "0",
+        "organization country": "se",
+        "org:resource": "Siebel",
+        "organization involved": "Org line C",
+        "org:role": "V3_2",
+        "impact": "Medium",
+        "product": "PROD453",
+        "lifecycle:transition": "Closed"
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "1-364285768",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "1-364285768"
+      }
+    },
+    {
+      "id": "grp:V30",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "V30"
+      }
+    },
+    {
+      "id": "res:Frederic",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Frederic"
+      }
+    },
+    {
+      "id": "product:PROD582",
+      "type": "Product",
+      "attrs": {
+        "product": "PROD582"
+      }
+    },
+    {
+      "id": "grp:V5 3rd",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "V5 3rd"
+      }
+    },
+    {
+      "id": "res:Anne Claire",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Anne Claire"
+      }
+    },
+    {
+      "id": "grp:V13 2nd 3rd",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "V13 2nd 3rd"
+      }
+    },
+    {
+      "id": "res:Eric",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Eric"
+      }
+    },
+    {
+      "id": "res:Sarah",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Sarah"
+      }
+    },
+    {
+      "id": "res:Loic",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Loic"
+      }
+    },
+    {
+      "id": "res:Siebel",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Siebel"
+      }
+    },
+    {
+      "id": "1-467153946",
+      "type": "Case",
+      "attrs": {
+        "concept:name": "1-467153946"
+      }
+    },
+    {
+      "id": "grp:S42",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "S42"
+      }
+    },
+    {
+      "id": "res:Adam",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Adam"
+      }
+    },
+    {
+      "id": "product:PROD453",
+      "type": "Product",
+      "attrs": {
+        "product": "PROD453"
+      }
+    },
+    {
+      "id": "grp:N52 2nd",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "N52 2nd"
+      }
+    },
+    {
+      "id": "res:Denny",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Denny"
+      }
+    },
+    {
+      "id": "grp:O3 3rd",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "O3 3rd"
+      }
+    },
+    {
+      "id": "res:Paul",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Paul"
+      }
+    },
+    {
+      "id": "grp:G140 2nd",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "G140 2nd"
+      }
+    },
+    {
+      "id": "res:Åse",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Åse"
+      }
+    },
+    {
+      "id": "res:Joseph",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Joseph"
+      }
+    },
+    {
+      "id": "res:Björn T",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Björn T"
+      }
+    },
+    {
+      "id": "res:Suliman",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Suliman"
+      }
+    },
+    {
+      "id": "res:Jon",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Jon"
+      }
+    },
+    {
+      "id": "grp:G137 2nd",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "G137 2nd"
+      }
+    },
+    {
+      "id": "res:Gustav",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Gustav"
+      }
+    },
+    {
+      "id": "grp:M25",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "M25"
+      }
+    },
+    {
+      "id": "res:Magnus",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Magnus"
+      }
+    },
+    {
+      "id": "grp:G142 2nd",
+      "type": "OrgGroup",
+      "attrs": {
+        "org:group": "G142 2nd"
+      }
+    },
+    {
+      "id": "res:Andreas",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Andreas"
+      }
+    },
+    {
+      "id": "res:Torbjörn",
+      "type": "Resource",
+      "attrs": {
+        "org:resource": "Torbjörn"
+      }
+    }
+  ],
+  "event_object": [
+    {
+      "event_id": "6d22f7cf-21d0-4878-916b-84ce95a05371",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "6d22f7cf-21d0-4878-916b-84ce95a05371",
+      "object_id": "grp:V30",
+      "role": "org:group"
+    },
+    {
+      "event_id": "6d22f7cf-21d0-4878-916b-84ce95a05371",
+      "object_id": "res:Frederic",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "5682da7a-ddd9-4c42-87d8-12ea7b5d3291",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "5682da7a-ddd9-4c42-87d8-12ea7b5d3291",
+      "object_id": "grp:V30",
+      "role": "org:group"
+    },
+    {
+      "event_id": "5682da7a-ddd9-4c42-87d8-12ea7b5d3291",
+      "object_id": "res:Frederic",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d8eb568c-9ebd-4e9e-83fb-b122a10450dd",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "d8eb568c-9ebd-4e9e-83fb-b122a10450dd",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "d8eb568c-9ebd-4e9e-83fb-b122a10450dd",
+      "object_id": "res:Frederic",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "3f24b2e6-a9b1-491b-a700-4aaeb6b407f1",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "3f24b2e6-a9b1-491b-a700-4aaeb6b407f1",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "3f24b2e6-a9b1-491b-a700-4aaeb6b407f1",
+      "object_id": "res:Anne Claire",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "4d21b666-20f3-48d8-be39-241f276c2afe",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "4d21b666-20f3-48d8-be39-241f276c2afe",
+      "object_id": "grp:V30",
+      "role": "org:group"
+    },
+    {
+      "event_id": "4d21b666-20f3-48d8-be39-241f276c2afe",
+      "object_id": "res:Anne Claire",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "817124c3-364c-4e1f-adf8-454beb4b65e3",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "817124c3-364c-4e1f-adf8-454beb4b65e3",
+      "object_id": "grp:V13 2nd 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "817124c3-364c-4e1f-adf8-454beb4b65e3",
+      "object_id": "res:Anne Claire",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "cf12c46a-7c27-44f7-ac1f-9564239538b9",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "cf12c46a-7c27-44f7-ac1f-9564239538b9",
+      "object_id": "grp:V13 2nd 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "cf12c46a-7c27-44f7-ac1f-9564239538b9",
+      "object_id": "res:Anne Claire",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "910fe376-88ed-45a7-bfcf-23bb6f064c2e",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "910fe376-88ed-45a7-bfcf-23bb6f064c2e",
+      "object_id": "grp:V30",
+      "role": "org:group"
+    },
+    {
+      "event_id": "910fe376-88ed-45a7-bfcf-23bb6f064c2e",
+      "object_id": "res:Anne Claire",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "a280b6d1-a048-4603-a59c-41b1b2b24da6",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "a280b6d1-a048-4603-a59c-41b1b2b24da6",
+      "object_id": "grp:V30",
+      "role": "org:group"
+    },
+    {
+      "event_id": "a280b6d1-a048-4603-a59c-41b1b2b24da6",
+      "object_id": "res:Eric",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "f2307258-7f8b-4943-8250-4a0bc87b8f9f",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "f2307258-7f8b-4943-8250-4a0bc87b8f9f",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "f2307258-7f8b-4943-8250-4a0bc87b8f9f",
+      "object_id": "res:Eric",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "74484f37-cc4a-49f7-86f6-1a21c9bbf9f4",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "74484f37-cc4a-49f7-86f6-1a21c9bbf9f4",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "74484f37-cc4a-49f7-86f6-1a21c9bbf9f4",
+      "object_id": "res:Anne Claire",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d6075ee3-88d2-4670-b29e-06da372c713b",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "d6075ee3-88d2-4670-b29e-06da372c713b",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "d6075ee3-88d2-4670-b29e-06da372c713b",
+      "object_id": "res:Anne Claire",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "caee035f-db1c-4312-b400-0eb3009445d2",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "caee035f-db1c-4312-b400-0eb3009445d2",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "caee035f-db1c-4312-b400-0eb3009445d2",
+      "object_id": "res:Sarah",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "c58e5ad8-ca41-4164-ae9b-d18e2261064e",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "c58e5ad8-ca41-4164-ae9b-d18e2261064e",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "c58e5ad8-ca41-4164-ae9b-d18e2261064e",
+      "object_id": "res:Sarah",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "b10cf624-786c-4cae-97a9-a478859140ec",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "b10cf624-786c-4cae-97a9-a478859140ec",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "b10cf624-786c-4cae-97a9-a478859140ec",
+      "object_id": "res:Loic",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "30974b2a-43cd-41a0-be9f-ca262883b416",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "30974b2a-43cd-41a0-be9f-ca262883b416",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "30974b2a-43cd-41a0-be9f-ca262883b416",
+      "object_id": "res:Loic",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "bd13f0fb-89a1-4aa7-8bb1-97c5b593f95d",
+      "object_id": "1-364285768",
+      "role": "case"
+    },
+    {
+      "event_id": "bd13f0fb-89a1-4aa7-8bb1-97c5b593f95d",
+      "object_id": "grp:V5 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "bd13f0fb-89a1-4aa7-8bb1-97c5b593f95d",
+      "object_id": "res:Siebel",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "cbdd64ab-97b1-4470-94cb-1f8fb05bbeac",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "cbdd64ab-97b1-4470-94cb-1f8fb05bbeac",
+      "object_id": "grp:S42",
+      "role": "org:group"
+    },
+    {
+      "event_id": "cbdd64ab-97b1-4470-94cb-1f8fb05bbeac",
+      "object_id": "res:Adam",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "96643ed1-5d18-413a-8064-d81976107e9d",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "96643ed1-5d18-413a-8064-d81976107e9d",
+      "object_id": "grp:S42",
+      "role": "org:group"
+    },
+    {
+      "event_id": "96643ed1-5d18-413a-8064-d81976107e9d",
+      "object_id": "res:Adam",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "a3e02b31-1190-455e-8041-d000a1440d40",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "a3e02b31-1190-455e-8041-d000a1440d40",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "a3e02b31-1190-455e-8041-d000a1440d40",
+      "object_id": "res:Adam",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "c6c0b98c-38b0-49be-a180-3463d6a51250",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "c6c0b98c-38b0-49be-a180-3463d6a51250",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "c6c0b98c-38b0-49be-a180-3463d6a51250",
+      "object_id": "res:Denny",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "0481d505-7e5a-4f76-89d6-73d069caa4d7",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "0481d505-7e5a-4f76-89d6-73d069caa4d7",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "0481d505-7e5a-4f76-89d6-73d069caa4d7",
+      "object_id": "res:Denny",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "0523edd0-424f-493d-8d2c-9d371dc77a52",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "0523edd0-424f-493d-8d2c-9d371dc77a52",
+      "object_id": "grp:O3 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "0523edd0-424f-493d-8d2c-9d371dc77a52",
+      "object_id": "res:Denny",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "b5f43620-b972-4e83-a968-8a9aa3ef3d96",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "b5f43620-b972-4e83-a968-8a9aa3ef3d96",
+      "object_id": "grp:O3 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "b5f43620-b972-4e83-a968-8a9aa3ef3d96",
+      "object_id": "res:Paul",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "1629e717-0eb6-4ae8-8816-e7288250f92f",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "1629e717-0eb6-4ae8-8816-e7288250f92f",
+      "object_id": "grp:O3 3rd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "1629e717-0eb6-4ae8-8816-e7288250f92f",
+      "object_id": "res:Paul",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "847ee585-24bb-4414-b08f-a70a88c63330",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "847ee585-24bb-4414-b08f-a70a88c63330",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "847ee585-24bb-4414-b08f-a70a88c63330",
+      "object_id": "res:Åse",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "cfecef74-78ab-4785-8c28-f626bb1ac3c7",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "cfecef74-78ab-4785-8c28-f626bb1ac3c7",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "cfecef74-78ab-4785-8c28-f626bb1ac3c7",
+      "object_id": "res:Åse",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "84727e31-a338-4c04-921a-ee3376187f76",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "84727e31-a338-4c04-921a-ee3376187f76",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "84727e31-a338-4c04-921a-ee3376187f76",
+      "object_id": "res:Joseph",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "80298b23-6fd9-4dbe-b421-30d5bd4baf16",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "80298b23-6fd9-4dbe-b421-30d5bd4baf16",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "80298b23-6fd9-4dbe-b421-30d5bd4baf16",
+      "object_id": "res:Joseph",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "cf4f4acd-6cdf-43c4-87da-a5d879606912",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "cf4f4acd-6cdf-43c4-87da-a5d879606912",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "cf4f4acd-6cdf-43c4-87da-a5d879606912",
+      "object_id": "res:Björn T",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "02a5fd4e-b014-460a-b263-ccbd2f91c70a",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "02a5fd4e-b014-460a-b263-ccbd2f91c70a",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "02a5fd4e-b014-460a-b263-ccbd2f91c70a",
+      "object_id": "res:Björn T",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "c21ee511-8dcb-465d-89c8-a15cc12fd4b1",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "c21ee511-8dcb-465d-89c8-a15cc12fd4b1",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "c21ee511-8dcb-465d-89c8-a15cc12fd4b1",
+      "object_id": "res:Björn T",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "28f33f33-c12b-43a2-a083-886a61cb6e1e",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "28f33f33-c12b-43a2-a083-886a61cb6e1e",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "28f33f33-c12b-43a2-a083-886a61cb6e1e",
+      "object_id": "res:Björn T",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "aa00887c-f69d-4769-9b44-ece25282a162",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "aa00887c-f69d-4769-9b44-ece25282a162",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "aa00887c-f69d-4769-9b44-ece25282a162",
+      "object_id": "res:Åse",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "b5064070-2827-4cbc-9b95-8d49b3f6a4a8",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "b5064070-2827-4cbc-9b95-8d49b3f6a4a8",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "b5064070-2827-4cbc-9b95-8d49b3f6a4a8",
+      "object_id": "res:Åse",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "bf5002ef-a97a-4eaa-8f7d-41d32c3f48b4",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "bf5002ef-a97a-4eaa-8f7d-41d32c3f48b4",
+      "object_id": "grp:G140 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "bf5002ef-a97a-4eaa-8f7d-41d32c3f48b4",
+      "object_id": "res:Suliman",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "191cbb07-b0c3-460b-a363-4f23731c5689",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "191cbb07-b0c3-460b-a363-4f23731c5689",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "191cbb07-b0c3-460b-a363-4f23731c5689",
+      "object_id": "res:Suliman",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "aff0ec11-b6cc-43da-99ed-65e65defc56d",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "aff0ec11-b6cc-43da-99ed-65e65defc56d",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "aff0ec11-b6cc-43da-99ed-65e65defc56d",
+      "object_id": "res:Denny",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "a2e3ed8c-1ff1-47a2-b7a8-2283a66b7d83",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "a2e3ed8c-1ff1-47a2-b7a8-2283a66b7d83",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "a2e3ed8c-1ff1-47a2-b7a8-2283a66b7d83",
+      "object_id": "res:Denny",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "56f15e34-e53f-452d-b44b-6e0ca47c7e4c",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "56f15e34-e53f-452d-b44b-6e0ca47c7e4c",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "56f15e34-e53f-452d-b44b-6e0ca47c7e4c",
+      "object_id": "res:Jon",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "0483af71-ebcc-4048-9763-0dcbdf60c57f",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "0483af71-ebcc-4048-9763-0dcbdf60c57f",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "0483af71-ebcc-4048-9763-0dcbdf60c57f",
+      "object_id": "res:Jon",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "39f4d48f-2e75-419a-aaf6-243a1851911c",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "39f4d48f-2e75-419a-aaf6-243a1851911c",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "39f4d48f-2e75-419a-aaf6-243a1851911c",
+      "object_id": "res:Jon",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "4b8424d0-7d9f-425b-8242-393291b25fc9",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "4b8424d0-7d9f-425b-8242-393291b25fc9",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "4b8424d0-7d9f-425b-8242-393291b25fc9",
+      "object_id": "res:Jon",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "1154269d-3a0c-42c0-8a8f-a06c40beb1d6",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "1154269d-3a0c-42c0-8a8f-a06c40beb1d6",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "1154269d-3a0c-42c0-8a8f-a06c40beb1d6",
+      "object_id": "res:Jon",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "3f8c797d-d2f0-4880-b395-8d3fa6dd0fd5",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "3f8c797d-d2f0-4880-b395-8d3fa6dd0fd5",
+      "object_id": "grp:N52 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "3f8c797d-d2f0-4880-b395-8d3fa6dd0fd5",
+      "object_id": "res:Jon",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "dab477dc-2447-4ddd-bbe4-bdd2519d0d4b",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "dab477dc-2447-4ddd-bbe4-bdd2519d0d4b",
+      "object_id": "grp:G137 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "dab477dc-2447-4ddd-bbe4-bdd2519d0d4b",
+      "object_id": "res:Jon",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "accebc16-6521-4de0-910f-36a5097abf0c",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "accebc16-6521-4de0-910f-36a5097abf0c",
+      "object_id": "grp:G137 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "accebc16-6521-4de0-910f-36a5097abf0c",
+      "object_id": "res:Gustav",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "fd534c48-c748-423f-9953-e6ac30f651b2",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "fd534c48-c748-423f-9953-e6ac30f651b2",
+      "object_id": "grp:M25",
+      "role": "org:group"
+    },
+    {
+      "event_id": "fd534c48-c748-423f-9953-e6ac30f651b2",
+      "object_id": "res:Magnus",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "cfef0174-61b3-4d88-9714-0e62b208ffe1",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "cfef0174-61b3-4d88-9714-0e62b208ffe1",
+      "object_id": "grp:M25",
+      "role": "org:group"
+    },
+    {
+      "event_id": "cfef0174-61b3-4d88-9714-0e62b208ffe1",
+      "object_id": "res:Magnus",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "28be83e5-8d75-4934-a3b6-1c406ccee2ab",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "28be83e5-8d75-4934-a3b6-1c406ccee2ab",
+      "object_id": "grp:M25",
+      "role": "org:group"
+    },
+    {
+      "event_id": "28be83e5-8d75-4934-a3b6-1c406ccee2ab",
+      "object_id": "res:Magnus",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "9a2401fc-b0e2-4374-aebc-4158f3a6dc86",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "9a2401fc-b0e2-4374-aebc-4158f3a6dc86",
+      "object_id": "grp:M25",
+      "role": "org:group"
+    },
+    {
+      "event_id": "9a2401fc-b0e2-4374-aebc-4158f3a6dc86",
+      "object_id": "res:Magnus",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "aec935c2-db26-4956-bfea-c9fed7681d9e",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "aec935c2-db26-4956-bfea-c9fed7681d9e",
+      "object_id": "grp:G142 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "aec935c2-db26-4956-bfea-c9fed7681d9e",
+      "object_id": "res:Magnus",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "0ceb81e9-6d17-4b8d-8f7c-821e18e2e81f",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "0ceb81e9-6d17-4b8d-8f7c-821e18e2e81f",
+      "object_id": "grp:G142 2nd",
+      "role": "org:group"
+    },
+    {
+      "event_id": "0ceb81e9-6d17-4b8d-8f7c-821e18e2e81f",
+      "object_id": "res:Andreas",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "4fa7ecf0-3601-4730-a5ee-13e29ca074ec",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "4fa7ecf0-3601-4730-a5ee-13e29ca074ec",
+      "object_id": "grp:M25",
+      "role": "org:group"
+    },
+    {
+      "event_id": "4fa7ecf0-3601-4730-a5ee-13e29ca074ec",
+      "object_id": "res:Andreas",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "9e37ac4a-54fa-4b2a-986e-f002598daa29",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "9e37ac4a-54fa-4b2a-986e-f002598daa29",
+      "object_id": "grp:S42",
+      "role": "org:group"
+    },
+    {
+      "event_id": "9e37ac4a-54fa-4b2a-986e-f002598daa29",
+      "object_id": "res:Torbjörn",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "8be15d68-fda0-4fc5-b78b-854d3db0c115",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "8be15d68-fda0-4fc5-b78b-854d3db0c115",
+      "object_id": "grp:S42",
+      "role": "org:group"
+    },
+    {
+      "event_id": "8be15d68-fda0-4fc5-b78b-854d3db0c115",
+      "object_id": "res:Torbjörn",
+      "role": "org:resource"
+    },
+    {
+      "event_id": "d1218a55-5e92-4b81-9c67-0e56bd46a7be",
+      "object_id": "1-467153946",
+      "role": "case"
+    },
+    {
+      "event_id": "d1218a55-5e92-4b81-9c67-0e56bd46a7be",
+      "object_id": "grp:S42",
+      "role": "org:group"
+    },
+    {
+      "event_id": "d1218a55-5e92-4b81-9c67-0e56bd46a7be",
+      "object_id": "res:Siebel",
+      "role": "org:resource"
+    }
+  ]
+}

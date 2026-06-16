@@ -1,0 +1,230 @@
+{
+  "ocel:global-log": {
+    "ocel:version": "2.0",
+    "ocel:ordering": "timestamp"
+  },
+  "ocel:objects": [
+    {
+      "ocel:oid": "order_1",
+      "ocel:type": "Order",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "doc_1",
+      "ocel:type": "Document",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "app_1",
+      "ocel:type": "Application",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "user_1",
+      "ocel:type": "User",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "ticket_1",
+      "ocel:type": "Ticket",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "casefile_1",
+      "ocel:type": "CaseFile",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "task_1",
+      "ocel:type": "Task",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "person_1",
+      "ocel:type": "Person",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "record_1",
+      "ocel:type": "Record",
+      "ocel:ovmap": {}
+    },
+    {
+      "ocel:oid": "review_1",
+      "ocel:type": "Review",
+      "ocel:ovmap": {}
+    }
+  ],
+  "ocel:events": [
+    {
+      "ocel:eid": "e1",
+      "ocel:activity": "Create Request",
+      "ocel:timestamp": "2026-05-31T09:00:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_1",
+        "apm:role": "process_worker",
+        "apm:goal": "process_completion",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "foced_pipeline",
+        "apm:explanation": "Created the request under policy frame."
+      },
+      "ocel:omap": [
+        "order_1",
+        "doc_1"
+      ]
+    },
+    {
+      "ocel:eid": "e2",
+      "ocel:activity": "Review Request",
+      "ocel:timestamp": "2026-05-31T10:15:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_2",
+        "apm:role": "supervisor",
+        "apm:goal": "quality_check",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "audit_dashboard",
+        "apm:explanation": "Reviewed the request for compliance."
+      },
+      "ocel:omap": [
+        "order_1",
+        "doc_1"
+      ]
+    },
+    {
+      "ocel:eid": "e3",
+      "ocel:activity": "Submit Application",
+      "ocel:timestamp": "2026-05-31T09:30:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_3",
+        "apm:role": "buyer_agent",
+        "apm:goal": "application_submission",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "procurement_portal",
+        "apm:explanation": "Submitted application through portal."
+      },
+      "ocel:omap": [
+        "app_1",
+        "user_1"
+      ]
+    },
+    {
+      "ocel:eid": "e4",
+      "ocel:activity": "Validate Application",
+      "ocel:timestamp": "2026-05-31T11:00:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_4",
+        "apm:role": "approver",
+        "apm:goal": "validation",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "contract_tool",
+        "apm:explanation": "Validated application data."
+      },
+      "ocel:omap": [
+        "app_1",
+        "user_1"
+      ]
+    },
+    {
+      "ocel:eid": "e5",
+      "ocel:activity": "Open Ticket",
+      "ocel:timestamp": "2026-05-31T08:45:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_5",
+        "apm:role": "auditor",
+        "apm:goal": "incident_handling",
+        "apm:frame": "compliance_policy",
+        "apm:tool": "audit_dashboard",
+        "apm:explanation": "Opened compliance incident."
+      },
+      "ocel:omap": [
+        "ticket_1",
+        "casefile_1"
+      ]
+    },
+    {
+      "ocel:eid": "e6",
+      "ocel:activity": "Investigate Ticket",
+      "ocel:timestamp": "2026-05-31T12:20:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_6",
+        "apm:role": "process_worker",
+        "apm:goal": "root_cause_analysis",
+        "apm:frame": "compliance_policy",
+        "apm:tool": "rule_engine",
+        "apm:explanation": "Investigated issue and recorded findings."
+      },
+      "ocel:omap": [
+        "ticket_1",
+        "casefile_1"
+      ]
+    },
+    {
+      "ocel:eid": "e7",
+      "ocel:activity": "Assign Task",
+      "ocel:timestamp": "2026-05-31T09:15:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_7",
+        "apm:role": "supervisor",
+        "apm:goal": "task_allocation",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "notification_service",
+        "apm:explanation": "Assigned task to responsible worker."
+      },
+      "ocel:omap": [
+        "task_1",
+        "person_1"
+      ]
+    },
+    {
+      "ocel:eid": "e8",
+      "ocel:activity": "Complete Task",
+      "ocel:timestamp": "2026-05-31T13:10:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_8",
+        "apm:role": "process_worker",
+        "apm:goal": "task_completion",
+        "apm:frame": "organizational_policy",
+        "apm:tool": "foced_pipeline",
+        "apm:explanation": "Completed assigned task."
+      },
+      "ocel:omap": [
+        "task_1",
+        "person_1"
+      ]
+    },
+    {
+      "ocel:eid": "e9",
+      "ocel:activity": "Start Review",
+      "ocel:timestamp": "2026-05-31T10:05:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_9",
+        "apm:role": "buyer_agent",
+        "apm:goal": "review_start",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "procurement_portal",
+        "apm:explanation": "Started procurement review."
+      },
+      "ocel:omap": [
+        "record_1",
+        "review_1"
+      ]
+    },
+    {
+      "ocel:eid": "e10",
+      "ocel:activity": "Approve Review",
+      "ocel:timestamp": "2026-05-31T14:40:00+02:00",
+      "ocel:vmap": {
+        "org:resource": "agent_10",
+        "apm:role": "approver",
+        "apm:goal": "approval",
+        "apm:frame": "procurement_policy",
+        "apm:tool": "contract_tool",
+        "apm:explanation": "Approved review after checks."
+      },
+      "ocel:omap": [
+        "record_1",
+        "review_1"
+      ]
+    }
+  ]
+}

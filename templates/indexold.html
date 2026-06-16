@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APM-aware FOCED Interface</title>
+  <style>
+    :root{--bg:#f6f5f1;--surface:#fff;--ink:#1d201c;--muted:#687065;--line:#d7ddd6;--accent:#0d6b6f;--soft:#edf4f3;--radius:16px;--shadow:0 12px 30px rgba(0,0,0,.06)}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    .wrap{max-width:1240px;margin:0 auto;padding:28px 20px 50px}.hero,.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .hero{padding:28px;margin-bottom:22px}.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.card{padding:22px}.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:16px}
+    .step{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px}.step b{display:block;margin-bottom:5px} h1,h2,h3{margin:0 0 10px} h1{font-size:34px} h2{font-size:22px} h3{font-size:16px}
+    p{margin:0 0 12px;color:var(--muted)} label{display:block;margin:12px 0 6px;font-weight:600;font-size:14px} input[type=text],input[type=password],input[type=number],input[type=file],textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+    textarea{min-height:84px;resize:vertical}.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.checks{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}.btns{display:flex;gap:12px;margin-top:18px} button{border:0;background:var(--accent);color:#fff;padding:12px 16px;border-radius:12px;font:inherit;font-weight:700;cursor:pointer}
+    .secondary{background:#e8ece8;color:var(--ink)} .flash{margin-bottom:14px;padding:12px 14px;border:1px solid #f1cccc;background:#fff4f4;color:#8d2222;border-radius:12px} img{max-width:100%;border-radius:14px;border:1px solid var(--line)} ul{margin:8px 0 0 18px;color:var(--muted)}
+    @media(max-width:980px){.grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}} @media(max-width:640px){.row2,.flow{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      {% for category, message in messages %}
+        <div class="flash">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
+  {% endwith %}
+
+  <section class="hero">
+    <h1>APM-aware FOCED workflow</h1>
+    <p>This interface executes the full pipeline shown in the architecture: event-log upload, FOCED parsing, normalization, Alloy-style verification, APM enrichment, Turtle export, Neo4j loading, and query-based governance analysis.</p>
+    <div class="flow">
+      <div class="step"><b>1. Input logs</b>XES, OCEL, or enterprise event data.</div>
+      <div class="step"><b>2. FOCED parse</b>Build events, objects, and event-object links.</div>
+      <div class="step"><b>3. Verify</b>Run Alloy-style repair and constraint checks.</div>
+      <div class="step"><b>4. Enrich</b>Add agent, role, goal, frame, tool, and explanation.</div>
+      <div class="step"><b>5. Project</b>Export Turtle and load verified data to Neo4j.</div>
+      <div class="step"><b>6. Analyze</b>Run Cypher queries for provenance and compliance.</div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Run the pipeline</h2>
+      <form method="post" enctype="multipart/form-data">
+        <label for="datafile">Event log file</label>
+        <input id="datafile" type="file" name="datafile" required>
+
+        <div class="row2">
+          <div>
+            <label for="max_obs">Max observes per event</label>
+            <input id="max_obs" type="number" name="max_obs" value="{{ default_max_obs }}" min="1">
+          </div>
+          <div>
+            <label for="default_agent">Default agent id</label>
+            <input id="default_agent" type="text" name="default_agent" value="agent_1">
+          </div>
+        </div>
+
+        <div class="row2">
+          <div>
+            <label for="default_role">Default role</label>
+            <input id="default_role" type="text" name="default_role" value="process_worker">
+          </div>
+          <div>
+            <label for="default_goal">Default goal</label>
+            <input id="default_goal" type="text" name="default_goal" value="process_completion">
+          </div>
+        </div>
+
+        <div class="row2">
+          <div>
+            <label for="default_frame">Default frame</label>
+            <input id="default_frame" type="text" name="default_frame" value="organizational_policy">
+          </div>
+          <div>
+            <label for="default_tool">Default tool</label>
+            <input id="default_tool" type="text" name="default_tool" value="foced_pipeline">
+          </div>
+        </div>
+
+        <label for="default_explanation">Default explanation</label>
+        <textarea id="default_explanation" name="default_explanation">Validated under APM-aware FOCED constraints.</textarea>
+
+        <h3 style="margin-top:18px;">Neo4j connection</h3>
+        <div class="row2">
+          <div>
+            <label for="neo4j_uri">Neo4j URI</label>
+            <input id="neo4j_uri" type="text" name="neo4j_uri" value="{{ default_neo4j_uri }}">
+          </div>
+          <div>
+            <label for="neo4j_user">Neo4j user</label>
+            <input id="neo4j_user" type="text" name="neo4j_user" value="{{ default_neo4j_user }}">
+          </div>
+        </div>
+        <label for="neo4j_pass">Neo4j password</label>
+        <input id="neo4j_pass" type="password" name="neo4j_pass" placeholder="Enter password if required">
+
+        <div class="checks">
+          <label><input type="checkbox" name="do_ttl" value="1" checked> Export Turtle</label>
+          <label><input type="checkbox" name="do_neo4j" value="1"> Load to Neo4j</label>
+        </div>
+
+        <div class="btns">
+          <button type="submit">Run APM-aware pipeline</button>
+          <button type="reset" class="secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Architecture diagram</h2>
+      <p>The interface is aligned with the same conceptual diagram used in the paper and system description.</p>
+      <img src="{{ diagram_url }}" alt="APM-aware FOCED workflow diagram">
+      <ul>
+        <li>FOCED remains the formal backbone.</li>
+        <li>APM adds framing, agent semantics, and explainability.</li>
+        <li>Neo4j provides query-driven analysis after validation.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+</body>
+</html>
